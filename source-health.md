@@ -1,14 +1,14 @@
 # Source health
 
-Updated 28 Nov 2026 04:00 UTC. Counts are stories found in the last 30 days.
+Updated 28 Nov 2026 16:01 UTC. Counts are stories found in the last 30 days.
 
-Newsletter list (newsletters.json) last sent: 2026-11-27T04:00 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
+Newsletter list (newsletters.json) last sent: 2026-11-28T04:00 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
 ## Sources on the list
 
 | Source | Kind | Stories (30 days) | Scored 6+ | Newest story | Last run |
 |---|---|---|---|---|---|
-| A Collected Man | watch | 0 | 0 | never | ok |
+| A Collected Man | watch | 0 | 0 | never | FAILED |
 | IPKat | general | 0 | 0 | never | ok |
 | World Trademark Review | general | 0 | 0 | never | ok |
 | Swissinfo (English) | general | 0 | 0 | never | ok |
@@ -17,10 +17,8 @@ Newsletter list (newsletters.json) last sent: 2026-11-27T04:00 UTC. If this is m
 | (un)Complicated | watch | 0 | 0 | never | sent in via newsletters.json |
 | Kilian Eisenegger | watch | 0 | 0 | never | sent in via newsletters.json |
 | Performance Watch Review | watch | 0 | 0 | never | sent in via newsletters.json |
-| Pointless Complication | watch | 0 | 0 | never | sent in via newsletters.json |
 | Remontoir | watch | 0 | 0 | never | sent in via newsletters.json |
 | Scaramanga's Den | watch | 0 | 0 | never | sent in via newsletters.json |
-| SWIMPRUF | watch | 0 | 0 | never | sent in via newsletters.json |
 | The Sunday Reserve | watch | 0 | 0 | never | sent in via newsletters.json |
 | Watch Lover | watch | 0 | 0 | never | sent in via newsletters.json |
 | Wired | general | 0 | 0 | never | ok |
@@ -29,8 +27,10 @@ Newsletter list (newsletters.json) last sent: 2026-11-27T04:00 UTC. If this is m
 | New York Times (Style) | general | 0 | 0 | never | ok |
 | New Yorker | general | 0 | 0 | never | ok |
 | Luxury Tribune | general | 0 | 0 | 2026-10-27 | ok |
-| Hairspring Journal | watch | 1 | 0 | 2026-11-24 | ok |
+| Hairspring Journal | watch | 1 | 0 | 2026-11-24 | FAILED |
+| Pointless Complication | watch | 1 | 0 | 2026-11-27 | sent in via newsletters.json |
 | Sfwatchlover | watch | 1 | 0 | 2026-11-23 | sent in via newsletters.json |
+| SWIMPRUF | watch | 1 | 0 | 2026-11-27 | sent in via newsletters.json |
 | Miss Tweed | general | 1 | 1 | 2026-11-16 | ok |
 | The Fashion Law | general | 1 | 1 | 2026-11-06 | ok |
 | Split Seconds (Jack Forster) | watch | 1 | 1 | 2026-11-22 | sent in via newsletters.json |
@@ -43,7 +43,7 @@ Newsletter list (newsletters.json) last sent: 2026-11-27T04:00 UTC. If this is m
 | The Fourth Wheel | watch | 2 | 0 | 2026-11-27 | ok |
 | The Watchmaker's Daughter | watch | 2 | 2 | 2026-11-24 | sent in via newsletters.json |
 | Escapement Magazine | watch | 3 | 0 | 2026-11-12 | FAILED |
-| Hairspring Finds | watch | 3 | 0 | 2026-11-21 | ok |
+| Hairspring Finds | watch | 3 | 0 | 2026-11-21 | FAILED |
 | Swissinfo (French) | general | 3 | 0 | 2026-11-14 | ok |
 | Business of Fashion | general | 3 | 1 | 2026-11-24 | ok |
 | Jing Daily | general | 3 | 2 | 2026-11-23 | ok |
@@ -54,37 +54,37 @@ Newsletter list (newsletters.json) last sent: 2026-11-27T04:00 UTC. If this is m
 | Agefi | general | 5 | 0 | 2026-11-18 | ok |
 | ScrewDownCrown | watch | 5 | 1 | 2026-11-27 | ok |
 | RTS Info | general | 5 | 2 | 2026-11-28 | ok |
-| 24 heures | general | 5 | 3 | 2026-11-26 | ok |
 | Coronet | watch | 5 | 4 | 2026-11-27 | ok |
 | Arcinfo | general | 6 | 3 | 2026-11-19 | ok |
+| 24 heures | general | 6 | 4 | 2026-11-28 | ok |
 | Scottish Watches | watch | 7 | 0 | 2026-11-26 | ok |
 | Wallpaper | general | 7 | 0 | 2026-11-25 | ok |
 | WristReview | watch | 7 | 1 | 2026-11-27 | ok |
+| A Timely Perspective | watch | 9 | 0 | 2026-11-27 | ok |
 | Unpolished | watch | 9 | 4 | 2026-11-24 | ok |
-| A Timely Perspective | watch | 10 | 0 | 2026-11-27 | ok |
 | Le Temps | general | 13 | 5 | 2026-11-27 | ok |
 | Swisswatches Magazine | watch | 13 | 7 | 2026-11-26 | ok |
-| Time and Watches | watch | 15 | 0 | 2026-11-27 | ok |
+| Time and Watches | watch | 16 | 0 | 2026-11-28 | ok |
 | GQ watches | general | 16 | 1 | 2026-11-27 | ok |
 | WatchPro USA | watch | 21 | 8 | 2026-11-24 | ok |
 | FH (Swiss watch federation) | watch | 24 | 0 | 2026-11-16 | ok |
 | Watchonista | watch | 25 | 0 | 2026-11-13 | ok |
-| Deployant | watch | 26 | 2 | 2026-11-27 | ok |
+| Deployant | watch | 27 | 2 | 2026-11-28 | ok |
 | Revolution | watch | 32 | 3 | 2026-11-27 | ok |
 | Robb Report | watch | 32 | 9 | 2026-11-25 | ok |
 | Europa Star | watch | 39 | 5 | 2026-11-26 | ok |
 | Watches by SJX | watch | 40 | 6 | 2026-11-27 | ok |
 | WatchTime | watch | 42 | 1 | 2026-11-27 | ok |
-| Worn & Wound | watch | 46 | 0 | 2026-11-27 | ok |
-| Two Broke Watch Snobs | watch | 48 | 0 | 2026-11-26 | ok |
-| Watch Collecting Lifestyle | watch | 49 | 6 | 2026-11-27 | ok |
+| Worn & Wound | watch | 47 | 0 | 2026-11-28 | ok |
+| Two Broke Watch Snobs | watch | 49 | 0 | 2026-11-28 | ok |
+| Watch Collecting Lifestyle | watch | 50 | 6 | 2026-11-28 | ok |
 | Hodinkee | watch | 54 | 6 | 2026-11-27 | ok |
 | WatchPro | watch | 54 | 21 | 2026-11-27 | ok |
-| aBlogtoWatch | watch | 57 | 4 | 2026-11-27 | ok |
-| Oracle Time | watch | 64 | 4 | 2026-11-27 | ok |
-| Time+Tide | watch | 66 | 2 | 2026-11-27 | ok |
-| Fratello | watch | 75 | 2 | 2026-11-27 | ok |
-| Monochrome | watch | 77 | 6 | 2026-11-27 | ok |
+| aBlogtoWatch | watch | 60 | 4 | 2026-11-28 | ok |
+| Oracle Time | watch | 66 | 4 | 2026-11-28 | ok |
+| Time+Tide | watch | 68 | 2 | 2026-11-28 | ok |
+| Fratello | watch | 77 | 2 | 2026-11-28 | ok |
+| Monochrome | watch | 79 | 6 | 2026-11-28 | ok |
 
 ## Outlets the news searches found that are not on the list
 
