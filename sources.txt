@@ -124,3 +124,4 @@ Wall Street Journal | https://www.wsj.com | general
 
 # --- Added 2026-11-22 ---
 Luxury Tribune | https://www.luxurytribune.com | general
+DC Vintage Watches | https://www.dcvintagewatches.com/the-stories | watch

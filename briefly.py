@@ -178,6 +178,7 @@ def listing(addr):
         t = text_of(m.group(2))
         last = [x for x in p.path.split("/") if x]
         if (host_of(u) != host or not 28 <= len(t) <= 200 or p.path in seen or not last
+                or re.search(r"/(product-page|products?|shop|store|collections|cart|category|tag)/", p.path)
                 or len(last[-1].split("-")) < 3):
             continue
         seen.add(p.path)
@@ -478,8 +479,17 @@ def _collect(verbose, only=None, note=""):
                 if how == "feed":
                     con.execute("INSERT OR REPLACE INTO feeds VALUES(?,?,?)", (s["addr"], feed, "ok"))
                 added = 0
+                # A page with no dates, seen for the first time: its links are old stories, so remember
+                # them quietly and show only links that appear after today.
+                seed = how == "page" and not con.execute("SELECT 1 FROM items WHERE source=?", (s["name"],)).fetchone()
                 for it in parsed:
                     url = clean_url(it["link"])
+                    if seed:
+                        con.execute("INSERT OR IGNORE INTO items(url,title,excerpt,source,kind,published,found,score,"
+                                    "tag,emoji,hidden,ranked) VALUES(?,?,?,?,?,?,?,?,?,?,1,1)",
+                                    (url, it["title"], "", s["name"], s["kind"], now.isoformat(), now.isoformat(),
+                                     1, "other", "📰"))
+                        continue
                     when = to_date(it["date"]) or now
                     if when < cutoff or con.execute("SELECT 1 FROM items WHERE url=?", (url,)).fetchone():
                         continue
