@@ -1,6 +1,6 @@
 # Source health
 
-Updated 29 Nov 2026 04:01 UTC. Counts are stories found in the last 30 days.
+Updated 29 Nov 2026 06:38 UTC. Counts are stories found in the last 30 days.
 
 Newsletter list (newsletters.json) last sent: 2026-11-29T04:00 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
@@ -11,7 +11,6 @@ Newsletter list (newsletters.json) last sent: 2026-11-29T04:00 UTC. If this is m
 | A Collected Man | watch | 0 | 0 | never | FAILED |
 | IPKat | general | 0 | 0 | never | ok |
 | World Trademark Review | general | 0 | 0 | never | ok |
-| Swissinfo (English) | general | 0 | 0 | never | ok |
 | Independ Horology | watch | 0 | 0 | never | ok |
 | Horopedia | watch | 0 | 0 | never | ok |
 | (un)Complicated | watch | 0 | 0 | never | sent in via newsletters.json |
@@ -45,6 +44,7 @@ Newsletter list (newsletters.json) last sent: 2026-11-29T04:00 UTC. If this is m
 | Escapement Magazine | watch | 3 | 0 | 2026-11-12 | FAILED |
 | Hairspring Finds | watch | 3 | 0 | 2026-11-21 | FAILED |
 | Swissinfo (French) | general | 3 | 0 | 2026-11-14 | ok |
+| Swissinfo (English) | general | 3 | 0 | 2026-11-29 | ok |
 | Business of Fashion | general | 3 | 1 | 2026-11-24 | ok |
 | Jing Daily | general | 3 | 2 | 2026-11-23 | ok |
 | JCK | general | 4 | 2 | 2026-11-23 | ok |
@@ -62,6 +62,7 @@ Newsletter list (newsletters.json) last sent: 2026-11-29T04:00 UTC. If this is m
 | WristReview | watch | 7 | 1 | 2026-11-27 | ok |
 | A Timely Perspective | watch | 9 | 0 | 2026-11-27 | ok |
 | Unpolished | watch | 9 | 4 | 2026-11-24 | ok |
+| DC Vintage Watches | watch | 10 | 0 | 2026-11-29 | ok |
 | Le Temps | general | 13 | 5 | 2026-11-27 | ok |
 | Swisswatches Magazine | watch | 13 | 7 | 2026-11-26 | ok |
 | Time and Watches | watch | 16 | 0 | 2026-11-28 | ok |
@@ -83,7 +84,7 @@ Newsletter list (newsletters.json) last sent: 2026-11-29T04:00 UTC. If this is m
 | aBlogtoWatch | watch | 60 | 4 | 2026-11-28 | ok |
 | Oracle Time | watch | 66 | 4 | 2026-11-28 | ok |
 | Time+Tide | watch | 68 | 2 | 2026-11-28 | ok |
-| Fratello | watch | 77 | 2 | 2026-11-28 | ok |
+| Fratello | watch | 78 | 2 | 2026-11-29 | ok |
 | Monochrome | watch | 79 | 6 | 2026-11-28 | ok |
 
 ## Outlets the news searches found that are not on the list
@@ -92,7 +93,7 @@ Stories that came in through the search phrases, grouped by website. High counts
 
 | Website | Outlet name | Stories (30 days) | Scored 6+ | Average score | Example headline |
 |---|---|---|---|---|---|
-| artdaily.com | Artdaily | 5 | 4 | 7.8 | Christie's delivers its highest watch auction total ever achieving more than US$ 58 millio |
+| artdaily.com | Artdaily | 4 | 4 | 8.5 | Christie's delivers its highest watch auction total ever achieving more than US$ 58 millio |
 | note.com | note | 21 | 3 | 3.1 | Speculative Fever Revealed by the Resale of the AP x Swatch "Royal Pop" |
 | marketscreener.com | MarketScreener | 5 | 3 | 6.0 | Richemont stresses importance of natural gem stones, doesn't comment on De Beers links |
 | thehourmarkers.com | thehourmarkers | 5 | 3 | 5.8 | How Chanel Is Assembling Swiss Watchmaking’s Most Clever Portfolio |
