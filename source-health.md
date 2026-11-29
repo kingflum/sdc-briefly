@@ -1,8 +1,8 @@
 # Source health
 
-Updated 28 Nov 2026 16:01 UTC. Counts are stories found in the last 30 days.
+Updated 29 Nov 2026 04:01 UTC. Counts are stories found in the last 30 days.
 
-Newsletter list (newsletters.json) last sent: 2026-11-28T04:00 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
+Newsletter list (newsletters.json) last sent: 2026-11-29T04:00 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
 ## Sources on the list
 
@@ -37,11 +37,11 @@ Newsletter list (newsletters.json) last sent: 2026-11-28T04:00 UTC. If this is m
 | Free Sprung | watch | 1 | 1 | 2026-11-22 | sent in via newsletters.json |
 | The Grumpy Watch Collector | watch | 1 | 1 | 2026-11-24 | sent in via newsletters.json |
 | Wall Street Journal | general | 1 | 1 | 2026-11-18 | ok |
-| Quill & Pad | watch | 2 | 0 | 2026-11-25 | ok |
 | Professional Watches | watch | 2 | 0 | 2026-11-19 | ok |
 | The Time Bum | watch | 2 | 0 | 2026-11-22 | ok |
 | The Fourth Wheel | watch | 2 | 0 | 2026-11-27 | ok |
 | The Watchmaker's Daughter | watch | 2 | 2 | 2026-11-24 | sent in via newsletters.json |
+| Quill & Pad | watch | 3 | 0 | 2026-11-28 | ok |
 | Escapement Magazine | watch | 3 | 0 | 2026-11-12 | FAILED |
 | Hairspring Finds | watch | 3 | 0 | 2026-11-21 | FAILED |
 | Swissinfo (French) | general | 3 | 0 | 2026-11-14 | ok |
@@ -54,7 +54,7 @@ Newsletter list (newsletters.json) last sent: 2026-11-28T04:00 UTC. If this is m
 | Agefi | general | 5 | 0 | 2026-11-18 | ok |
 | ScrewDownCrown | watch | 5 | 1 | 2026-11-27 | ok |
 | RTS Info | general | 5 | 2 | 2026-11-28 | ok |
-| Coronet | watch | 5 | 4 | 2026-11-27 | ok |
+| Coronet | watch | 5 | 4 | 2026-11-27 | FAILED |
 | Arcinfo | general | 6 | 3 | 2026-11-19 | ok |
 | 24 heures | general | 6 | 4 | 2026-11-28 | ok |
 | Scottish Watches | watch | 7 | 0 | 2026-11-26 | ok |
@@ -76,7 +76,7 @@ Newsletter list (newsletters.json) last sent: 2026-11-28T04:00 UTC. If this is m
 | Watches by SJX | watch | 40 | 6 | 2026-11-27 | ok |
 | WatchTime | watch | 42 | 1 | 2026-11-27 | ok |
 | Worn & Wound | watch | 47 | 0 | 2026-11-28 | ok |
-| Two Broke Watch Snobs | watch | 49 | 0 | 2026-11-28 | ok |
+| Two Broke Watch Snobs | watch | 50 | 0 | 2026-11-28 | ok |
 | Watch Collecting Lifestyle | watch | 50 | 6 | 2026-11-28 | ok |
 | Hodinkee | watch | 54 | 6 | 2026-11-27 | ok |
 | WatchPro | watch | 54 | 21 | 2026-11-27 | ok |
@@ -93,7 +93,7 @@ Stories that came in through the search phrases, grouped by website. High counts
 | Website | Outlet name | Stories (30 days) | Scored 6+ | Average score | Example headline |
 |---|---|---|---|---|---|
 | artdaily.com | Artdaily | 5 | 4 | 7.8 | Christie's delivers its highest watch auction total ever achieving more than US$ 58 millio |
-| note.com | note | 18 | 3 | 3.1 | Speculative Fever Revealed by the Resale of the AP x Swatch "Royal Pop" |
+| note.com | note | 21 | 3 | 3.1 | Speculative Fever Revealed by the Resale of the AP x Swatch "Royal Pop" |
 | marketscreener.com | MarketScreener | 5 | 3 | 6.0 | Richemont stresses importance of natural gem stones, doesn't comment on De Beers links |
 | thehourmarkers.com | thehourmarkers | 5 | 3 | 5.8 | How Chanel Is Assembling Swiss Watchmaking’s Most Clever Portfolio |
 | witness.co.za | The Witness | 2 | 2 | 8.0 | WATCH - PMB Mall employees feared for their lives during jewellery store robbery |
@@ -102,6 +102,7 @@ Stories that came in through the search phrases, grouped by website. High counts
 | en.worldtempus.com | WorldTempus | 2 | 2 | 6.5 | Letter from the editor: Grand Prix – What Happened? |
 | en.ilsole24ore.com | en.ilsole24ore | 2 | 2 | 8.0 | Watches: the agreement with Switzerland is set to boost sales in China |
 | ajupress.com | Aju Press | 2 | 2 | 7.5 | Rolex leads Swiss watch market while China demand slips |
+| wiwo.de | WirtschaftsWoche | 2 | 2 | 6.0 | Watch dossier: How a car mechanic brought watches and cars together |
 | lepoint.fr | Le Point | 6 | 1 | 3.3 | Bandit watches at auction: justice sells off the loot |
 | luxe.outlookindia.com | luxe.outlookindia | 5 | 1 | 3.0 | Patek Philippe Ref. 3970 Sells For CHF 2Million At Sotheby’s Auction |
 | aol.com | AOL | 3 | 1 | 3.7 | Tom Brady Caught Wearing a $720K Watch He Already Sold |
@@ -131,4 +132,3 @@ Stories that came in through the search phrases, grouped by website. High counts
 | markets.businessinsider.com | Markets Insider | 1 | 1 | 7.0 | First Watch Restaurant Group, Inc. to Host Inaugural Investor Day on Thursday, November 12 |
 | telanganatoday.com | Telangana Today | 1 | 1 | 8.0 | Man held for selling counterfeit iPhones, Apple watches to customers |
 | siasat.com | The Siasat Daily | 1 | 1 | 8.0 | Hyderabad: Man held for selling fake iPhones, Apple Watches |
-| thehindu.com | The Hindu | 1 | 1 | 8.0 | Man held for selling counterfeit iPhones, Apple Watches |
