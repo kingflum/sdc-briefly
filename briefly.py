@@ -355,6 +355,11 @@ def pull(s, cached):
                     break
                 time.sleep(4 + random.random() * 6)
             return s, feed, body, "search"
+        if s["addr"].endswith("sitemap.xml"):
+            # Sites whose story lists only appear in a browser: a new address in the sitemap is a new page.
+            locs = re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", fetch(s["addr"], 12) or "")
+            items = [{"title": "", "link": html.unescape(u), "desc": "", "date": "", "publisher": ""} for u in locs]
+            return (s, "sitemap", items, "sitemap") if items else (s, None, None, "failed")
         feed, body = find_feed(s["addr"], cached.get(s["addr"]))
         if feed:
             return s, feed, body, "feed"
@@ -470,7 +475,7 @@ def _collect(verbose, only=None, note=""):
         for job in as_completed(jobs):
             s, feed, body, how = job.result()
             n += 1
-            parsed = body if how in ("news-search", "page") else (parse_feed(body) if looks_like_feed(body) else None)
+            parsed = body if how in ("news-search", "page", "sitemap") else (parse_feed(body) if looks_like_feed(body) else None)
             if not feed or parsed is None:
                 if s["kind"] != "search":
                     con.execute("INSERT OR REPLACE INTO feeds VALUES(?,?,?)", (s["addr"], feed or "", "failed"))
@@ -481,7 +486,7 @@ def _collect(verbose, only=None, note=""):
                 added = 0
                 # A page with no dates, seen for the first time: its links are old stories, so remember
                 # them quietly and show only links that appear after today.
-                seed = how == "page" and not con.execute("SELECT 1 FROM items WHERE source=?", (s["name"],)).fetchone()
+                seed = how in ("page", "sitemap") and not con.execute("SELECT 1 FROM items WHERE source=?", (s["name"],)).fetchone()
                 for it in parsed:
                     url = clean_url(it["link"])
                     if seed:
@@ -493,6 +498,13 @@ def _collect(verbose, only=None, note=""):
                     when = to_date(it["date"]) or now
                     if when < cutoff or con.execute("SELECT 1 FROM items WHERE url=?", (url,)).fetchone():
                         continue
+                    if how == "sitemap":
+                        page = fetch(url, 12) or ""
+                        m = (re.search(r'<meta[^>]+property=["\']og:title["\'][^>]+content=["\']([^"\']+)', page)
+                             or re.search(r"(?is)<title>(.*?)</title>", page))
+                        it["title"] = html.unescape(m.group(1)).split(" | ")[0].strip() if m else ""
+                        if len(it["title"]) < 12:
+                            continue
                     ex = excerpt_from(it["desc"])
                     blob = it["title"] + " " + ex
                     # broad outlets and searches: keep only stories clearly about watches as objects
@@ -510,7 +522,7 @@ def _collect(verbose, only=None, note=""):
                         new_ids.append(cur.lastrowid)
                         if how != "feed" or len(ex) < 60 or ex.endswith("…"):
                             need_page.append((score, cur.lastrowid, url))
-                report.append("ok %4d  %s%s" % (added, s["name"], {"news-search": "  (via news search)", "page": "  (read from its page)"}.get(how, "")))
+                report.append("ok %4d  %s%s" % (added, s["name"], {"news-search": "  (via news search)", "page": "  (read from its page)", "sitemap": "  (new pages in its sitemap)"}.get(how, "")))
             con.commit()
             say("[%d/%d] %s" % (n, len(sources), report[-1]), verbose)
         # second pass: the article's own subheading, for items whose feed gave little or nothing
