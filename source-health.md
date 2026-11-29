@@ -1,6 +1,6 @@
 # Source health
 
-Updated 29 Nov 2026 06:41 UTC. Counts are stories found in the last 30 days.
+Updated 29 Nov 2026 15:59 UTC. Counts are stories found in the last 30 days.
 
 Newsletter list (newsletters.json) last sent: 2026-11-29T04:00 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
@@ -62,10 +62,10 @@ Newsletter list (newsletters.json) last sent: 2026-11-29T04:00 UTC. If this is m
 | WristReview | watch | 7 | 1 | 2026-11-27 | ok |
 | A Timely Perspective | watch | 9 | 0 | 2026-11-27 | ok |
 | Unpolished | watch | 9 | 4 | 2026-11-24 | ok |
-| Le Temps | general | 13 | 5 | 2026-11-27 | ok |
 | Swisswatches Magazine | watch | 13 | 7 | 2026-11-26 | ok |
-| Time and Watches | watch | 16 | 0 | 2026-11-28 | ok |
+| Le Temps | general | 14 | 6 | 2026-11-29 | ok |
 | GQ watches | general | 16 | 1 | 2026-11-27 | ok |
+| Time and Watches | watch | 17 | 0 | 2026-11-29 | ok |
 | WatchPro USA | watch | 21 | 8 | 2026-11-24 | ok |
 | FH (Swiss watch federation) | watch | 24 | 0 | 2026-11-16 | ok |
 | Watchonista | watch | 25 | 0 | 2026-11-13 | ok |
@@ -80,11 +80,11 @@ Newsletter list (newsletters.json) last sent: 2026-11-29T04:00 UTC. If this is m
 | Watch Collecting Lifestyle | watch | 50 | 6 | 2026-11-28 | ok |
 | Hodinkee | watch | 54 | 6 | 2026-11-27 | ok |
 | WatchPro | watch | 54 | 21 | 2026-11-27 | ok |
-| aBlogtoWatch | watch | 60 | 4 | 2026-11-28 | ok |
+| aBlogtoWatch | watch | 61 | 4 | 2026-11-29 | ok |
 | Oracle Time | watch | 66 | 4 | 2026-11-28 | ok |
 | Time+Tide | watch | 68 | 2 | 2026-11-28 | ok |
-| Fratello | watch | 78 | 2 | 2026-11-29 | ok |
-| Monochrome | watch | 79 | 6 | 2026-11-28 | ok |
+| Fratello | watch | 79 | 2 | 2026-11-29 | ok |
+| Monochrome | watch | 80 | 6 | 2026-11-29 | ok |
 | DC Vintage Watches | watch | 88 | 0 | 2026-11-29 | ok |
 
 ## Outlets the news searches found that are not on the list
@@ -94,7 +94,7 @@ Stories that came in through the search phrases, grouped by website. High counts
 | Website | Outlet name | Stories (30 days) | Scored 6+ | Average score | Example headline |
 |---|---|---|---|---|---|
 | artdaily.com | Artdaily | 4 | 4 | 8.5 | Christie's delivers its highest watch auction total ever achieving more than US$ 58 millio |
-| note.com | note | 21 | 3 | 3.1 | Speculative Fever Revealed by the Resale of the AP x Swatch "Royal Pop" |
+| note.com | note | 22 | 3 | 3.1 | Speculative Fever Revealed by the Resale of the AP x Swatch "Royal Pop" |
 | marketscreener.com | MarketScreener | 5 | 3 | 6.0 | Richemont stresses importance of natural gem stones, doesn't comment on De Beers links |
 | thehourmarkers.com | thehourmarkers | 5 | 3 | 5.8 | How Chanel Is Assembling Swiss Watchmaking’s Most Clever Portfolio |
 | witness.co.za | The Witness | 2 | 2 | 8.0 | WATCH - PMB Mall employees feared for their lives during jewellery store robbery |
@@ -121,6 +121,7 @@ Stories that came in through the search phrases, grouped by website. High counts
 | polizei.news | polizei | 2 | 1 | 4.0 | Watches and jewellery seized: police seek the rightful owners |
 | businesstoday.in | Business Today | 2 | 1 | 4.5 | India's luxury watch market is booming. Global brands want a bigger share |
 | blickpunktjuwelier.de | blickpunktjuwelier.de | 2 | 1 | 6.0 | 9.1 percent up: Swiss watch industry keeps gaining pace |
+| thehypemagazine.com | The Hype Magazine | 2 | 1 | 4.0 | Christie’s Brings a One-of-Seven Patek Philippe to New York Luxury Week |
 | tf1info.fr | TF1 INFO | 1 | 1 | 7.0 | “We need 2 million euros”: the Paris Observatory calls for donations to replace its “end o |
 | tf1.fr | TF1 | 1 | 1 | 8.0 | Quand l'horlogerie relocalise |
 | bilanz.ch | Bilanz | 1 | 1 | 9.0 | Patek boss snaps up luxury property for 38 million |
@@ -132,4 +133,3 @@ Stories that came in through the search phrases, grouped by website. High counts
 | khaleejtimes.com | Khaleej Times | 1 | 1 | 7.0 | Dubai woman fined, ordered to repay Dh700,000 after selling fake Patek Philippe watch |
 | markets.businessinsider.com | Markets Insider | 1 | 1 | 7.0 | First Watch Restaurant Group, Inc. to Host Inaugural Investor Day on Thursday, November 12 |
 | telanganatoday.com | Telangana Today | 1 | 1 | 8.0 | Man held for selling counterfeit iPhones, Apple watches to customers |
-| siasat.com | The Siasat Daily | 1 | 1 | 8.0 | Hyderabad: Man held for selling fake iPhones, Apple Watches |
