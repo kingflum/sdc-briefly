@@ -1,6 +1,6 @@
 # Source health
 
-Updated 29 Nov 2026 06:38 UTC. Counts are stories found in the last 30 days.
+Updated 29 Nov 2026 06:41 UTC. Counts are stories found in the last 30 days.
 
 Newsletter list (newsletters.json) last sent: 2026-11-29T04:00 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
@@ -62,7 +62,6 @@ Newsletter list (newsletters.json) last sent: 2026-11-29T04:00 UTC. If this is m
 | WristReview | watch | 7 | 1 | 2026-11-27 | ok |
 | A Timely Perspective | watch | 9 | 0 | 2026-11-27 | ok |
 | Unpolished | watch | 9 | 4 | 2026-11-24 | ok |
-| DC Vintage Watches | watch | 10 | 0 | 2026-11-29 | ok |
 | Le Temps | general | 13 | 5 | 2026-11-27 | ok |
 | Swisswatches Magazine | watch | 13 | 7 | 2026-11-26 | ok |
 | Time and Watches | watch | 16 | 0 | 2026-11-28 | ok |
@@ -86,6 +85,7 @@ Newsletter list (newsletters.json) last sent: 2026-11-29T04:00 UTC. If this is m
 | Time+Tide | watch | 68 | 2 | 2026-11-28 | ok |
 | Fratello | watch | 78 | 2 | 2026-11-29 | ok |
 | Monochrome | watch | 79 | 6 | 2026-11-28 | ok |
+| DC Vintage Watches | watch | 88 | 0 | 2026-11-29 | ok |
 
 ## Outlets the news searches found that are not on the list
 
