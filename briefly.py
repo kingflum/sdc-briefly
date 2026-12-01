@@ -740,7 +740,7 @@ def ai_dedupe(con):
     return merged
 
 
-SITE_DAYS = 21
+SITE_DAYS = 14
 
 
 SITE_URL = "https://briefly.screwdowncrown.com"
