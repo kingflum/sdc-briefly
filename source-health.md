@@ -1,6 +1,6 @@
 # Source health
 
-Updated 01 Dec 2026 04:24 UTC. Counts are stories found in the last 30 days.
+Updated 01 Dec 2026 04:40 UTC. Counts are stories found in the last 30 days.
 
 Newsletter list (newsletters.json) last sent: 2026-12-01T04:00 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
@@ -22,6 +22,7 @@ Newsletter list (newsletters.json) last sent: 2026-12-01T04:00 UTC. If this is m
 | New York Times (Style) | general | 0 | 0 | never | ok |
 | New Yorker | general | 0 | 0 | never | ok |
 | Luxury Tribune | general | 0 | 0 | 2026-10-27 | ok |
+| The 1916 Company | watch | 0 | 0 | never | FAILED |
 | Hairspring Journal | watch | 1 | 0 | 2026-11-24 | ok |
 | Horopedia | watch | 1 | 0 | 2026-11-30 | ok |
 | Sfwatchlover | watch | 1 | 0 | 2026-11-23 | sent in via newsletters.json |
@@ -62,8 +63,8 @@ Newsletter list (newsletters.json) last sent: 2026-12-01T04:00 UTC. If this is m
 | A Timely Perspective | watch | 10 | 0 | 2026-11-30 | ok |
 | Unpolished | watch | 10 | 4 | 2026-11-30 | ok |
 | Swisswatches Magazine | watch | 13 | 7 | 2026-11-26 | ok |
-| The Hour Markers | watch | 15 | 0 | 2026-12-01 | ok |
 | Le Temps | general | 15 | 7 | 2026-11-30 | ok |
+| The Hour Markers | watch | 16 | 0 | 2026-12-01 | ok |
 | Time and Watches | watch | 18 | 0 | 2026-11-30 | ok |
 | GQ watches | general | 18 | 1 | 2026-11-30 | ok |
 | WatchPro USA | watch | 23 | 9 | 2026-11-30 | ok |
@@ -106,12 +107,12 @@ Stories that came in through the search phrases, grouped by website. High counts
 | ajupress.com | Aju Press | 2 | 2 | 7.5 | Rolex leads Swiss watch market while China demand slips |
 | lepoint.fr | Le Point | 6 | 1 | 3.3 | Bandit watches at auction: justice sells off the loot |
 | luxe.outlookindia.com | luxe.outlookindia | 5 | 1 | 3.0 | Patek Philippe Ref. 3970 Sells For CHF 2Million At Sotheby’s Auction |
+| estrepublicain.fr | L'Est Républicain | 3 | 1 | 6.0 | Accueil Economie Économie The axe has fallen, 91 jobs cut at watchmaker Zenith: "It's one  |
 | aol.com | AOL | 3 | 1 | 3.7 | Tom Brady Caught Wearing a $720K Watch He Already Sold |
 | blick.ch | Blick | 3 | 1 | 5.0 | Christian Selmoni, the dandy who refused to run Vacheron Constantin |
 | nytimes.com | The New York Times | 3 | 1 | 4.7 | Is There No End to the Allure of Independent Watchmaking? |
 | watchtime.net | Watchtime.net | 3 | 1 | 4.3 | After Hublot, now solo: Takashi Murakami brings his own watches – with a skull |
 | vogue.com | Vogue | 3 | 1 | 5.0 | Why Luxury Watch Brands Are Still Struggling Online |
-| estrepublicain.fr | L'Est Républicain | 2 | 1 | 6.5 | Accueil Economie Économie The axe has fallen, 91 jobs cut at watchmaker Zenith: "It's one  |
 | e.vnexpress.net | VnExpress International | 2 | 1 | 3.5 | Two arrested over theft of Chinese tourist's $600,000 Patek Philippe watch in Thailand |
 | bbc.com | BBC | 2 | 1 | 6.5 | Watch: Moment judge sentences Russell Brand in court |
 | sohu.com | 搜狐 | 2 | 1 | 5.5 | Rolex is also going to open a cafe? "ROLEX CAFÉ" trademark application has been submitted |
