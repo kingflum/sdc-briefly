@@ -25,6 +25,7 @@ header{background:var(--b);border-bottom:3px solid var(--o);position:sticky;top:
 .top{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;padding:16px 0 6px}
 h1{margin:0;font-size:28px;color:var(--o);letter-spacing:-.5px}
 h1 small{display:block;font:13px system-ui,sans-serif;color:var(--soft);letter-spacing:0;margin-top:2px}
+.arch{margin-left:auto;font:600 14px system-ui,sans-serif;color:var(--o);text-decoration:none;white-space:nowrap}.arch:hover{text-decoration:underline}
 .sub{margin-left:auto;font:600 14px system-ui,sans-serif;background:var(--o);color:#fff;text-decoration:none;padding:8px 14px;border-radius:4px}
 .bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:8px 0 12px;font:14px system-ui,sans-serif}
 .bar button{font:14px system-ui,sans-serif;padding:6px 12px;border:1px solid var(--ink);background:#fff;border-radius:16px;cursor:pointer}
@@ -57,6 +58,7 @@ footer a.sdc{color:var(--o);font-weight:600}
     <button data-m="7">Best</button><button data-m="5" class="on">Notable</button><button data-m="0">Everything</button>
     <input id="q" type="search" placeholder="Search headlines, brands, sources…">
     <span class="count" id="count"></span>
+    <a class="arch" href="/archive.html">Archive, day by day</a>
   </div>
   <p class="note"><span class="sc hi dot"><i>x</i></span>The number in the circle is a newsworthiness score out of 10. Business, legal and industry news scores higher; watch reviews and new releases score lower.</p>
 </div></header>
@@ -64,7 +66,6 @@ footer a.sdc{color:var(--o);font-weight:600}
 __LIST__
 </main>
 <footer class="wrap">
-  <a href="/archive.html">Archive, day by day</a><br><br>
   Every headline links to the publication that wrote it. A complimentary service provided by <a class="sdc" href="https://www.screwdowncrown.com" target="_blank" rel="noopener">ScrewDownCrown</a>.
 </footer>
 <script>
