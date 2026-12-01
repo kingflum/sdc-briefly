@@ -33,7 +33,7 @@ Escapement Magazine | https://www.escapementmagazine.com | watch
 # --- Watch trade, collectors, newsletters ---
 Europa Star | https://www.europastar.com | watch
 Unpolished | https://www.unpolishedwatches.com/feed | watch
-A Collected Man | https://www.acollectedman.com/blogs/journal.atom | watch
+# retired 2026-12-01: fails every run and no stories in 30 days | A Collected Man | https://www.acollectedman.com/blogs/journal.atom | watch
 Hairspring Finds | https://hairspring.com/blogs/finds.atom | watch
 Hairspring Journal | https://hairspring.com/blogs/journal.atom | watch
 Professional Watches | https://professionalwatches.com/feed/ | watch
@@ -91,7 +91,7 @@ Search: watch auction record | watch auction record | search
 # --- More watch, culture and business sites ---
 Time and Watches | https://www.timeandwatches.com/feeds/posts/default | watch
 WristReview | https://wristreview.com/feed/ | watch
-Independ Horology | https://independhorology.com/feed/ | watch
+# retired 2026-12-01: newest story older than 120 days | Independ Horology | https://independhorology.com/feed/ | watch
 The Time Bum | https://www.thetimebum.com/feed | watch
 Horopedia | https://horopedia.org/feed/ | watch
 
@@ -125,3 +125,8 @@ Wall Street Journal | https://www.wsj.com | general
 # --- Added 2026-11-22 ---
 Luxury Tribune | https://www.luxurytribune.com | general
 DC Vintage Watches | https://www.dcvintagewatches.com/pages-sitemap.xml | watch
+
+# --- Added 2026-12-01 ---
+The Hour Markers | https://www.thehourmarkers.com | watch
+WorldTempus | https://en.worldtempus.com | watch
+National Jeweler | https://nationaljeweler.com | general
