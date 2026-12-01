@@ -108,6 +108,27 @@ def fetch(url, timeout=25):
         return ""
 
 
+# Sites left off Briefly entirely: never fetched, never shown, never suggested. Stored as SHA-256
+# fingerprints of the host name (no "www."), so the list itself is not readable here.
+EXCLUDED = {"394ca3a05aa7f5d66ca3b95af58799177399163fa40664820d7ed4d69ecb200d"}
+
+
+def excluded(url):
+    import hashlib
+    h = urllib.parse.urlparse(url if "//" in url else "//" + url).netloc.lower().split(":")[0]
+    h = h[4:] if h.startswith("www.") else h
+    parts = h.split(".")
+    return any(hashlib.sha256(".".join(parts[i:]).encode()).hexdigest() in EXCLUDED for i in range(len(parts) - 1))
+
+
+def purge_excluded(con):
+    gone = [r[0] for r in con.execute("SELECT id,url FROM items") if excluded(r[1])]
+    if gone:
+        con.execute("UPDATE items SET dup_of=NULL, hidden=0 WHERE dup_of IN (%s)" % ",".join(map(str, gone)))
+        con.execute("DELETE FROM items WHERE id IN (%s)" % ",".join(map(str, gone)))
+        con.commit()
+
+
 def read_sources():
     out = []
     for line in open(SOURCES, encoding="utf-8"):
@@ -116,7 +137,8 @@ def read_sources():
             continue
         parts = [p.strip() for p in line.split("|")]
         if len(parts) >= 3:
-            out.append({"name": parts[0], "addr": parts[1], "kind": parts[2].lower()})
+            if parts[2].lower() == "search" or not excluded(parts[1]):
+                out.append({"name": parts[0], "addr": parts[1], "kind": parts[2].lower()})
     return out
 
 
@@ -445,7 +467,7 @@ def import_newsletters(con, now, cutoff):
     for it in data.get("items", []):
         url = clean_url(it.get("url", ""))
         when = to_date(it.get("published", "")) or now
-        if not url.startswith("https://") or "substack.com" not in url or it.get("source") not in names \
+        if excluded(url) or not url.startswith("https://") or "substack.com" not in url or it.get("source") not in names \
                 or when < cutoff or con.execute("SELECT 1 FROM items WHERE url=?", (url,)).fetchone():
             continue
         title, ex = (it.get("title") or "").strip()[:300], (it.get("excerpt") or "").strip()[:600]
@@ -489,6 +511,8 @@ def _collect(verbose, only=None, note=""):
                 seed = how in ("page", "sitemap") and not con.execute("SELECT 1 FROM items WHERE source=?", (s["name"],)).fetchone()
                 for it in parsed:
                     url = clean_url(it["link"])
+                    if excluded(url):
+                        continue
                     if seed:
                         con.execute("INSERT OR IGNORE INTO items(url,title,excerpt,source,kind,published,found,score,"
                                     "tag,emoji,hidden,ranked) VALUES(?,?,?,?,?,?,?,?,?,?,1,1)",
@@ -548,6 +572,7 @@ def _collect(verbose, only=None, note=""):
     nl_ids, nl_note = import_newsletters(con, now, cutoff)
     new_ids += nl_ids
     note = (note + " " + nl_note).strip()
+    purge_excluded(con)
     translate_missing(con, verbose)
     dedupe(con)
     say("Ranking...", verbose)
@@ -643,7 +668,11 @@ people who work in the watch trade. Its edge is industry news they will not find
 Score highest (7-10): business results and strategy, ownership changes, people moves, legal, regulatory
 and counterfeit cases, export and market data, retail and secondary-market news, auction records and
 oddities, Swiss and European local press about the industry, and anything strange or niche a watch nerd
-would not have seen. Score in the middle (5-6): important launches that collectors will talk about (a new
+would not have seen. Scores above 7 (8-10) are only for genuinely new information: something
+made public in roughly the last week that was not known before (a new result, deal, filing, ruling,
+appointment, closure, record or figure). A piece that only recombines facts already public, with no new
+event behind it (a "how brand X is building its empire" overview, an explainer, a recap, an opinion
+built on old news), is not news: score it 1-2 however important its subject sounds. Score in the middle (5-6): important launches that collectors will talk about (a new
 reference from Rolex, Patek Philippe, AP, Lange and peers, or a major independent's new or first watch),
 thoughtful features, history and interviews. Score low (1-4): routine new releases, hands-on reviews,
 listicles, buying and gift guides, deals, sponsored posts, celebrity wrist-spotting.
@@ -824,6 +853,7 @@ def _analytics():
 
 
 def publish(out_dir=None):
+    purge_excluded(db())
     """Write the public site: the front page (headlines in the HTML so search engines can read them),
     a page per day, an archive index, a sitemap and robots.txt."""
     out_dir = out_dir or os.path.join(HERE, "site")
