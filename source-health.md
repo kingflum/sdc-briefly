@@ -1,6 +1,6 @@
 # Source health
 
-Updated 01 Dec 2026 04:41 UTC. Counts are stories found in the last 30 days.
+Updated 01 Dec 2026 05:09 UTC. Counts are stories found in the last 30 days.
 
 Newsletter list (newsletters.json) last sent: 2026-12-01T04:00 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
