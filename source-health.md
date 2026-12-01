@@ -1,6 +1,6 @@
 # Source health
 
-Updated 01 Dec 2026 04:40 UTC. Counts are stories found in the last 30 days.
+Updated 01 Dec 2026 04:41 UTC. Counts are stories found in the last 30 days.
 
 Newsletter list (newsletters.json) last sent: 2026-12-01T04:00 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
@@ -64,7 +64,6 @@ Newsletter list (newsletters.json) last sent: 2026-12-01T04:00 UTC. If this is m
 | Unpolished | watch | 10 | 4 | 2026-11-30 | ok |
 | Swisswatches Magazine | watch | 13 | 7 | 2026-11-26 | ok |
 | Le Temps | general | 15 | 7 | 2026-11-30 | ok |
-| The Hour Markers | watch | 16 | 0 | 2026-12-01 | ok |
 | Time and Watches | watch | 18 | 0 | 2026-11-30 | ok |
 | GQ watches | general | 18 | 1 | 2026-11-30 | ok |
 | WatchPro USA | watch | 23 | 9 | 2026-11-30 | ok |

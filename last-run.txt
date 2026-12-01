@@ -1,4 +1,4 @@
-2026-12-01 04:40  2 new items from 84 of 86 sources. 0 new newsletter posts (list sent 2026-12-01T04:00). AI ranked 2 items and merged 0 duplicates.
+2026-12-01 04:41  2 new items from 83 of 85 sources. 0 new newsletter posts (list sent 2026-12-01T04:00). AI ranked 2 items and merged 0 duplicates.
 FAILED   Escapement Magazine  (https://www.escapementmagazine.com)
 FAILED   The 1916 Company  (https://www.the1916company.com/blog/all-articles/)
 ok    0  24 heures  (via news search)
@@ -47,11 +47,10 @@ ok    0  Search: Rolex
 ok    0  Search: Schweizer Uhren
 ok    0  Search: Swatch Group
 ok    0  Search: Swiss watch exports
-ok    0  Search: Uhrenindustrie
 ok    0  Search: Watches of Switzerland
 ok    0  Search: counterfeit watches
+ok    0  Search: horloger suisse
 ok    0  Search: horlogerie
-ok    0  Search: independent watchmaker
 ok    0  Search: montres suisses
 ok    0  Search: watch auction record
 ok    0  Search: watch brand court
@@ -83,5 +82,5 @@ ok    0  WorldTempus
 ok    0  Worn & Wound
 ok    0  WristReview
 ok    0  aBlogtoWatch
-ok    1  Search: horloger suisse
-ok    1  The Hour Markers  (read from its page)
+ok    1  Search: Uhrenindustrie
+ok    1  Search: independent watchmaker
