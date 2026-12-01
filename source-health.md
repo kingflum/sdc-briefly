@@ -1,6 +1,6 @@
 # Source health
 
-Updated 01 Dec 2026 04:22 UTC. Counts are stories found in the last 30 days.
+Updated 01 Dec 2026 04:24 UTC. Counts are stories found in the last 30 days.
 
 Newsletter list (newsletters.json) last sent: 2026-12-01T04:00 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
@@ -8,10 +8,8 @@ Newsletter list (newsletters.json) last sent: 2026-12-01T04:00 UTC. If this is m
 
 | Source | Kind | Stories (30 days) | Scored 6+ | Newest story | Last run |
 |---|---|---|---|---|---|
-| A Collected Man | watch | 0 | 0 | never | ok |
 | IPKat | general | 0 | 0 | never | ok |
 | World Trademark Review | general | 0 | 0 | never | ok |
-| Independ Horology | watch | 0 | 0 | never | ok |
 | (un)Complicated | watch | 0 | 0 | never | sent in via newsletters.json |
 | Kilian Eisenegger | watch | 0 | 0 | never | sent in via newsletters.json |
 | Performance Watch Review | watch | 0 | 0 | never | sent in via newsletters.json |
@@ -47,14 +45,15 @@ Newsletter list (newsletters.json) last sent: 2026-12-01T04:00 UTC. If this is m
 | Swissinfo (English) | general | 3 | 0 | 2026-11-29 | ok |
 | Business of Fashion | general | 3 | 1 | 2026-11-24 | ok |
 | Jing Daily | general | 3 | 2 | 2026-11-23 | ok |
+| WorldTempus | watch | 3 | 2 | 2026-11-21 | ok |
 | WWD | general | 4 | 3 | 2026-11-17 | ok |
 | Luxury Daily | general | 5 | 0 | 2026-11-24 | ok |
 | Agefi | general | 5 | 0 | 2026-11-18 | ok |
-| JCK | general | 5 | 2 | 2026-11-30 | ok |
 | RTS Info | general | 5 | 2 | 2026-11-28 | ok |
 | Bilan | general | 5 | 2 | 2026-11-30 | ok |
 | Coronet | watch | 5 | 4 | 2026-11-27 | ok |
 | ScrewDownCrown | watch | 6 | 1 | 2026-11-30 | ok |
+| JCK | general | 6 | 2 | 2026-11-30 | ok |
 | Arcinfo | general | 6 | 3 | 2026-11-19 | ok |
 | Wallpaper | general | 7 | 0 | 2026-11-25 | ok |
 | 24 heures | general | 7 | 4 | 2026-11-29 | ok |
@@ -63,12 +62,14 @@ Newsletter list (newsletters.json) last sent: 2026-12-01T04:00 UTC. If this is m
 | A Timely Perspective | watch | 10 | 0 | 2026-11-30 | ok |
 | Unpolished | watch | 10 | 4 | 2026-11-30 | ok |
 | Swisswatches Magazine | watch | 13 | 7 | 2026-11-26 | ok |
+| The Hour Markers | watch | 15 | 0 | 2026-12-01 | ok |
 | Le Temps | general | 15 | 7 | 2026-11-30 | ok |
 | Time and Watches | watch | 18 | 0 | 2026-11-30 | ok |
 | GQ watches | general | 18 | 1 | 2026-11-30 | ok |
 | WatchPro USA | watch | 23 | 9 | 2026-11-30 | ok |
 | FH (Swiss watch federation) | watch | 24 | 0 | 2026-11-16 | ok |
 | Watchonista | watch | 25 | 0 | 2026-11-13 | ok |
+| National Jeweler | general | 25 | 0 | 2026-12-01 | ok |
 | Deployant | watch | 29 | 2 | 2026-11-30 | ok |
 | Revolution | watch | 34 | 3 | 2026-11-30 | ok |
 | Robb Report | watch | 34 | 10 | 2026-11-30 | ok |
@@ -95,14 +96,12 @@ Stories that came in through the search phrases, grouped by website. High counts
 |---|---|---|---|---|---|
 | artdaily.com | Artdaily | 6 | 6 | 8.5 | Christie's delivers its highest watch auction total ever achieving more than US$ 58 millio |
 | note.com | note | 24 | 3 | 3.0 | Speculative Fever Revealed by the Resale of the AP x Swatch "Royal Pop" |
-| marketscreener.com | MarketScreener | 5 | 3 | 6.0 | Richemont stresses importance of natural gem stones, doesn't comment on De Beers links |
-| thehourmarkers.com | thehourmarkers | 5 | 3 | 5.8 | How Chanel Is Assembling Swiss Watchmaking’s Most Clever Portfolio |
+| marketscreener.com | MarketScreener | 4 | 3 | 6.5 | Richemont stresses importance of natural gem stones, doesn't comment on De Beers links |
 | wiwo.de | WirtschaftsWoche | 3 | 2 | 5.7 | Watch dossier: How a car mechanic brought watches and cars together |
 | bilanz.ch | Bilanz | 2 | 2 | 8.0 | Patek boss snaps up luxury property for 38 million |
 | witness.co.za | The Witness | 2 | 2 | 8.0 | WATCH - PMB Mall employees feared for their lives during jewellery store robbery |
 | ilmattino.it | Il Mattino | 2 | 2 | 6.5 | Schumacher's F.P. Journe watches achieve record sales at Christie's |
 | capital.de | Capital | 2 | 2 | 7.5 | Hublot founder misses the old elegance of his watch brand |
-| en.worldtempus.com | WorldTempus | 2 | 2 | 6.5 | Letter from the editor: Grand Prix – What Happened? |
 | en.ilsole24ore.com | en.ilsole24ore | 2 | 2 | 8.0 | Watches: the agreement with Switzerland is set to boost sales in China |
 | ajupress.com | Aju Press | 2 | 2 | 7.5 | Rolex leads Swiss watch market while China demand slips |
 | lepoint.fr | Le Point | 6 | 1 | 3.3 | Bandit watches at auction: justice sells off the loot |
@@ -133,3 +132,5 @@ Stories that came in through the search phrases, grouped by website. High counts
 | khaleejtimes.com | Khaleej Times | 1 | 1 | 7.0 | Dubai woman fined, ordered to repay Dh700,000 after selling fake Patek Philippe watch |
 | markets.businessinsider.com | Markets Insider | 1 | 1 | 7.0 | First Watch Restaurant Group, Inc. to Host Inaugural Investor Day on Thursday, November 12 |
 | telanganatoday.com | Telangana Today | 1 | 1 | 8.0 | Man held for selling counterfeit iPhones, Apple watches to customers |
+| siasat.com | The Siasat Daily | 1 | 1 | 8.0 | Hyderabad: Man held for selling fake iPhones, Apple Watches |
+| thehindu.com | The Hindu | 1 | 1 | 8.0 | Man held for selling counterfeit iPhones, Apple Watches |
