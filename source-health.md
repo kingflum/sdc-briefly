@@ -1,8 +1,8 @@
 # Source health
 
-Updated 01 Dec 2026 17:05 UTC. Counts are stories found in the last 30 days.
+Updated 02 Dec 2026 05:12 UTC. Counts are stories found in the last 30 days.
 
-Newsletter list (newsletters.json) last sent: 2026-12-01T04:00 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
+Newsletter list (newsletters.json) last sent: 2026-12-02T04:00 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
 ## Sources on the list
 
@@ -15,7 +15,6 @@ Newsletter list (newsletters.json) last sent: 2026-12-01T04:00 UTC. If this is m
 | Performance Watch Review | watch | 0 | 0 | never | sent in via newsletters.json |
 | Remontoir | watch | 0 | 0 | never | sent in via newsletters.json |
 | Scaramanga's Den | watch | 0 | 0 | never | sent in via newsletters.json |
-| Watch Lover | watch | 0 | 0 | never | sent in via newsletters.json |
 | Wired | general | 0 | 0 | never | ok |
 | Futurism | general | 0 | 0 | never | ok |
 | New York Times (Business) | general | 0 | 0 | never | ok |
@@ -28,13 +27,12 @@ Newsletter list (newsletters.json) last sent: 2026-12-01T04:00 UTC. If this is m
 | Sfwatchlover | watch | 1 | 0 | 2026-11-23 | sent in via newsletters.json |
 | SWIMPRUF | watch | 1 | 0 | 2026-11-27 | sent in via newsletters.json |
 | The Sunday Reserve | watch | 1 | 0 | 2026-11-29 | sent in via newsletters.json |
+| Watch Lover | watch | 1 | 0 | 2026-12-01 | sent in via newsletters.json |
 | Miss Tweed | general | 1 | 1 | 2026-11-16 | ok |
 | The Fashion Law | general | 1 | 1 | 2026-11-06 | ok |
 | Split Seconds (Jack Forster) | watch | 1 | 1 | 2026-11-22 | sent in via newsletters.json |
 | Free Sprung | watch | 1 | 1 | 2026-11-22 | sent in via newsletters.json |
 | The Grumpy Watch Collector | watch | 1 | 1 | 2026-11-24 | sent in via newsletters.json |
-| Professional Watches | watch | 2 | 0 | 2026-11-19 | ok |
-| The Time Bum | watch | 2 | 0 | 2026-11-22 | ok |
 | The Fourth Wheel | watch | 2 | 0 | 2026-11-27 | ok |
 | Pointless Complication | watch | 2 | 0 | 2026-11-29 | sent in via newsletters.json |
 | Wall Street Journal | general | 2 | 1 | 2026-12-01 | ok |
@@ -42,10 +40,12 @@ Newsletter list (newsletters.json) last sent: 2026-12-01T04:00 UTC. If this is m
 | Quill & Pad | watch | 3 | 0 | 2026-11-28 | ok |
 | Escapement Magazine | watch | 3 | 0 | 2026-11-12 | FAILED |
 | Hairspring Finds | watch | 3 | 0 | 2026-11-21 | FAILED |
+| Professional Watches | watch | 3 | 0 | 2026-12-01 | ok |
 | Swissinfo (French) | general | 3 | 0 | 2026-11-14 | ok |
 | Swissinfo (English) | general | 3 | 0 | 2026-11-29 | ok |
+| The Time Bum | watch | 3 | 0 | 2026-12-02 | ok |
 | Business of Fashion | general | 3 | 1 | 2026-11-24 | ok |
-| Jing Daily | general | 3 | 2 | 2026-11-23 | ok |
+| Jing Daily | general | 3 | 2 | 2026-11-23 | FAILED |
 | WorldTempus | watch | 3 | 2 | 2026-11-21 | ok |
 | WWD | general | 4 | 3 | 2026-11-17 | ok |
 | Luxury Daily | general | 5 | 0 | 2026-11-24 | ok |
@@ -58,30 +58,30 @@ Newsletter list (newsletters.json) last sent: 2026-12-01T04:00 UTC. If this is m
 | Wallpaper | general | 7 | 0 | 2026-11-25 | ok |
 | 24 heures | general | 7 | 4 | 2026-11-29 | ok |
 | Scottish Watches | watch | 8 | 0 | 2026-11-30 | ok |
-| WristReview | watch | 8 | 1 | 2026-11-30 | ok |
+| WristReview | watch | 8 | 1 | 2026-11-30 | FAILED |
 | Arcinfo | general | 8 | 4 | 2026-12-01 | ok |
-| A Timely Perspective | watch | 10 | 0 | 2026-11-30 | ok |
 | Unpolished | watch | 10 | 4 | 2026-11-30 | ok |
-| Swisswatches Magazine | watch | 13 | 7 | 2026-11-26 | ok |
-| Le Temps | general | 16 | 7 | 2026-12-01 | ok |
-| GQ watches | general | 18 | 1 | 2026-11-30 | ok |
+| A Timely Perspective | watch | 11 | 0 | 2026-12-01 | ok |
+| Swisswatches Magazine | watch | 14 | 7 | 2026-12-01 | ok |
+| Le Temps | general | 18 | 8 | 2026-12-02 | ok |
 | Time and Watches | watch | 19 | 0 | 2026-12-01 | ok |
+| GQ watches | general | 20 | 1 | 2026-12-01 | ok |
 | WatchPro USA | watch | 23 | 9 | 2026-11-30 | ok |
 | FH (Swiss watch federation) | watch | 24 | 0 | 2026-11-16 | ok |
 | Watchonista | watch | 25 | 0 | 2026-11-13 | ok |
 | National Jeweler | general | 25 | 0 | 2026-12-01 | ok |
 | Deployant | watch | 30 | 2 | 2026-12-01 | ok |
-| Robb Report | watch | 34 | 10 | 2026-11-30 | ok |
 | Revolution | watch | 35 | 3 | 2026-12-01 | ok |
+| Robb Report | watch | 35 | 10 | 2026-12-01 | ok |
 | Europa Star | watch | 40 | 5 | 2026-12-01 | ok |
-| Watches by SJX | watch | 45 | 6 | 2026-12-01 | ok |
 | WatchTime | watch | 48 | 1 | 2026-12-01 | ok |
-| Worn & Wound | watch | 50 | 0 | 2026-12-01 | ok |
-| Watch Collecting Lifestyle | watch | 52 | 6 | 2026-11-30 | ok |
-| Two Broke Watch Snobs | watch | 54 | 0 | 2026-12-01 | ok |
-| Hodinkee | watch | 59 | 6 | 2026-12-01 | ok |
+| Watches by SJX | watch | 48 | 6 | 2026-12-02 | ok |
+| Worn & Wound | watch | 52 | 0 | 2026-12-01 | ok |
+| Watch Collecting Lifestyle | watch | 53 | 7 | 2026-12-01 | ok |
+| Two Broke Watch Snobs | watch | 57 | 0 | 2026-12-01 | ok |
+| Hodinkee | watch | 61 | 6 | 2026-12-01 | ok |
 | WatchPro | watch | 62 | 26 | 2026-12-01 | ok |
-| aBlogtoWatch | watch | 64 | 4 | 2026-12-01 | ok |
+| aBlogtoWatch | watch | 65 | 4 | 2026-12-01 | ok |
 | Oracle Time | watch | 72 | 4 | 2026-12-01 | ok |
 | Time+Tide | watch | 76 | 2 | 2026-12-01 | ok |
 | Fratello | watch | 86 | 2 | 2026-12-01 | ok |
@@ -98,7 +98,7 @@ Stories that came in through the search phrases, grouped by website. High counts
 | note.com | note | 23 | 3 | 3.0 | Speculative Fever Revealed by the Resale of the AP x Swatch "Royal Pop" |
 | marketscreener.com | MarketScreener | 4 | 3 | 6.5 | Richemont stresses importance of natural gem stones, doesn't comment on De Beers links |
 | e.vnexpress.net | VnExpress International | 4 | 2 | 4.5 | Two arrested over theft of Chinese tourist's $600,000 Patek Philippe watch in Thailand |
-| wiwo.de | WirtschaftsWoche | 4 | 2 | 5.0 | Watch dossier: How a car mechanic brought watches and cars together |
+| wiwo.de | WirtschaftsWoche | 3 | 2 | 5.7 | Watch dossier: How a car mechanic brought watches and cars together |
 | bilanz.ch | Bilanz | 2 | 2 | 8.0 | Patek boss snaps up luxury property for 38 million |
 | witness.co.za | The Witness | 2 | 2 | 8.0 | WATCH - PMB Mall employees feared for their lives during jewellery store robbery |
 | ilmattino.it | Il Mattino | 2 | 2 | 6.5 | Schumacher's F.P. Journe watches achieve record sales at Christie's |
