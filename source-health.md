@@ -1,6 +1,6 @@
 # Source health
 
-Updated 02 Dec 2026 05:12 UTC. Counts are stories found in the last 30 days.
+Updated 02 Dec 2026 17:16 UTC. Counts are stories found in the last 30 days.
 
 Newsletter list (newsletters.json) last sent: 2026-12-02T04:00 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
@@ -45,7 +45,7 @@ Newsletter list (newsletters.json) last sent: 2026-12-02T04:00 UTC. If this is m
 | Swissinfo (English) | general | 3 | 0 | 2026-11-29 | ok |
 | The Time Bum | watch | 3 | 0 | 2026-12-02 | ok |
 | Business of Fashion | general | 3 | 1 | 2026-11-24 | ok |
-| Jing Daily | general | 3 | 2 | 2026-11-23 | FAILED |
+| Jing Daily | general | 3 | 2 | 2026-11-23 | ok |
 | WorldTempus | watch | 3 | 2 | 2026-11-21 | ok |
 | WWD | general | 4 | 3 | 2026-11-17 | ok |
 | Luxury Daily | general | 5 | 0 | 2026-11-24 | ok |
@@ -54,39 +54,39 @@ Newsletter list (newsletters.json) last sent: 2026-12-02T04:00 UTC. If this is m
 | ScrewDownCrown | watch | 6 | 1 | 2026-11-30 | ok |
 | JCK | general | 6 | 2 | 2026-11-30 | ok |
 | Bilan | general | 6 | 3 | 2026-11-30 | ok |
-| Coronet | watch | 6 | 5 | 2026-12-01 | ok |
 | Wallpaper | general | 7 | 0 | 2026-11-25 | ok |
 | 24 heures | general | 7 | 4 | 2026-11-29 | ok |
+| Coronet | watch | 7 | 5 | 2026-12-02 | ok |
 | Scottish Watches | watch | 8 | 0 | 2026-11-30 | ok |
-| WristReview | watch | 8 | 1 | 2026-11-30 | FAILED |
 | Arcinfo | general | 8 | 4 | 2026-12-01 | ok |
+| WristReview | watch | 10 | 2 | 2026-12-02 | ok |
 | Unpolished | watch | 10 | 4 | 2026-11-30 | ok |
 | A Timely Perspective | watch | 11 | 0 | 2026-12-01 | ok |
-| Swisswatches Magazine | watch | 14 | 7 | 2026-12-01 | ok |
-| Le Temps | general | 18 | 8 | 2026-12-02 | ok |
-| Time and Watches | watch | 19 | 0 | 2026-12-01 | ok |
+| Swisswatches Magazine | watch | 15 | 7 | 2026-12-02 | ok |
+| Le Temps | general | 19 | 8 | 2026-12-02 | ok |
+| Time and Watches | watch | 20 | 0 | 2026-12-02 | ok |
 | GQ watches | general | 20 | 1 | 2026-12-01 | ok |
-| WatchPro USA | watch | 23 | 9 | 2026-11-30 | ok |
 | FH (Swiss watch federation) | watch | 24 | 0 | 2026-11-16 | ok |
 | Watchonista | watch | 25 | 0 | 2026-11-13 | ok |
 | National Jeweler | general | 25 | 0 | 2026-12-01 | ok |
-| Deployant | watch | 30 | 2 | 2026-12-01 | ok |
-| Revolution | watch | 35 | 3 | 2026-12-01 | ok |
+| WatchPro USA | watch | 27 | 10 | 2026-12-02 | ok |
+| Deployant | watch | 31 | 3 | 2026-12-02 | ok |
 | Robb Report | watch | 35 | 10 | 2026-12-01 | ok |
+| Revolution | watch | 38 | 3 | 2026-12-02 | ok |
 | Europa Star | watch | 40 | 5 | 2026-12-01 | ok |
-| WatchTime | watch | 48 | 1 | 2026-12-01 | ok |
 | Watches by SJX | watch | 48 | 6 | 2026-12-02 | ok |
-| Worn & Wound | watch | 52 | 0 | 2026-12-01 | ok |
+| WatchTime | watch | 51 | 1 | 2026-12-02 | ok |
+| Worn & Wound | watch | 53 | 0 | 2026-12-02 | ok |
 | Watch Collecting Lifestyle | watch | 53 | 7 | 2026-12-01 | ok |
-| Two Broke Watch Snobs | watch | 57 | 0 | 2026-12-01 | ok |
-| Hodinkee | watch | 61 | 6 | 2026-12-01 | ok |
+| Two Broke Watch Snobs | watch | 59 | 0 | 2026-12-02 | ok |
+| Hodinkee | watch | 62 | 6 | 2026-12-02 | ok |
 | WatchPro | watch | 62 | 26 | 2026-12-01 | ok |
-| aBlogtoWatch | watch | 65 | 4 | 2026-12-01 | ok |
-| Oracle Time | watch | 72 | 4 | 2026-12-01 | ok |
-| Time+Tide | watch | 76 | 2 | 2026-12-01 | ok |
-| Fratello | watch | 86 | 2 | 2026-12-01 | ok |
+| aBlogtoWatch | watch | 67 | 4 | 2026-12-02 | ok |
+| Oracle Time | watch | 73 | 4 | 2026-12-02 | ok |
+| Time+Tide | watch | 78 | 2 | 2026-12-02 | ok |
 | DC Vintage Watches | watch | 88 | 0 | 2026-11-29 | ok |
-| Monochrome | watch | 89 | 7 | 2026-12-01 | ok |
+| Fratello | watch | 91 | 2 | 2026-12-02 | ok |
+| Monochrome | watch | 93 | 7 | 2026-12-02 | ok |
 
 ## Outlets the news searches found that are not on the list
 
@@ -95,7 +95,7 @@ Stories that came in through the search phrases, grouped by website. High counts
 | Website | Outlet name | Stories (30 days) | Scored 6+ | Average score | Example headline |
 |---|---|---|---|---|---|
 | artdaily.com | Artdaily | 6 | 6 | 8.5 | Christie's delivers its highest watch auction total ever achieving more than US$ 58 millio |
-| note.com | note | 23 | 3 | 3.0 | Speculative Fever Revealed by the Resale of the AP x Swatch "Royal Pop" |
+| note.com | note | 24 | 3 | 3.0 | Speculative Fever Revealed by the Resale of the AP x Swatch "Royal Pop" |
 | marketscreener.com | MarketScreener | 4 | 3 | 6.5 | Richemont stresses importance of natural gem stones, doesn't comment on De Beers links |
 | e.vnexpress.net | VnExpress International | 4 | 2 | 4.5 | Two arrested over theft of Chinese tourist's $600,000 Patek Philippe watch in Thailand |
 | wiwo.de | WirtschaftsWoche | 3 | 2 | 5.7 | Watch dossier: How a car mechanic brought watches and cars together |
@@ -105,6 +105,7 @@ Stories that came in through the search phrases, grouped by website. High counts
 | capital.de | Capital | 2 | 2 | 7.5 | Hublot founder misses the old elegance of his watch brand |
 | en.ilsole24ore.com | en.ilsole24ore | 2 | 2 | 8.0 | Watches: the agreement with Switzerland is set to boost sales in China |
 | ajupress.com | Aju Press | 2 | 2 | 7.5 | Rolex leads Swiss watch market while China demand slips |
+| nzz.ch | Neue Zürcher Zeitung | 2 | 2 | 6.5 | Now Omega also wants to control mechanical watches from the outside – this could save a lo |
 | lepoint.fr | Le Point | 6 | 1 | 3.3 | Bandit watches at auction: justice sells off the loot |
 | luxe.outlookindia.com | luxe.outlookindia | 5 | 1 | 3.0 | Patek Philippe Ref. 3970 Sells For CHF 2Million At Sotheby’s Auction |
 | nytimes.com | The New York Times | 4 | 1 | 4.0 | Is There No End to the Allure of Independent Watchmaking? |
@@ -119,6 +120,7 @@ Stories that came in through the search phrases, grouped by website. High counts
 | ft.com | Financial Times | 2 | 1 | 5.5 | Watchmakers dial into ideas from collector networks |
 | polizei.news | polizei | 2 | 1 | 4.0 | Watches and jewellery seized: police seek the rightful owners |
 | businesstoday.in | Business Today | 2 | 1 | 4.5 | India's luxury watch market is booming. Global brands want a bigger share |
+| zonebourse.com | Zonebourse | 2 | 1 | 6.0 | The president of the Swiss watch federation "unhappy" with US tariffs |
 | ad-hoc-news.de | Ad Hoc News | 2 | 1 | 5.5 | Swatch Group stock: UBS raises target to CHF 204 |
 | blickpunktjuwelier.de | blickpunktjuwelier.de | 2 | 1 | 6.0 | 9.1 percent up: Swiss watch industry keeps gaining pace |
 | thestar.com.my | The Star | 2 | 1 | 5.0 | Grand Prix d'Horlogerie de Genève overhauls its categories |
@@ -132,5 +134,3 @@ Stories that came in through the search phrases, grouped by website. High counts
 | luxus-plus.com | Luxus Plus | 1 | 1 | 8.0 | The Watch Keepers: why is Audemars Piguet launching its own pre-owned watch platform? |
 | khaleejtimes.com | Khaleej Times | 1 | 1 | 7.0 | Dubai woman fined, ordered to repay Dh700,000 after selling fake Patek Philippe watch |
 | markets.businessinsider.com | Markets Insider | 1 | 1 | 7.0 | First Watch Restaurant Group, Inc. to Host Inaugural Investor Day on Thursday, November 12 |
-| telanganatoday.com | Telangana Today | 1 | 1 | 8.0 | Man held for selling counterfeit iPhones, Apple watches to customers |
-| siasat.com | The Siasat Daily | 1 | 1 | 8.0 | Hyderabad: Man held for selling fake iPhones, Apple Watches |
