@@ -1,6 +1,6 @@
 # Source health
 
-Updated 03 Dec 2026 05:16 UTC. Counts are stories found in the last 30 days.
+Updated 03 Dec 2026 08:15 UTC. Counts are stories found in the last 30 days.
 
 Newsletter list (newsletters.json) last sent: 2026-12-03T04:00 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
@@ -57,8 +57,8 @@ Newsletter list (newsletters.json) last sent: 2026-12-03T04:00 UTC. If this is m
 | JCK | general | 7 | 3 | 2026-12-01 | ok |
 | 24 heures | general | 7 | 4 | 2026-11-29 | ok |
 | Coronet | watch | 7 | 5 | 2026-12-02 | ok |
-| Scottish Watches | watch | 8 | 0 | 2026-11-30 | ok |
 | Arcinfo | general | 8 | 4 | 2026-12-01 | ok |
+| Scottish Watches | watch | 10 | 0 | 2026-12-03 | ok |
 | WristReview | watch | 10 | 2 | 2026-12-02 | ok |
 | Unpolished | watch | 10 | 4 | 2026-11-30 | ok |
 | A Timely Perspective | watch | 11 | 0 | 2026-12-01 | ok |
@@ -79,14 +79,14 @@ Newsletter list (newsletters.json) last sent: 2026-12-03T04:00 UTC. If this is m
 | Worn & Wound | watch | 54 | 0 | 2026-12-02 | ok |
 | Watch Collecting Lifestyle | watch | 55 | 7 | 2026-12-03 | ok |
 | Two Broke Watch Snobs | watch | 59 | 0 | 2026-12-02 | ok |
-| WatchPro | watch | 62 | 26 | 2026-12-01 | ok |
+| WatchPro | watch | 63 | 26 | 2026-12-02 | ok |
 | Hodinkee | watch | 64 | 6 | 2026-12-02 | ok |
-| aBlogtoWatch | watch | 68 | 4 | 2026-12-02 | ok |
-| Oracle Time | watch | 73 | 4 | 2026-12-02 | ok |
+| aBlogtoWatch | watch | 69 | 4 | 2026-12-03 | ok |
+| Oracle Time | watch | 74 | 4 | 2026-12-03 | ok |
 | Time+Tide | watch | 79 | 3 | 2026-12-03 | ok |
 | DC Vintage Watches | watch | 88 | 0 | 2026-11-29 | ok |
-| Fratello | watch | 92 | 2 | 2026-12-03 | ok |
-| Monochrome | watch | 94 | 7 | 2026-12-02 | ok |
+| Fratello | watch | 93 | 2 | 2026-12-03 | ok |
+| Monochrome | watch | 95 | 7 | 2026-12-03 | ok |
 
 ## Outlets the news searches found that are not on the list
 
