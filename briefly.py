@@ -277,6 +277,10 @@ def parse_feed(body):
                 d["date"] = txt
             elif n == "source" and txt:
                 d["publisher"] = txt
+            elif n == "group" and not d["desc"]:      # YouTube keeps the video description in media:group
+                d["desc"] = next(((g.text or "").strip() for g in c if local(g.tag) == "description"), "")
+        if "youtube.com/shorts/" in d["link"]:       # skip YouTube Shorts; keep full videos only
+            continue
         if d["title"] and d["link"]:
             items.append(d)
     return items

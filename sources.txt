@@ -130,3 +130,14 @@ DC Vintage Watches | https://www.dcvintagewatches.com/pages-sitemap.xml | watch
 WorldTempus | https://en.worldtempus.com | watch
 National Jeweler | https://nationaljeweler.com | general
 The 1916 Company | https://www.the1916company.com/blog/all-articles/ | watch
+# YouTube channels: each address is the channel's own feed of new videos (Shorts are skipped)
+Movement (YouTube) | https://www.youtube.com/feeds/videos.xml?channel_id=UCll6fLc5O2mG_Uowjt84hCg | watch
+Dialed Society (YouTube) | https://www.youtube.com/feeds/videos.xml?channel_id=UCCtWmbFG3QV_gyEUQyn61-A | watch
+This Watch, That Watch (YouTube) | https://www.youtube.com/feeds/videos.xml?channel_id=UCq3O2WzAtAEAXP8BU1lifxA | watch
+aBlogtoWatch (YouTube) | https://www.youtube.com/feeds/videos.xml?channel_id=UCfaFafye0-ftr3roPVRU-Fg | watch
+Fratello (YouTube) | https://www.youtube.com/feeds/videos.xml?channel_id=UCw95ddMBmNGGOFA5m1j96GA | watch
+Hodinkee (YouTube) | https://www.youtube.com/feeds/videos.xml?channel_id=UCZnVGL3UzxeC1LMrJGcI0Cg | watch
+Justin Hast (YouTube) | https://www.youtube.com/feeds/videos.xml?channel_id=UC-a6gDTDCsmLJ4_Y4G0QGIQ | watch
+Chisholm Hunter (YouTube) | https://www.youtube.com/feeds/videos.xml?channel_id=UC3HNPqniYhBOrROu8SysD0g | watch
+Teddy Baldassarre (YouTube) | https://www.youtube.com/feeds/videos.xml?channel_id=UCLGp7H4XuzA9TLJ0L4PUx8w | watch
+Watchfinder & Co. (YouTube) | https://www.youtube.com/feeds/videos.xml?channel_id=UCLaoR2K7Dsa_KUK-DVpdZZA | watch
