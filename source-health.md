@@ -1,6 +1,6 @@
 # Source health
 
-Updated 04 Dec 2026 10:51 UTC. Counts are stories found in the last 30 days.
+Updated 04 Dec 2026 10:55 UTC. Counts are stories found in the last 30 days.
 
 Newsletter list (newsletters.json) last sent: 2026-12-04T04:12 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
@@ -42,9 +42,9 @@ Newsletter list (newsletters.json) last sent: 2026-12-04T04:12 UTC. If this is m
 | The Grumpy Watch Collector | watch | 1 | 1 | 2026-11-24 | sent in via newsletters.json |
 | Escapement Magazine | watch | 2 | 0 | 2026-11-12 | FAILED |
 | Pointless Complication | watch | 2 | 0 | 2026-11-29 | sent in via newsletters.json |
-| aBlogtoWatch (YouTube) | watch | 2 | 0 | 2026-12-04 | ok |
 | Justin Hast (YouTube) | watch | 2 | 0 | 2026-12-02 | ok |
 | Wall Street Journal | general | 2 | 1 | 2026-12-01 | ok |
+| aBlogtoWatch (YouTube) | watch | 2 | 1 | 2026-12-04 | ok |
 | The Watchmaker's Daughter | watch | 2 | 2 | 2026-11-24 | sent in via newsletters.json |
 | Quill & Pad | watch | 3 | 0 | 2026-11-28 | ok |
 | Professional Watches | watch | 3 | 0 | 2026-12-01 | ok |
