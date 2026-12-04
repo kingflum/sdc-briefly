@@ -1,6 +1,6 @@
 # Source health
 
-Updated 04 Dec 2026 10:55 UTC. Counts are stories found in the last 30 days.
+Updated 04 Dec 2026 11:42 UTC. Counts are stories found in the last 30 days.
 
 Newsletter list (newsletters.json) last sent: 2026-12-04T04:12 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
@@ -62,10 +62,10 @@ Newsletter list (newsletters.json) last sent: 2026-12-04T04:12 UTC. If this is m
 | RTS Info | general | 5 | 2 | 2026-11-28 | ok |
 | Luxury Daily | general | 6 | 0 | 2026-12-02 | ok |
 | Bilan | general | 6 | 3 | 2026-11-30 | ok |
-| Wallpaper | general | 7 | 0 | 2026-11-25 | ok |
 | ScrewDownCrown | watch | 7 | 1 | 2026-12-04 | ok |
 | JCK | general | 7 | 3 | 2026-12-01 | ok |
 | Coronet | watch | 7 | 5 | 2026-12-02 | ok |
+| Wallpaper | general | 8 | 0 | 2026-12-04 | ok |
 | Arcinfo | general | 8 | 4 | 2026-12-03 | ok |
 | 24 heures | general | 8 | 4 | 2026-12-03 | ok |
 | Unpolished | watch | 10 | 4 | 2026-11-30 | ok |
@@ -93,7 +93,7 @@ Newsletter list (newsletters.json) last sent: 2026-12-04T04:12 UTC. If this is m
 | WatchPro | watch | 68 | 27 | 2026-12-04 | ok |
 | aBlogtoWatch | watch | 69 | 4 | 2026-12-04 | ok |
 | Oracle Time | watch | 76 | 4 | 2026-12-03 | ok |
-| Time+Tide | watch | 80 | 3 | 2026-12-04 | ok |
+| Time+Tide | watch | 79 | 3 | 2026-12-04 | ok |
 | DC Vintage Watches | watch | 88 | 0 | 2026-11-29 | ok |
 | Fratello | watch | 97 | 2 | 2026-12-04 | ok |
 | Monochrome | watch | 99 | 7 | 2026-12-04 | ok |
@@ -138,9 +138,9 @@ Stories that came in through the search phrases, grouped by website. High counts
 | blickpunktjuwelier.de | blickpunktjuwelier.de | 2 | 1 | 6.0 | 9.1 percent up: Swiss watch industry keeps gaining pace |
 | thestar.com.my | The Star | 2 | 1 | 5.0 | Grand Prix d'Horlogerie de Genève overhauls its categories |
 | rtn.ch | RTN | 2 | 1 | 6.0 | A study to better understand the watch ecosystem |
+| macommune.info | macommune.info | 2 | 1 | 3.5 | Doubs: the Doubs watchmaking basin rewarded for its collaborative innovation project |
 | tf1info.fr | TF1 INFO | 1 | 1 | 7.0 | “We need 2 million euros”: the Paris Observatory calls for donations to replace its “end o |
 | iz.ru | Izvestia | 1 | 1 | 8.0 | The United States increased exports of watches to Russia by a third in September |
 | salonprivemag.com | Salon Privé Magazine | 1 | 1 | 8.0 | Swiss Watch Exports Rise for a Fourth Month as Shipments to Britain Slip Before Christmas |
 | billionaires.africa | billionaires | 1 | 1 | 9.0 | South African billionaire Johann Rupert's Richemont eyes De Beers as Botswana doubles stak |
 | businessmirror.com.ph | BusinessMirror | 1 | 1 | 7.0 | China crackdown pushes wealthy to gold, lifting HK jewelry sales |
-| luxus-plus.com | Luxus Plus | 1 | 1 | 8.0 | The Watch Keepers: why is Audemars Piguet launching its own pre-owned watch platform? |
