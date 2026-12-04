@@ -648,12 +648,30 @@ def words(r):
                if len(w) > 2 and w not in STOP)
 
 
+# Sites that republish other outlets' stories (often rewritten under a new headline). When the same
+# story turns up from one of these and from the outlet that wrote it, the original is the one kept.
+RESHARERS = ("msn.com", "yahoo.com", "aol.com", "flipboard.com", "newsbreak.com", "ground.news",
+             "news.google.com", "headtopics.com", "inkl.com")
+
+
+def is_copy(r):
+    host = urllib.parse.urlsplit(r["url"] or "").netloc.lower()
+    return 1 if (" on MSN" in (r["source"] or "") or any(host == h or host.endswith("." + h) for h in RESHARERS)) else 0
+
+
+def keep_best(con, keep, others):
+    """The kept copy takes the highest score any copy of the story got, unless its score was set by hand."""
+    top = max([con.execute("SELECT score FROM items WHERE id=?", (i,)).fetchone()[0] or 0 for i in [keep] + others])
+    con.execute("UPDATE items SET score=MAX(COALESCE(score,0),?) WHERE id=? AND mine IS NULL", (top, keep))
+
+
 def dedupe(con):
     """Mark later reports of the same story as duplicates of the best one."""
     since = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=6)).isoformat()
     rows = con.execute("SELECT * FROM items WHERE found>=? AND hidden=0 AND dup_of IS NULL "
                        "ORDER BY (kind='search'), score DESC, published", (since,)).fetchall()
-    keep = []
+    rows = sorted(rows, key=is_copy)   # originals before republished copies; otherwise order unchanged
+    keep, dups = [], {}
     for r in rows:
         w = words(r)
         for k, kw in keep:
@@ -661,9 +679,12 @@ def dedupe(con):
             if both >= 3 and both / max(1, len(w | kw)) >= 0.4:
                 if not r["picked"]:
                     con.execute("UPDATE items SET dup_of=?, hidden=1 WHERE id=?", (k, r["id"]))
+                    dups.setdefault(k, []).append(r["id"])
                 break
         else:
             keep.append((r["id"], w))
+    for k, others in dups.items():
+        keep_best(con, k, others)
     con.commit()
 
 
@@ -676,7 +697,9 @@ would not have seen. Scores above 7 (8-10) are only for genuinely new informatio
 made public in roughly the last week that was not known before (a new result, deal, filing, ruling,
 appointment, closure, record or figure). A piece that only recombines facts already public, with no new
 event behind it (a "how brand X is building its empire" overview, an explainer, a recap, an opinion
-built on old news), is not news: score it 1-2 however important its subject sounds. Score in the middle (5-6): important launches that collectors will talk about (a new
+built on old news), is not news: score it 1-2 however important its subject sounds. A piece that reports
+new figures or data (marketplace or sales data, market share, survey results, prices paid) is new
+information even when it is written up as a trend story: score it as business news (7+). Score in the middle (5-6): important launches that collectors will talk about (a new
 reference from Rolex, Patek Philippe, AP, Lange and peers, or a major independent's new or first watch),
 thoughtful features, history and interviews. Score low (1-4): routine new releases, hands-on reviews,
 listicles, buying and gift guides, deals, sponsored posts, celebrity wrist-spotting.
@@ -752,7 +775,7 @@ def ai_score(con, ids):
 def ai_dedupe(con):
     """Ask the AI which visible stories from the last 8 days are the same news; keep the best of each."""
     since = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=8)).isoformat()
-    rows = con.execute("SELECT id,source,title,title_en,score,kind FROM items WHERE hidden=0 AND dup_of IS NULL "
+    rows = con.execute("SELECT id,url,source,title,title_en,score,kind FROM items WHERE hidden=0 AND dup_of IS NULL "
                        "AND published>=? ORDER BY id", (since,)).fetchall()
     if len(rows) < 2:
         return 0
@@ -769,11 +792,12 @@ def ai_dedupe(con):
         g = [int(x) for x in g if int(x) in by]
         if len(g) < 2:
             continue
-        keep = sorted(g, key=lambda x: (-(by[x]["score"] or 0), by[x]["kind"] == "search", x))[0]
+        keep = sorted(g, key=lambda x: (is_copy(by[x]), -(by[x]["score"] or 0), by[x]["kind"] == "search", x))[0]
         for x in g:
             if x != keep:
                 con.execute("UPDATE items SET dup_of=?, hidden=1 WHERE id=? AND picked=0", (keep, x))
                 merged += 1
+        keep_best(con, keep, [x for x in g if x != keep])
     con.commit()
     return merged
 
