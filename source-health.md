@@ -1,6 +1,6 @@
 # Source health
 
-Updated 04 Dec 2026 16:18 UTC. Counts are stories found in the last 30 days.
+Updated 04 Dec 2026 19:55 UTC. Counts are stories found in the last 30 days.
 
 Newsletter list (newsletters.json) last sent: 2026-12-04T04:12 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
@@ -68,13 +68,13 @@ Newsletter list (newsletters.json) last sent: 2026-12-04T04:12 UTC. If this is m
 | Arcinfo | general | 8 | 4 | 2026-12-03 | ok |
 | 24 heures | general | 8 | 4 | 2026-12-03 | ok |
 | Coronet | watch | 8 | 5 | 2026-12-04 | ok |
-| Unpolished | watch | 10 | 4 | 2026-11-30 | ok |
+| Unpolished | watch | 9 | 3 | 2026-11-30 | ok |
 | Scottish Watches | watch | 11 | 0 | 2026-12-04 | ok |
-| A Timely Perspective | watch | 12 | 1 | 2026-12-03 | ok |
 | WristReview | watch | 12 | 2 | 2026-12-04 | ok |
+| A Timely Perspective | watch | 13 | 1 | 2026-12-04 | ok |
 | Swisswatches Magazine | watch | 16 | 7 | 2026-12-03 | ok |
 | Le Temps | general | 19 | 8 | 2026-12-02 | ok |
-| GQ watches | general | 20 | 1 | 2026-12-01 | ok |
+| GQ watches | general | 21 | 1 | 2026-12-04 | ok |
 | Time and Watches | watch | 22 | 0 | 2026-12-04 | ok |
 | FH (Swiss watch federation) | watch | 24 | 0 | 2026-11-16 | ok |
 | Watchonista | watch | 25 | 0 | 2026-11-13 | ok |
@@ -88,15 +88,15 @@ Newsletter list (newsletters.json) last sent: 2026-12-04T04:12 UTC. If this is m
 | Watch Collecting Lifestyle | watch | 56 | 7 | 2026-12-04 | ok |
 | Worn & Wound | watch | 57 | 0 | 2026-12-04 | ok |
 | WatchTime | watch | 57 | 2 | 2026-12-04 | ok |
-| Hodinkee | watch | 68 | 6 | 2026-12-04 | ok |
-| Two Broke Watch Snobs | watch | 69 | 0 | 2026-12-04 | ok |
-| aBlogtoWatch | watch | 69 | 4 | 2026-12-04 | ok |
+| aBlogtoWatch | watch | 68 | 4 | 2026-12-04 | FAILED |
+| Hodinkee | watch | 69 | 6 | 2026-12-04 | ok |
 | WatchPro | watch | 69 | 28 | 2026-12-04 | ok |
+| Two Broke Watch Snobs | watch | 70 | 0 | 2026-12-04 | ok |
 | Oracle Time | watch | 77 | 4 | 2026-12-04 | ok |
 | Time+Tide | watch | 78 | 3 | 2026-12-04 | ok |
 | DC Vintage Watches | watch | 88 | 0 | 2026-11-29 | ok |
 | Fratello | watch | 99 | 2 | 2026-12-04 | ok |
-| Monochrome | watch | 101 | 7 | 2026-12-04 | ok |
+| Monochrome | watch | 102 | 7 | 2026-12-04 | ok |
 
 ## Outlets the news searches found that are not on the list
 
@@ -120,7 +120,7 @@ Stories that came in through the search phrases, grouped by website. High counts
 | bazonline.ch | Basler Zeitung | 2 | 2 | 7.0 | Break-in at Bucherer Basel: four men arrested |
 | lepoint.fr | Le Point | 6 | 1 | 3.3 | Bandit watches at auction: justice sells off the loot |
 | luxe.outlookindia.com | luxe.outlookindia | 5 | 1 | 3.0 | Patek Philippe Ref. 3970 Sells For CHF 2Million At Sotheby’s Auction |
-| aol.com | AOL | 5 | 1 | 3.2 | Tom Brady Caught Wearing a $720K Watch He Already Sold |
+| aol.com | AOL | 4 | 1 | 3.2 | Tom Brady Caught Wearing a $720K Watch He Already Sold |
 | nytimes.com | The New York Times | 4 | 1 | 4.0 | Is There No End to the Allure of Independent Watchmaking? |
 | estrepublicain.fr | L'Est Républicain | 3 | 1 | 6.0 | Accueil Economie Économie The axe has fallen, 91 jobs cut at watchmaker Zenith: "It's one  |
 | blick.ch | Blick | 3 | 1 | 5.0 | Christian Selmoni, the dandy who refused to run Vacheron Constantin |
