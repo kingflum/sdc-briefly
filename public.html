@@ -71,7 +71,7 @@ footer a.sdc{color:var(--o);font-weight:600}
     <span class="count" id="count"></span>
     <a class="arch" href="/archive.html">Archive, day by day</a>
   </div>
-  <p class="note"><span class="sc hi dot"><i>x</i></span>The number in the circle is a newsworthiness score out of 10. Business, legal and industry news scores higher; watch reviews and new releases score lower.</p>
+  <p class="note"><span class="sc hi dot"><i>x</i></span>The number in the circle is a newsworthiness score out of 10. Business, legal and industry news scores higher; watch reviews and new releases score lower. S marks ScrewDownCrown's own posts.</p>
 </div></header>
 <main class="wrap" id="list">
 __LIST__
@@ -95,7 +95,7 @@ function draw(){
   document.getElementById('count').textContent=l.length+' stories, last 3 weeks';
   const days={};l.forEach(i=>(days[i.d]=days[i.d]||[]).push(i));
   const out=Object.keys(days).sort().reverse().map(d=>`<h2>${dayName(d)}</h2>`+days[d].sort((a,b)=>b.n-a.n).map(i=>
-    `<div class="it"><div class="sc ${i.n>=7?'hi':''}" title="Newsworthiness score out of 10">${i.n}</div><div><a href="${esc(tag(i.u))}" target="_blank" rel="noopener">${esc(i.t)}</a>
+    `<div class="it">${i.o?'<div class="sc hi" title="ScrewDownCrown&#39;s own post">S</div>':`<div class="sc ${i.n>=7?'hi':''}" title="Newsworthiness score out of 10">${i.n}</div>`}<div><a href="${esc(tag(i.u))}" target="_blank" rel="noopener">${esc(i.t)}</a>
     <div class="meta">${esc(i.s)}${i.x?' · translated headline':''}${i.a.length?' · also: '+esc(i.a.join(', ')):''}</div></div></div>`).join('')).join('');
   document.getElementById('list').innerHTML=out||'<div class="empty">Nothing matches. Try “Everything”.</div>';
 }

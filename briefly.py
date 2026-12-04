@@ -789,19 +789,22 @@ def _esc(t):
 
 
 def _story_rows(con, since=None, until=None, min_score=0):
-    q = "SELECT * FROM items WHERE hidden=0 AND dup_of IS NULL"
+    # SDC's own posts always show, whatever the AI made of them, and always rank as Best
+    own = "url LIKE 'https://www.screwdowncrown.com/%'"
+    q = "SELECT * FROM items WHERE ((hidden=0 AND dup_of IS NULL) OR %s)" % own
     args = []
     if since:
         q += " AND published>=?"; args.append(since)
     if until:
         q += " AND published<?"; args.append(until)
-    q += " AND score>=? ORDER BY published DESC"; args.append(min_score)
+    q += " AND (score>=? OR %s) ORDER BY published DESC" % own; args.append(min_score)
     rows = con.execute(q, args).fetchall()
     also = {}
     for r in con.execute("SELECT dup_of, source FROM items WHERE dup_of IS NOT NULL"):
         also.setdefault(int(r["dup_of"]), set()).add(r["source"])
     return [{"t": r["title_en"] or r["title"], "u": r["url"], "s": r["source"], "d": r["published"][:10],
-             "n": round(r["score"] or 0), "g": r["tag"] or "", "x": 1 if r["title_en"] else 0,
+             "n": 10 if is_own(r["url"]) else round(r["score"] or 0), "o": 1 if is_own(r["url"]) else 0,
+             "g": r["tag"] or "", "x": 1 if r["title_en"] else 0,
              "a": sorted(also.get(r["id"], set()) - {r["source"]})[:4]} for r in rows]
 
 
@@ -814,6 +817,10 @@ TRACKING = re.compile(r"^(utm_\w+|fbclid|gclid|gbraid|wbraid|dclid|msclkid|yclid
                       r"_hsenc|_hsmi|mkt_tok|ocid|cmpid|ref|ref_src|ref_url|referrer|s_cid|smid|smtyp|"
                       r"sr_share|at_medium|at_campaign|at_custom\d*|guccounter|guce_referrer\w*|li_fat_id|"
                       r"spm|xtor|ito|icid|_ga|_gl|trk|trkcampaign|soc_src|soc_trk)$", re.I)
+
+
+def is_own(u):
+    return urllib.parse.urlsplit(u or "").netloc.lower().endswith("screwdowncrown.com")
 
 
 def tagged(u):
@@ -831,9 +838,11 @@ def tagged(u):
 def _item_html(i):
     meta = _esc(i["s"]) + (" · translated headline" if i["x"] else "") + \
         (" · also: " + _esc(", ".join(i["a"])) if i["a"] else "")
-    return ('<div class="it"><div class="sc %s" title="Newsworthiness score out of 10">%d</div><div>'
+    badge = ('<div class="sc hi" title="ScrewDownCrown\'s own post">S</div>' if i.get("o") else
+             '<div class="sc %s" title="Newsworthiness score out of 10">%d</div>' % ("hi" if i["n"] >= 7 else "", i["n"]))
+    return ('<div class="it">%s<div>'
             '<a href="%s" target="_blank" rel="noopener">%s</a><div class="meta">%s</div></div></div>'
-            % ("hi" if i["n"] >= 7 else "", i["n"], _esc(tagged(i["u"])), _esc(i["t"]), meta))
+            % (badge, _esc(tagged(i["u"])), _esc(i["t"]), meta))
 
 
 def _day_label(d):
