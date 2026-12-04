@@ -680,6 +680,11 @@ built on old news), is not news: score it 1-2 however important its subject soun
 reference from Rolex, Patek Philippe, AP, Lange and peers, or a major independent's new or first watch),
 thoughtful features, history and interviews. Score low (1-4): routine new releases, hands-on reviews,
 listicles, buying and gift guides, deals, sponsored posts, celebrity wrist-spotting.
+Videos (source name ends in "(YouTube)") are commentary, so the old-news rule above does not apply to them:
+a video that analyses the business of watches (a brand's finances, strategy or ownership, pricing, the
+secondary market, the state of the industry) or interviews a watchmaker or industry figure scores 5-6;
+one built on genuinely new information can score higher. Video reviews, collection tours, listicles and
+buying advice score low (1-4), as articles do.
 For each item return score (1-10, 10 = must read), tag (one of: law, business, auction, feature,
 swiss, release, crime, other), why (max 8 words), and hide (true when the item is not really about
 watches or the watch industry, the headline is broken or meaningless, or it is an advert or shop listing).
