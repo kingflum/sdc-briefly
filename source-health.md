@@ -1,8 +1,8 @@
 # Source health
 
-Updated 03 Dec 2026 17:17 UTC. Counts are stories found in the last 30 days.
+Updated 04 Dec 2026 04:23 UTC. Counts are stories found in the last 30 days.
 
-Newsletter list (newsletters.json) last sent: 2026-12-03T04:00 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
+Newsletter list (newsletters.json) last sent: 2026-12-04T04:12 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
 ## Sources on the list
 
@@ -58,11 +58,11 @@ Newsletter list (newsletters.json) last sent: 2026-12-03T04:00 UTC. If this is m
 | 24 heures | general | 7 | 4 | 2026-11-29 | ok |
 | Coronet | watch | 7 | 5 | 2026-12-02 | ok |
 | Arcinfo | general | 8 | 4 | 2026-12-03 | ok |
-| Scottish Watches | watch | 10 | 0 | 2026-12-03 | ok |
-| A Timely Perspective | watch | 10 | 0 | 2026-12-01 | ok |
 | WristReview | watch | 10 | 2 | 2026-12-02 | ok |
 | Unpolished | watch | 10 | 4 | 2026-11-30 | ok |
-| Swisswatches Magazine | watch | 15 | 7 | 2026-12-02 | ok |
+| Scottish Watches | watch | 11 | 0 | 2026-12-04 | ok |
+| A Timely Perspective | watch | 12 | 1 | 2026-12-03 | ok |
+| Swisswatches Magazine | watch | 16 | 7 | 2026-12-03 | ok |
 | Le Temps | general | 19 | 8 | 2026-12-02 | ok |
 | GQ watches | general | 20 | 1 | 2026-12-01 | ok |
 | Time and Watches | watch | 21 | 0 | 2026-12-03 | ok |
@@ -74,19 +74,19 @@ Newsletter list (newsletters.json) last sent: 2026-12-03T04:00 UTC. If this is m
 | Robb Report | watch | 38 | 10 | 2026-12-03 | ok |
 | Revolution | watch | 39 | 3 | 2026-12-02 | ok |
 | Europa Star | watch | 40 | 5 | 2026-12-01 | ok |
-| Watches by SJX | watch | 49 | 6 | 2026-12-03 | ok |
-| Worn & Wound | watch | 55 | 0 | 2026-12-03 | ok |
+| Watches by SJX | watch | 49 | 5 | 2026-12-03 | ok |
 | Watch Collecting Lifestyle | watch | 55 | 7 | 2026-12-03 | ok |
+| Worn & Wound | watch | 56 | 0 | 2026-12-03 | ok |
 | WatchTime | watch | 56 | 1 | 2026-12-03 | ok |
-| Two Broke Watch Snobs | watch | 61 | 0 | 2026-12-03 | ok |
-| WatchPro | watch | 64 | 27 | 2026-12-03 | ok |
-| Hodinkee | watch | 65 | 6 | 2026-12-03 | ok |
+| WatchPro | watch | 65 | 27 | 2026-12-03 | ok |
+| Hodinkee | watch | 66 | 6 | 2026-12-03 | ok |
+| Two Broke Watch Snobs | watch | 67 | 0 | 2026-12-03 | ok |
 | aBlogtoWatch | watch | 69 | 4 | 2026-12-03 | ok |
 | Oracle Time | watch | 77 | 4 | 2026-12-03 | ok |
 | Time+Tide | watch | 80 | 3 | 2026-12-03 | ok |
 | DC Vintage Watches | watch | 88 | 0 | 2026-11-29 | ok |
 | Fratello | watch | 95 | 2 | 2026-12-03 | ok |
-| Monochrome | watch | 97 | 7 | 2026-12-03 | ok |
+| Monochrome | watch | 98 | 7 | 2026-12-03 | ok |
 
 ## Outlets the news searches found that are not on the list
 
@@ -100,7 +100,6 @@ Stories that came in through the search phrases, grouped by website. High counts
 | e.vnexpress.net | VnExpress International | 4 | 2 | 4.5 | Two arrested over theft of Chinese tourist's $600,000 Patek Philippe watch in Thailand |
 | vogue.com | Vogue | 4 | 2 | 5.2 | Why Luxury Watch Brands Are Still Struggling Online |
 | wiwo.de | WirtschaftsWoche | 4 | 2 | 5.2 | Watch dossier: How a car mechanic brought watches and cars together |
-| bilanz.ch | Bilanz | 2 | 2 | 8.0 | Patek boss snaps up luxury property for 38 million |
 | witness.co.za | The Witness | 2 | 2 | 8.0 | WATCH - PMB Mall employees feared for their lives during jewellery store robbery |
 | ilmattino.it | Il Mattino | 2 | 2 | 6.5 | Schumacher's F.P. Journe watches achieve record sales at Christie's |
 | capital.de | Capital | 2 | 2 | 7.5 | Hublot founder misses the old elegance of his watch brand |
@@ -128,9 +127,10 @@ Stories that came in through the search phrases, grouped by website. High counts
 | thestar.com.my | The Star | 2 | 1 | 5.0 | Grand Prix d'Horlogerie de Genève overhauls its categories |
 | rtn.ch | RTN | 2 | 1 | 6.0 | A study to better understand the watch ecosystem |
 | tf1info.fr | TF1 INFO | 1 | 1 | 7.0 | “We need 2 million euros”: the Paris Observatory calls for donations to replace its “end o |
-| grenchnertagblatt.ch | Grenchner Tagblatt | 1 | 1 | 6.0 | Women in the Grenchen watch industry in the Grenchen Museum |
 | iz.ru | Izvestia | 1 | 1 | 8.0 | The United States increased exports of watches to Russia by a third in September |
 | salonprivemag.com | Salon Privé Magazine | 1 | 1 | 8.0 | Swiss Watch Exports Rise for a Fourth Month as Shipments to Britain Slip Before Christmas |
 | billionaires.africa | billionaires | 1 | 1 | 9.0 | South African billionaire Johann Rupert's Richemont eyes De Beers as Botswana doubles stak |
 | businessmirror.com.ph | BusinessMirror | 1 | 1 | 7.0 | China crackdown pushes wealthy to gold, lifting HK jewelry sales |
 | luxus-plus.com | Luxus Plus | 1 | 1 | 8.0 | The Watch Keepers: why is Audemars Piguet launching its own pre-owned watch platform? |
+| khaleejtimes.com | Khaleej Times | 1 | 1 | 7.0 | Dubai woman fined, ordered to repay Dh700,000 after selling fake Patek Philippe watch |
+| markets.businessinsider.com | Markets Insider | 1 | 1 | 7.0 | First Watch Restaurant Group, Inc. to Host Inaugural Investor Day on Thursday, November 12 |
