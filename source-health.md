@@ -1,8 +1,8 @@
 # Source health
 
-Updated 05 Dec 2026 04:09 UTC. Counts are stories found in the last 30 days.
+Updated 05 Dec 2026 16:00 UTC. Counts are stories found in the last 30 days.
 
-Newsletter list (newsletters.json) last sent: 2026-12-04T04:12 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
+Newsletter list (newsletters.json) last sent: 2026-12-05T04:10 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
 ## Sources on the list
 
@@ -12,7 +12,6 @@ Newsletter list (newsletters.json) last sent: 2026-12-04T04:12 UTC. If this is m
 | World Trademark Review | general | 0 | 0 | never | ok |
 | (un)Complicated | watch | 0 | 0 | never | sent in via newsletters.json |
 | Kilian Eisenegger | watch | 0 | 0 | never | sent in via newsletters.json |
-| Performance Watch Review | watch | 0 | 0 | never | sent in via newsletters.json |
 | Remontoir | watch | 0 | 0 | never | sent in via newsletters.json |
 | Scaramanga's Den | watch | 0 | 0 | never | sent in via newsletters.json |
 | Wired | general | 0 | 0 | never | ok |
@@ -26,23 +25,24 @@ Newsletter list (newsletters.json) last sent: 2026-12-04T04:12 UTC. If this is m
 | Hodinkee (YouTube) | watch | 0 | 0 | never | ok |
 | Hairspring Journal | watch | 1 | 0 | 2026-11-24 | ok |
 | Horopedia | watch | 1 | 0 | 2026-11-30 | ok |
+| Performance Watch Review | watch | 1 | 0 | 2026-12-04 | sent in via newsletters.json |
 | Sfwatchlover | watch | 1 | 0 | 2026-11-23 | sent in via newsletters.json |
-| SWIMPRUF | watch | 1 | 0 | 2026-11-27 | sent in via newsletters.json |
 | The Sunday Reserve | watch | 1 | 0 | 2026-11-29 | sent in via newsletters.json |
 | Watch Lover | watch | 1 | 0 | 2026-12-01 | sent in via newsletters.json |
 | Movement (YouTube) | watch | 1 | 0 | 2026-12-02 | ok |
-| This Watch, That Watch (YouTube) | watch | 1 | 0 | 2026-12-02 | ok |
 | Chisholm Hunter (YouTube) | watch | 1 | 0 | 2026-12-03 | ok |
-| Teddy Baldassarre (YouTube) | watch | 1 | 0 | 2026-12-01 | ok |
 | Watchfinder & Co. (YouTube) | watch | 1 | 0 | 2026-12-04 | ok |
 | Miss Tweed | general | 1 | 1 | 2026-11-16 | ok |
 | The Fashion Law | general | 1 | 1 | 2026-11-06 | ok |
-| Split Seconds (Jack Forster) | watch | 1 | 1 | 2026-11-22 | sent in via newsletters.json |
 | Free Sprung | watch | 1 | 1 | 2026-11-22 | sent in via newsletters.json |
 | The Grumpy Watch Collector | watch | 1 | 1 | 2026-11-24 | sent in via newsletters.json |
 | Escapement Magazine | watch | 2 | 0 | 2026-11-12 | FAILED |
 | Pointless Complication | watch | 2 | 0 | 2026-11-29 | sent in via newsletters.json |
+| SWIMPRUF | watch | 2 | 0 | 2026-12-04 | sent in via newsletters.json |
+| This Watch, That Watch (YouTube) | watch | 2 | 0 | 2026-12-05 | ok |
 | Justin Hast (YouTube) | watch | 2 | 0 | 2026-12-02 | ok |
+| Teddy Baldassarre (YouTube) | watch | 2 | 0 | 2026-12-05 | ok |
+| Split Seconds (Jack Forster) | watch | 2 | 1 | 2026-12-04 | sent in via newsletters.json |
 | Wall Street Journal | general | 2 | 1 | 2026-12-01 | ok |
 | aBlogtoWatch (YouTube) | watch | 2 | 1 | 2026-12-04 | ok |
 | The Watchmaker's Daughter | watch | 2 | 2 | 2026-11-24 | sent in via newsletters.json |
@@ -54,49 +54,49 @@ Newsletter list (newsletters.json) last sent: 2026-12-04T04:12 UTC. If this is m
 | Hairspring Finds | watch | 4 | 0 | 2026-12-03 | ok |
 | The Time Bum | watch | 4 | 0 | 2026-12-03 | ok |
 | The Fourth Wheel | watch | 4 | 0 | 2026-12-04 | ok |
-| Business of Fashion | general | 4 | 1 | 2026-11-29 | ok |
 | Jing Daily | general | 4 | 2 | 2026-12-03 | ok |
 | WorldTempus | watch | 4 | 2 | 2026-12-03 | ok |
 | WWD | general | 4 | 3 | 2026-11-17 | ok |
 | Agefi | general | 5 | 0 | 2026-11-18 | ok |
+| Business of Fashion | general | 5 | 1 | 2026-12-02 | ok |
 | RTS Info | general | 5 | 2 | 2026-11-28 | ok |
 | Luxury Daily | general | 6 | 0 | 2026-12-02 | ok |
+| Wallpaper | general | 7 | 0 | 2026-12-04 | ok |
 | ScrewDownCrown | watch | 7 | 1 | 2026-12-04 | ok |
 | Arcinfo | general | 7 | 4 | 2026-12-03 | ok |
 | Bilan | general | 7 | 4 | 2026-12-03 | ok |
-| Wallpaper | general | 8 | 0 | 2026-12-04 | ok |
 | JCK | general | 8 | 4 | 2026-12-04 | ok |
 | 24 heures | general | 8 | 4 | 2026-12-03 | ok |
 | Coronet | watch | 8 | 5 | 2026-12-04 | ok |
 | Unpolished | watch | 9 | 3 | 2026-11-30 | ok |
-| Scottish Watches | watch | 11 | 0 | 2026-12-04 | ok |
+| Scottish Watches | watch | 10 | 0 | 2026-12-04 | ok |
+| A Timely Perspective | watch | 12 | 1 | 2026-12-04 | ok |
 | WristReview | watch | 12 | 2 | 2026-12-04 | ok |
-| A Timely Perspective | watch | 13 | 1 | 2026-12-04 | ok |
-| Swisswatches Magazine | watch | 16 | 7 | 2026-12-03 | ok |
+| Swisswatches Magazine | watch | 15 | 6 | 2026-12-03 | ok |
 | Le Temps | general | 19 | 8 | 2026-12-02 | ok |
 | GQ watches | general | 21 | 1 | 2026-12-04 | ok |
-| Time and Watches | watch | 22 | 0 | 2026-12-04 | ok |
+| Time and Watches | watch | 23 | 0 | 2026-12-05 | ok |
 | FH (Swiss watch federation) | watch | 24 | 0 | 2026-11-16 | ok |
 | Watchonista | watch | 25 | 0 | 2026-11-13 | ok |
 | National Jeweler | general | 26 | 1 | 2026-12-03 | ok |
-| WatchPro USA | watch | 30 | 12 | 2026-12-03 | FAILED |
-| Deployant | watch | 32 | 4 | 2026-12-04 | ok |
-| Robb Report | watch | 38 | 10 | 2026-12-03 | ok |
+| WatchPro USA | watch | 30 | 12 | 2026-12-03 | ok |
+| Deployant | watch | 32 | 4 | 2026-12-05 | ok |
+| Robb Report | watch | 39 | 10 | 2026-12-05 | ok |
 | Europa Star | watch | 40 | 5 | 2026-12-01 | ok |
-| Revolution | watch | 41 | 3 | 2026-12-04 | ok |
-| Watches by SJX | watch | 47 | 5 | 2026-12-03 | ok |
+| Revolution | watch | 43 | 3 | 2026-12-05 | ok |
+| Watches by SJX | watch | 46 | 5 | 2026-12-03 | ok |
+| WatchTime | watch | 55 | 2 | 2026-12-04 | ok |
 | Watch Collecting Lifestyle | watch | 56 | 7 | 2026-12-04 | ok |
-| Worn & Wound | watch | 57 | 0 | 2026-12-04 | ok |
-| WatchTime | watch | 57 | 2 | 2026-12-04 | ok |
-| aBlogtoWatch | watch | 69 | 4 | 2026-12-04 | ok |
+| Worn & Wound | watch | 57 | 0 | 2026-12-05 | ok |
+| aBlogtoWatch | watch | 68 | 4 | 2026-12-05 | ok |
 | Hodinkee | watch | 69 | 6 | 2026-12-04 | ok |
 | WatchPro | watch | 69 | 28 | 2026-12-04 | ok |
-| Two Broke Watch Snobs | watch | 70 | 0 | 2026-12-04 | ok |
-| Oracle Time | watch | 77 | 4 | 2026-12-04 | ok |
-| Time+Tide | watch | 78 | 3 | 2026-12-04 | ok |
+| Two Broke Watch Snobs | watch | 70 | 0 | 2026-12-05 | ok |
+| Oracle Time | watch | 76 | 4 | 2026-12-05 | ok |
+| Time+Tide | watch | 79 | 3 | 2026-12-05 | ok |
 | DC Vintage Watches | watch | 88 | 0 | 2026-11-29 | ok |
-| Fratello | watch | 99 | 2 | 2026-12-04 | ok |
-| Monochrome | watch | 102 | 7 | 2026-12-04 | ok |
+| Fratello | watch | 101 | 2 | 2026-12-05 | ok |
+| Monochrome | watch | 104 | 7 | 2026-12-05 | ok |
 
 ## Outlets the news searches found that are not on the list
 
@@ -105,12 +105,12 @@ Stories that came in through the search phrases, grouped by website. High counts
 | Website | Outlet name | Stories (30 days) | Scored 6+ | Average score | Example headline |
 |---|---|---|---|---|---|
 | artdaily.com | Artdaily | 6 | 6 | 8.5 | Christie's delivers its highest watch auction total ever achieving more than US$ 58 millio |
-| note.com | note | 25 | 4 | 3.2 | Taiwan Criminal Investigation Bureau Cracks Down on Counterfeit Luxury Watch Sales Ring; I |
+| note.com | note | 26 | 4 | 3.2 | Taiwan Criminal Investigation Bureau Cracks Down on Counterfeit Luxury Watch Sales Ring; I |
 | marketscreener.com | MarketScreener | 5 | 3 | 5.4 | Richemont stresses importance of natural gem stones, doesn't comment on De Beers links |
 | e.vnexpress.net | VnExpress International | 4 | 2 | 4.5 | Two arrested over theft of Chinese tourist's $600,000 Patek Philippe watch in Thailand |
+| polizei.news | polizei | 4 | 2 | 4.8 | Watches and jewellery seized: police seek the rightful owners |
 | vogue.com | Vogue | 4 | 2 | 5.2 | Why Luxury Watch Brands Are Still Struggling Online |
 | wiwo.de | WirtschaftsWoche | 4 | 2 | 5.2 | Watch dossier: How a car mechanic brought watches and cars together |
-| polizei.news | polizei | 3 | 2 | 4.7 | Watches and jewellery seized: police seek the rightful owners |
 | witness.co.za | The Witness | 2 | 2 | 8.0 | WATCH - PMB Mall employees feared for their lives during jewellery store robbery |
 | ilmattino.it | Il Mattino | 2 | 2 | 6.5 | Schumacher's F.P. Journe watches achieve record sales at Christie's |
 | capital.de | Capital | 2 | 2 | 7.5 | Hublot founder misses the old elegance of his watch brand |
@@ -134,6 +134,7 @@ Stories that came in through the search phrases, grouped by website. High counts
 | ft.com | Financial Times | 2 | 1 | 5.5 | Watchmakers dial into ideas from collector networks |
 | businesstoday.in | Business Today | 2 | 1 | 4.5 | India's luxury watch market is booming. Global brands want a bigger share |
 | en.paperjam.lu | en.paperjam.lu | 2 | 1 | 5.5 | At Goeres Horlogerie, the next generation gets ready, power is shared |
+| forbes.com | Forbes | 2 | 1 | 4.0 | December New York Watch Auctions Set To Break Records |
 | zonebourse.com | Zonebourse | 2 | 1 | 6.0 | The president of the Swiss watch federation "unhappy" with US tariffs |
 | ad-hoc-news.de | Ad Hoc News | 2 | 1 | 5.5 | Swatch Group stock: UBS raises target to CHF 204 |
 | blickpunktjuwelier.de | blickpunktjuwelier.de | 2 | 1 | 6.0 | 9.1 percent up: Swiss watch industry keeps gaining pace |
@@ -141,6 +142,5 @@ Stories that came in through the search phrases, grouped by website. High counts
 | rtn.ch | RTN | 2 | 1 | 6.0 | A study to better understand the watch ecosystem |
 | macommune.info | macommune.info | 2 | 1 | 3.5 | Doubs: the Doubs watchmaking basin rewarded for its collaborative innovation project |
 | people.com | People | 2 | 1 | 4.5 | Rare Patek Philippe Dual Time Watch Sells for a Record $5.18 Million at Auction |
-| tf1info.fr | TF1 INFO | 1 | 1 | 7.0 | “We need 2 million euros”: the Paris Observatory calls for donations to replace its “end o |
 | iz.ru | Izvestia | 1 | 1 | 8.0 | The United States increased exports of watches to Russia by a third in September |
 | salonprivemag.com | Salon Privé Magazine | 1 | 1 | 8.0 | Swiss Watch Exports Rise for a Fourth Month as Shipments to Britain Slip Before Christmas |
