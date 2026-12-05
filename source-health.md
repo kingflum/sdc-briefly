@@ -1,6 +1,6 @@
 # Source health
 
-Updated 04 Dec 2026 19:55 UTC. Counts are stories found in the last 30 days.
+Updated 05 Dec 2026 04:09 UTC. Counts are stories found in the last 30 days.
 
 Newsletter list (newsletters.json) last sent: 2026-12-04T04:12 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
@@ -61,11 +61,11 @@ Newsletter list (newsletters.json) last sent: 2026-12-04T04:12 UTC. If this is m
 | Agefi | general | 5 | 0 | 2026-11-18 | ok |
 | RTS Info | general | 5 | 2 | 2026-11-28 | ok |
 | Luxury Daily | general | 6 | 0 | 2026-12-02 | ok |
-| Bilan | general | 6 | 3 | 2026-11-30 | ok |
 | ScrewDownCrown | watch | 7 | 1 | 2026-12-04 | ok |
-| JCK | general | 7 | 3 | 2026-12-01 | ok |
+| Arcinfo | general | 7 | 4 | 2026-12-03 | ok |
+| Bilan | general | 7 | 4 | 2026-12-03 | ok |
 | Wallpaper | general | 8 | 0 | 2026-12-04 | ok |
-| Arcinfo | general | 8 | 4 | 2026-12-03 | ok |
+| JCK | general | 8 | 4 | 2026-12-04 | ok |
 | 24 heures | general | 8 | 4 | 2026-12-03 | ok |
 | Coronet | watch | 8 | 5 | 2026-12-04 | ok |
 | Unpolished | watch | 9 | 3 | 2026-11-30 | ok |
@@ -79,16 +79,16 @@ Newsletter list (newsletters.json) last sent: 2026-12-04T04:12 UTC. If this is m
 | FH (Swiss watch federation) | watch | 24 | 0 | 2026-11-16 | ok |
 | Watchonista | watch | 25 | 0 | 2026-11-13 | ok |
 | National Jeweler | general | 26 | 1 | 2026-12-03 | ok |
-| WatchPro USA | watch | 30 | 12 | 2026-12-03 | ok |
+| WatchPro USA | watch | 30 | 12 | 2026-12-03 | FAILED |
 | Deployant | watch | 32 | 4 | 2026-12-04 | ok |
 | Robb Report | watch | 38 | 10 | 2026-12-03 | ok |
 | Europa Star | watch | 40 | 5 | 2026-12-01 | ok |
 | Revolution | watch | 41 | 3 | 2026-12-04 | ok |
-| Watches by SJX | watch | 48 | 5 | 2026-12-03 | ok |
+| Watches by SJX | watch | 47 | 5 | 2026-12-03 | ok |
 | Watch Collecting Lifestyle | watch | 56 | 7 | 2026-12-04 | ok |
 | Worn & Wound | watch | 57 | 0 | 2026-12-04 | ok |
 | WatchTime | watch | 57 | 2 | 2026-12-04 | ok |
-| aBlogtoWatch | watch | 68 | 4 | 2026-12-04 | FAILED |
+| aBlogtoWatch | watch | 69 | 4 | 2026-12-04 | ok |
 | Hodinkee | watch | 69 | 6 | 2026-12-04 | ok |
 | WatchPro | watch | 69 | 28 | 2026-12-04 | ok |
 | Two Broke Watch Snobs | watch | 70 | 0 | 2026-12-04 | ok |
@@ -105,7 +105,7 @@ Stories that came in through the search phrases, grouped by website. High counts
 | Website | Outlet name | Stories (30 days) | Scored 6+ | Average score | Example headline |
 |---|---|---|---|---|---|
 | artdaily.com | Artdaily | 6 | 6 | 8.5 | Christie's delivers its highest watch auction total ever achieving more than US$ 58 millio |
-| note.com | note | 26 | 4 | 3.2 | Taiwan Criminal Investigation Bureau Cracks Down on Counterfeit Luxury Watch Sales Ring; I |
+| note.com | note | 25 | 4 | 3.2 | Taiwan Criminal Investigation Bureau Cracks Down on Counterfeit Luxury Watch Sales Ring; I |
 | marketscreener.com | MarketScreener | 5 | 3 | 5.4 | Richemont stresses importance of natural gem stones, doesn't comment on De Beers links |
 | e.vnexpress.net | VnExpress International | 4 | 2 | 4.5 | Two arrested over theft of Chinese tourist's $600,000 Patek Philippe watch in Thailand |
 | vogue.com | Vogue | 4 | 2 | 5.2 | Why Luxury Watch Brands Are Still Struggling Online |
@@ -124,6 +124,7 @@ Stories that came in through the search phrases, grouped by website. High counts
 | nytimes.com | The New York Times | 4 | 1 | 4.0 | Is There No End to the Allure of Independent Watchmaking? |
 | estrepublicain.fr | L'Est Républicain | 3 | 1 | 6.0 | Accueil Economie Économie The axe has fallen, 91 jobs cut at watchmaker Zenith: "It's one  |
 | blick.ch | Blick | 3 | 1 | 5.0 | Christian Selmoni, the dandy who refused to run Vacheron Constantin |
+| briefly.co.za | Briefly | 3 | 1 | 3.7 | Inside DJ Black Coffee's Gala: Rolex Watch Fetches R1 Million, Birkin Bag Sells for R430k |
 | afr.com | Australian Financial Review | 3 | 1 | 4.7 | The Rolex that captured the mood of the watch world |
 | watchtime.net | Watchtime.net | 3 | 1 | 4.3 | After Hublot, now solo: Takashi Murakami brings his own watches – with a skull |
 | bbc.com | BBC | 2 | 1 | 6.5 | Watch: Moment judge sentences Russell Brand in court |
@@ -139,8 +140,7 @@ Stories that came in through the search phrases, grouped by website. High counts
 | thestar.com.my | The Star | 2 | 1 | 5.0 | Grand Prix d'Horlogerie de Genève overhauls its categories |
 | rtn.ch | RTN | 2 | 1 | 6.0 | A study to better understand the watch ecosystem |
 | macommune.info | macommune.info | 2 | 1 | 3.5 | Doubs: the Doubs watchmaking basin rewarded for its collaborative innovation project |
+| people.com | People | 2 | 1 | 4.5 | Rare Patek Philippe Dual Time Watch Sells for a Record $5.18 Million at Auction |
 | tf1info.fr | TF1 INFO | 1 | 1 | 7.0 | “We need 2 million euros”: the Paris Observatory calls for donations to replace its “end o |
 | iz.ru | Izvestia | 1 | 1 | 8.0 | The United States increased exports of watches to Russia by a third in September |
 | salonprivemag.com | Salon Privé Magazine | 1 | 1 | 8.0 | Swiss Watch Exports Rise for a Fourth Month as Shipments to Britain Slip Before Christmas |
-| billionaires.africa | billionaires | 1 | 1 | 9.0 | South African billionaire Johann Rupert's Richemont eyes De Beers as Botswana doubles stak |
-| businessmirror.com.ph | BusinessMirror | 1 | 1 | 7.0 | China crackdown pushes wealthy to gold, lifting HK jewelry sales |
