@@ -1,6 +1,6 @@
 # Source health
 
-Updated 06 Dec 2026 08:40 UTC. Counts are stories found in the last 30 days.
+Updated 06 Dec 2026 08:42 UTC. Counts are stories found in the last 30 days.
 
 Newsletter list (newsletters.json) last sent: 2026-12-05T04:10 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
@@ -35,6 +35,7 @@ Newsletter list (newsletters.json) last sent: 2026-12-05T04:10 UTC. If this is m
 | The Fashion Law | general | 1 | 1 | 2026-11-06 | ok |
 | Free Sprung | watch | 1 | 1 | 2026-11-22 | sent in via newsletters.json |
 | The Grumpy Watch Collector | watch | 1 | 1 | 2026-11-24 | sent in via newsletters.json |
+| Bilanz | general | 1 | 1 | 2026-11-29 | ok |
 | Escapement Magazine | watch | 2 | 0 | 2026-11-12 | FAILED |
 | Pointless Complication | watch | 2 | 0 | 2026-11-29 | sent in via newsletters.json |
 | SWIMPRUF | watch | 2 | 0 | 2026-12-04 | sent in via newsletters.json |
@@ -74,7 +75,6 @@ Newsletter list (newsletters.json) last sent: 2026-12-05T04:10 UTC. If this is m
 | Swisswatches Magazine | watch | 15 | 6 | 2026-12-03 | ok |
 | Neue Zürcher Zeitung (Economy) | general | 16 | 0 | 2026-12-06 | ok |
 | Le Temps | general | 19 | 8 | 2026-12-02 | ok |
-| Bilanz Watches | watch | 20 | 0 | 2026-12-05 | ok |
 | GQ watches | general | 21 | 1 | 2026-12-04 | ok |
 | FH (Swiss watch federation) | watch | 24 | 0 | 2026-11-16 | ok |
 | Time and Watches | watch | 24 | 1 | 2026-12-06 | ok |
@@ -106,7 +106,7 @@ Stories that came in through the search phrases, grouped by website. High counts
 | Website | Outlet name | Stories (30 days) | Scored 6+ | Average score | Example headline |
 |---|---|---|---|---|---|
 | artdaily.com | Artdaily | 6 | 6 | 8.5 | Christie's delivers its highest watch auction total ever achieving more than US$ 58 millio |
-| note.com | note | 27 | 4 | 3.1 | Taiwan Criminal Investigation Bureau Cracks Down on Counterfeit Luxury Watch Sales Ring; I |
+| note.com | note | 28 | 4 | 3.1 | Taiwan Criminal Investigation Bureau Cracks Down on Counterfeit Luxury Watch Sales Ring; I |
 | marketscreener.com | MarketScreener | 5 | 3 | 5.4 | Richemont stresses importance of natural gem stones, doesn't comment on De Beers links |
 | e.vnexpress.net | VnExpress International | 4 | 2 | 4.5 | Two arrested over theft of Chinese tourist's $600,000 Patek Philippe watch in Thailand |
 | polizei.news | polizei | 4 | 2 | 4.8 | Watches and jewellery seized: police seek the rightful owners |
