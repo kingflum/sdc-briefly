@@ -143,5 +143,5 @@ Teddy Baldassarre (YouTube) | https://www.youtube.com/feeds/videos.xml?channel_i
 Watchfinder & Co. (YouTube) | https://www.youtube.com/feeds/videos.xml?channel_id=UCLaoR2K7Dsa_KUK-DVpdZZA | watch
 
 # --- Added 2026-12-06 ---
-Bilanz Watches | https://www.bilanz.ch/watches | watch
+Bilanz | https://www.bilanz.ch/watches | general
 Neue Zürcher Zeitung (Economy) | https://www.nzz.ch/wirtschaft | general
