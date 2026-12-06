@@ -1,6 +1,6 @@
 # Source health
 
-Updated 06 Dec 2026 04:03 UTC. Counts are stories found in the last 30 days.
+Updated 06 Dec 2026 08:40 UTC. Counts are stories found in the last 30 days.
 
 Newsletter list (newsletters.json) last sent: 2026-12-05T04:10 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
@@ -20,7 +20,6 @@ Newsletter list (newsletters.json) last sent: 2026-12-05T04:10 UTC. If this is m
 | New York Times (Style) | general | 0 | 0 | never | ok |
 | New Yorker | general | 0 | 0 | never | ok |
 | Luxury Tribune | general | 0 | 0 | 2026-10-27 | ok |
-| The 1916 Company | watch | 0 | 0 | never | FAILED |
 | Dialed Society (YouTube) | watch | 0 | 0 | never | ok |
 | Hodinkee (YouTube) | watch | 0 | 0 | never | ok |
 | Hairspring Journal | watch | 1 | 0 | 2026-11-24 | ok |
@@ -43,13 +42,13 @@ Newsletter list (newsletters.json) last sent: 2026-12-05T04:10 UTC. If this is m
 | Justin Hast (YouTube) | watch | 2 | 0 | 2026-12-02 | ok |
 | Teddy Baldassarre (YouTube) | watch | 2 | 0 | 2026-12-05 | ok |
 | Split Seconds (Jack Forster) | watch | 2 | 1 | 2026-12-04 | sent in via newsletters.json |
-| Wall Street Journal | general | 2 | 1 | 2026-12-01 | FAILED |
-| aBlogtoWatch (YouTube) | watch | 2 | 1 | 2026-12-04 | ok |
+| Wall Street Journal | general | 2 | 1 | 2026-12-01 | ok |
 | The Watchmaker's Daughter | watch | 2 | 2 | 2026-11-24 | sent in via newsletters.json |
 | Professional Watches | watch | 3 | 0 | 2026-12-01 | ok |
 | Swissinfo (French) | general | 3 | 0 | 2026-11-14 | ok |
 | Swissinfo (English) | general | 3 | 0 | 2026-11-29 | ok |
 | Fratello (YouTube) | watch | 3 | 0 | 2026-12-04 | ok |
+| aBlogtoWatch (YouTube) | watch | 3 | 1 | 2026-12-06 | ok |
 | Quill & Pad | watch | 4 | 0 | 2026-12-04 | ok |
 | Hairspring Finds | watch | 4 | 0 | 2026-12-03 | ok |
 | The Time Bum | watch | 4 | 0 | 2026-12-03 | ok |
@@ -61,7 +60,7 @@ Newsletter list (newsletters.json) last sent: 2026-12-05T04:10 UTC. If this is m
 | RTS Info | general | 5 | 2 | 2026-11-28 | ok |
 | WorldTempus | watch | 5 | 2 | 2026-12-05 | ok |
 | Luxury Daily | general | 6 | 0 | 2026-12-02 | ok |
-| Wallpaper | general | 7 | 0 | 2026-12-04 | ok |
+| Wallpaper | general | 6 | 0 | 2026-12-04 | ok |
 | ScrewDownCrown | watch | 7 | 1 | 2026-12-04 | ok |
 | 24 heures | general | 7 | 3 | 2026-12-03 | ok |
 | Arcinfo | general | 7 | 4 | 2026-12-03 | ok |
@@ -73,29 +72,31 @@ Newsletter list (newsletters.json) last sent: 2026-12-05T04:10 UTC. If this is m
 | A Timely Perspective | watch | 12 | 1 | 2026-12-04 | ok |
 | WristReview | watch | 12 | 2 | 2026-12-04 | ok |
 | Swisswatches Magazine | watch | 15 | 6 | 2026-12-03 | ok |
+| Neue Zürcher Zeitung (Economy) | general | 16 | 0 | 2026-12-06 | ok |
 | Le Temps | general | 19 | 8 | 2026-12-02 | ok |
+| Bilanz Watches | watch | 20 | 0 | 2026-12-05 | ok |
 | GQ watches | general | 21 | 1 | 2026-12-04 | ok |
-| Time and Watches | watch | 23 | 0 | 2026-12-05 | ok |
 | FH (Swiss watch federation) | watch | 24 | 0 | 2026-11-16 | ok |
+| Time and Watches | watch | 24 | 1 | 2026-12-06 | ok |
 | Watchonista | watch | 25 | 0 | 2026-11-13 | ok |
 | National Jeweler | general | 26 | 1 | 2026-12-03 | ok |
 | WatchPro USA | watch | 30 | 12 | 2026-12-03 | ok |
 | Deployant | watch | 32 | 4 | 2026-12-05 | ok |
 | Robb Report | watch | 39 | 10 | 2026-12-05 | ok |
 | Europa Star | watch | 40 | 5 | 2026-12-01 | ok |
-| Revolution | watch | 43 | 3 | 2026-12-05 | ok |
+| Revolution | watch | 41 | 3 | 2026-12-05 | ok |
 | Watches by SJX | watch | 45 | 5 | 2026-12-03 | ok |
 | WatchTime | watch | 55 | 2 | 2026-12-04 | ok |
 | Worn & Wound | watch | 56 | 0 | 2026-12-05 | ok |
 | Watch Collecting Lifestyle | watch | 57 | 7 | 2026-12-05 | ok |
-| aBlogtoWatch | watch | 68 | 4 | 2026-12-05 | ok |
+| aBlogtoWatch | watch | 68 | 4 | 2026-12-06 | ok |
 | Hodinkee | watch | 69 | 6 | 2026-12-04 | ok |
-| WatchPro | watch | 69 | 28 | 2026-12-04 | FAILED |
+| WatchPro | watch | 69 | 28 | 2026-12-04 | ok |
 | Two Broke Watch Snobs | watch | 70 | 0 | 2026-12-05 | ok |
 | Oracle Time | watch | 76 | 4 | 2026-12-05 | ok |
-| Time+Tide | watch | 78 | 3 | 2026-12-05 | ok |
+| Time+Tide | watch | 78 | 3 | 2026-12-06 | ok |
 | DC Vintage Watches | watch | 88 | 0 | 2026-11-29 | ok |
-| Fratello | watch | 101 | 2 | 2026-12-05 | ok |
+| Fratello | watch | 102 | 2 | 2026-12-06 | ok |
 | Monochrome | watch | 104 | 7 | 2026-12-05 | ok |
 
 ## Outlets the news searches found that are not on the list
@@ -116,13 +117,11 @@ Stories that came in through the search phrases, grouped by website. High counts
 | capital.de | Capital | 2 | 2 | 7.5 | Hublot founder misses the old elegance of his watch brand |
 | en.ilsole24ore.com | en.ilsole24ore | 2 | 2 | 8.0 | Watches: the agreement with Switzerland is set to boost sales in China |
 | ajupress.com | Aju Press | 2 | 2 | 7.5 | Rolex leads Swiss watch market while China demand slips |
-| nzz.ch | Neue Zürcher Zeitung | 2 | 2 | 6.5 | Now Omega also wants to control mechanical watches from the outside – this could save a lo |
-| bazonline.ch | Basler Zeitung | 2 | 2 | 7.0 | Break-in at Bucherer Basel: four men arrested |
 | lepoint.fr | Le Point | 5 | 1 | 3.6 | Bandit watches at auction: justice sells off the loot |
 | luxe.outlookindia.com | luxe.outlookindia | 5 | 1 | 3.0 | Patek Philippe Ref. 3970 Sells For CHF 2Million At Sotheby’s Auction |
 | estrepublicain.fr | L'Est Républicain | 4 | 1 | 5.8 | Accueil Economie Économie The axe has fallen, 91 jobs cut at watchmaker Zenith: "It's one  |
-| aol.com | AOL | 4 | 1 | 3.2 | Tom Brady Caught Wearing a $720K Watch He Already Sold |
 | nytimes.com | The New York Times | 4 | 1 | 4.0 | Is There No End to the Allure of Independent Watchmaking? |
+| aol.com | AOL | 3 | 1 | 3.7 | Tom Brady Caught Wearing a $720K Watch He Already Sold |
 | blick.ch | Blick | 3 | 1 | 5.0 | Christian Selmoni, the dandy who refused to run Vacheron Constantin |
 | briefly.co.za | Briefly | 3 | 1 | 3.7 | Inside DJ Black Coffee's Gala: Rolex Watch Fetches R1 Million, Birkin Bag Sells for R430k |
 | afr.com | Australian Financial Review | 3 | 1 | 4.7 | The Rolex that captured the mood of the watch world |
@@ -144,3 +143,5 @@ Stories that came in through the search phrases, grouped by website. High counts
 | macommune.info | macommune.info | 2 | 1 | 3.5 | Doubs: the Doubs watchmaking basin rewarded for its collaborative innovation project |
 | people.com | People | 2 | 1 | 4.5 | Rare Patek Philippe Dual Time Watch Sells for a Record $5.18 Million at Auction |
 | iz.ru | Izvestia | 1 | 1 | 8.0 | The United States increased exports of watches to Russia by a third in September |
+| salonprivemag.com | Salon Privé Magazine | 1 | 1 | 8.0 | Swiss Watch Exports Rise for a Fourth Month as Shipments to Britain Slip Before Christmas |
+| billionaires.africa | billionaires | 1 | 1 | 9.0 | South African billionaire Johann Rupert's Richemont eyes De Beers as Botswana doubles stak |
