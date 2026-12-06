@@ -129,7 +129,7 @@ DC Vintage Watches | https://www.dcvintagewatches.com/pages-sitemap.xml | watch
 # --- Added 2026-12-01 ---
 WorldTempus | https://en.worldtempus.com | watch
 National Jeweler | https://nationaljeweler.com | general
-The 1916 Company | https://www.the1916company.com/blog/all-articles/ | watch
+# retired 2026-12-06: fails every run and no stories in 30 days | The 1916 Company | https://www.the1916company.com/blog/all-articles/ | watch
 # YouTube channels: each address is the channel's own feed of new videos (Shorts are skipped)
 Movement (YouTube) | https://www.youtube.com/feeds/videos.xml?channel_id=UCll6fLc5O2mG_Uowjt84hCg | watch
 Dialed Society (YouTube) | https://www.youtube.com/feeds/videos.xml?channel_id=UCCtWmbFG3QV_gyEUQyn61-A | watch
@@ -141,3 +141,7 @@ Justin Hast (YouTube) | https://www.youtube.com/feeds/videos.xml?channel_id=UC-a
 Chisholm Hunter (YouTube) | https://www.youtube.com/feeds/videos.xml?channel_id=UC3HNPqniYhBOrROu8SysD0g | watch
 Teddy Baldassarre (YouTube) | https://www.youtube.com/feeds/videos.xml?channel_id=UCLGp7H4XuzA9TLJ0L4PUx8w | watch
 Watchfinder & Co. (YouTube) | https://www.youtube.com/feeds/videos.xml?channel_id=UCLaoR2K7Dsa_KUK-DVpdZZA | watch
+
+# --- Added 2026-12-06 ---
+Bilanz Watches | https://www.bilanz.ch/watches | watch
+Neue Zürcher Zeitung (Economy) | https://www.nzz.ch/wirtschaft | general
