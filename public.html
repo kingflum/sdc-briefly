@@ -93,7 +93,7 @@ const dayName=d=>{const t=new Date(d+'T12:00:00Z'),now=new Date(),y=new Date(now
 function draw(){
   const q=document.getElementById('q').value.trim().toLowerCase();
   const l=DATA.filter(i=>i.n>=min&&(!onlyX||i.x)&&(!q||(i.t+' '+i.s+' '+i.g+' '+i.a.map(x=>x[0]).join(' ')).toLowerCase().includes(q)));
-  document.getElementById('count').textContent=l.length+' stories, last 3 weeks';
+  document.getElementById('count').textContent=l.length+' stories, last 2 weeks';
   const days={};l.forEach(i=>(days[i.d]=days[i.d]||[]).push(i));
   const out=Object.keys(days).sort().reverse().map(d=>`<h2>${dayName(d)}</h2>`+days[d].sort((a,b)=>b.n-a.n).map(i=>
     `<div class="it">${i.o?'<div class="sc hi" title="ScrewDownCrown&#39;s own post">S</div>':`<div class="sc ${i.n>=7?'hi':''}" title="Newsworthiness score out of 10">${i.n}</div>`}<div><a href="${esc(tag(i.u))}" target="_blank" rel="noopener">${esc(i.t)}</a>
