@@ -2,8 +2,7 @@ name: Daily fetch and publish
 
 on:
   schedule:
-    - cron: "15 3 * * *"     # 03:15 UTC
-    - cron: "15 15 * * *"    # 15:15 UTC
+    - cron: "0 0,8,16 * * *"   # 00:00, 08:00 and 16:00 UTC (03:00, 11:00 and 19:00 in Doha)
   workflow_dispatch:          # the "Run workflow" button, to fetch on demand
   push:
     branches: [main]

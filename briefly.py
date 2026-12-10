@@ -1001,6 +1001,7 @@ def publish(out_dir=None):
     page = page.replace("__JSONLD__", json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"))
     page = page.replace("__ANALYTICS__", _analytics())
     page = page.replace("__UPDATED__", stamp)
+    page = page.replace("__UPDATED_ISO__", dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
     with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as f:
         f.write(page)
 

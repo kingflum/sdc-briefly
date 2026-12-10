@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Watch Industry News Today · SDC Briefly</title>
 <link rel="alternate" type="application/rss+xml" title="SDC Briefly" href="https://briefly.screwdowncrown.com/feed.xml">
-<meta name="description" content="Today's watch industry news in one place: business, auctions, legal cases and Swiss watchmaking news translated into English, ranked by newsworthiness and refreshed every 12 hours by ScrewDownCrown.">
+<meta name="description" content="Today's watch industry news in one place: business, auctions, legal cases and Swiss watchmaking news translated into English, ranked by newsworthiness and refreshed every 8 hours by ScrewDownCrown.">
 <link rel="canonical" href="https://briefly.screwdowncrown.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SDC Briefly">
 <meta property="og:title" content="Watch Industry News Today · SDC Briefly">
-<meta property="og:description" content="The day's most newsworthy watch industry stories, with Swiss press translated into English. Refreshed every 12 hours.">
+<meta property="og:description" content="The day's most newsworthy watch industry stories, with Swiss press translated into English. Refreshed every 8 hours.">
 <meta property="og:url" content="https://briefly.screwdowncrown.com/">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/brand/favicon.svg" type="image/svg+xml">
@@ -63,7 +63,7 @@ footer a.sdc{color:var(--o);font-weight:600}
 <body>
 <header><div class="wrap">
   <div class="top">
-    <h1><img src="/brand/sdc-briefly.svg" alt="SDC Briefly" width="195" height="44"><small>Curated watch industry news, collected every day and refreshed once every 12 hours · last updated __UPDATED__</small></h1>
+    <h1><img src="/brand/sdc-briefly.svg" alt="SDC Briefly" width="195" height="44"><small>Curated watch industry news, collected every day and refreshed every 8 hours · last updated __UPDATED__<span id="next"></span></small></h1>
     <a class="sub" href="https://www.screwdowncrown.com/subscribe" target="_blank" rel="noopener">Subscribe to SDC</a>
   </div>
   <div class="bar">
@@ -104,6 +104,15 @@ document.querySelectorAll('.bar button').forEach(b=>b.onclick=()=>{min=+b.datase
   document.querySelectorAll('.bar button').forEach(x=>x.classList.toggle('on',x===b));draw();});
 document.getElementById('q').oninput=draw;
 draw();
+</script>
+<script>
+/* Countdown to the next scheduled update: 00:00, 08:00 and 16:00 UTC */
+(function(){const el=document.getElementById('next');if(!el)return;const UPD=Date.parse("__UPDATED_ISO__"),H=36e5;
+ function tick(){const now=Date.now(),day=Math.floor(now/(24*H))*24*H;let prev=day+Math.floor((now-day)/(8*H))*8*H,next=prev+8*H;
+  if(UPD<prev-30*60e3){el.textContent=' · next update: running now, refresh the page shortly';return;}
+  const s=Math.floor((next-now)/1e3),h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;
+  el.textContent=' · next update in '+h+'h '+String(m).padStart(2,'0')+'m '+String(x).padStart(2,'0')+'s';}
+ tick();setInterval(tick,1000);})();
 </script>
 </body>
 </html>
