@@ -7,7 +7,7 @@ on:
   workflow_dispatch:          # the "Run workflow" button, to fetch on demand
   push:
     branches: [main]
-    paths: ["sources.txt", "public.html", "day.html", "briefly.py", ".github/workflows/**"]   # editing the source list republishes
+    paths: ["sources.txt", "public.html", "day.html", "briefly.py", "site/brand/**", ".github/workflows/**"]   # editing the source list republishes
 
 permissions:
   contents: write
