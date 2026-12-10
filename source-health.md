@@ -1,6 +1,6 @@
 # Source health
 
-Updated 10 Dec 2026 21:28 UTC. Counts are stories found in the last 30 days.
+Updated 10 Dec 2026 21:32 UTC. Counts are stories found in the last 30 days.
 
 Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
@@ -140,8 +140,8 @@ Stories that came in through the search phrases, grouped by website. High counts
 | people.com | People | 2 | 1 | 4.5 | Rare Patek Philippe Dual Time Watch Sells for a Record $5.18 Million at Auction |
 | ainvest.com | ainvest | 2 | 1 | 4.0 | Watches of Switzerland's Next Leg Is British, and the Market Is Watching America |
 | shawlocal.com | Shaw Local | 1 | 1 | 6.0 | O’Hare authorities seize more than $6.2M in counterfeit watches, illegal steroids |
-| gazettengr.com | Peoples Gazette | 1 | 1 | 8.0 | Ex-Mexican footballer charged in U.S. over fake luxury watch trafficking |
 | bnonews.com | BNO News | 1 | 1 | 7.0 | Mexican goalkeeper charged in Texas with trafficking fake luxury watches |
 | law360.com | Law360 | 1 | 1 | 8.0 | Federation of the Swiss Watch Industry FH v. The Individuals, Business Entities, and Uninc |
 | sportcal.com | Sportcal | 1 | 1 | 6.0 | PGA Tour renews with Rolex to push sponsorship revenue past $1bn |
 | fox10phoenix.com | FOX 10 Phoenix | 1 | 1 | 6.0 | Goodyear K9 sniffs out $96K in ‘Rolex’-stamped fentanyl bricks hidden inside secret car co |
+| blick.ch | Blick | 1 | 1 | 7.0 | Christian Selmoni, the dandy who refused to run Vacheron Constantin |
