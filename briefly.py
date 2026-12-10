@@ -894,6 +894,64 @@ def _item_html(i):
             % (badge, _esc(tagged(i["u"])), _esc(i["t"]), meta))
 
 
+ARCHIVE_CSS = """<style>
+.arc details{border-bottom:1px solid var(--line)}
+.arc summary{cursor:pointer;list-style:none;padding:10px 0;font:600 15px system-ui,sans-serif;color:var(--ink)}
+.arc summary::-webkit-details-marker{display:none}
+.arc summary:before{content:"\\25B8";display:inline-block;width:16px;color:var(--o);transition:transform .15s}
+.arc details[open]>summary:before{transform:rotate(90deg)}
+.arc summary .ct{font-weight:normal;color:var(--soft);font-size:13px;margin-left:6px}
+.arc .yr>summary{font-size:20px;font-family:Georgia,serif}
+.arc .mo{margin-left:6px}.arc .mo>summary{font-size:17px}
+.arc .wk{margin-left:22px;border-bottom:0}.arc .wk>summary{font-size:14px;color:var(--soft);padding:6px 0}
+.arc .days{margin-left:16px;padding-bottom:6px}
+.arc .days .it{padding:8px 0}
+</style>"""
+
+
+def _archive_html(days, by_day):
+    """The archive as year > month > week > day, folded away except for the latest of each."""
+    def d_(x):
+        return dt.date.fromisoformat(x)
+
+    def count(ds):
+        return sum(len(by_day[x]) for x in ds)
+
+    def day_row(x):
+        top = max(by_day[x], key=lambda i: i["n"])["t"]
+        return ('<div class="it"><div><a href="/day/%s.html">%s</a><div class="meta">%d stories · top: %s</div></div></div>'
+                % (x, _day_label(x), len(by_day[x]), _esc(top)))
+
+    def summ(label, ds):
+        n = len(ds)
+        return '<summary>%s<span class="ct">%d day%s · %d stories</span></summary>' % (label, n, "" if n == 1 else "s", count(ds))
+
+    years = {}
+    for x in days:                                   # days arrive newest first
+        years.setdefault(d_(x).year, {}).setdefault(d_(x).month, []).append(x)
+    out = [ARCHIVE_CSS, '<div class="arc">']
+    for yi, (y, months) in enumerate(years.items()):
+        ydays = [x for m in months.values() for x in m]
+        out.append('<details class="yr"%s>%s' % (" open" if yi == 0 else "", summ(str(y), ydays)))
+        for mi, (m, mdays) in enumerate(months.items()):
+            weeks = {}
+            for x in mdays:                          # weeks start on Monday, cut at the month's edges
+                weeks.setdefault(d_(x) - dt.timedelta(days=d_(x).weekday()), []).append(x)
+            label = dt.date(y, m, 1).strftime("%B %Y")
+            out.append('<details class="mo"%s>%s' % (" open" if yi == 0 and mi == 0 else "", summ(label, mdays)))
+            for wi, (w, wdays) in enumerate(weeks.items()):
+                first, last = d_(wdays[-1]), d_(wdays[0])
+                wl = ("%d–%d %s" % (first.day, last.day, first.strftime("%B")) if first != last
+                      else first.strftime("%-d %B"))
+                out.append('<details class="wk"%s>%s<div class="days">%s</div></details>'
+                           % (" open" if yi == 0 and mi == 0 and wi == 0 else "", summ(wl, wdays),
+                              "\n".join(day_row(x) for x in wdays)))
+            out.append("</details>")
+        out.append("</details>")
+    out.append("</div>")
+    return "\n".join(out)
+
+
 def _day_label(d):
     return dt.date.fromisoformat(d).strftime("%A %-d %B %Y")
 
@@ -971,13 +1029,11 @@ def publish(out_dir=None):
              .replace("__ANALYTICS__", _analytics()))
         with open(os.path.join(out_dir, "day", d + ".html"), "w", encoding="utf-8") as f:
             f.write(p)
-    links = "\n".join('<div class="it"><div><a href="/day/%s.html">%s</a><div class="meta">%d stories · top: %s</div></div></div>'
-                      % (d, _day_label(d), len(by_day[d]), _esc(max(by_day[d], key=lambda x: x["n"])["t"]))
-                      for d in days)
-    p = (shell.replace("__INTRO__", "Every day's watch industry news, with the top stories for each day.")
+    links = _archive_html(days, by_day)
+    p = (shell.replace("__INTRO__", "Every day's watch industry news, by year, month and week. Open a week to see its days and each day's top story.")
          .replace("__TITLE__", "Watch industry news archive · SDC Briefly")
          .replace("__DESC__", "Every day's watch industry news collected by SDC Briefly, day by day.")
-         .replace("__URL__", SITE_URL + "/archive.html").replace("__HEADING__", "Archive, day by day")
+         .replace("__URL__", SITE_URL + "/archive.html").replace("__HEADING__", "Archive")
          .replace("__LIST__", links).replace("__NAV__", "").replace("__ANALYTICS__", _analytics()))
     with open(os.path.join(out_dir, "archive.html"), "w", encoding="utf-8") as f:
         f.write(p)
