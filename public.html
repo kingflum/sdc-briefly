@@ -53,6 +53,7 @@ h2{font:600 14px system-ui,sans-serif;text-transform:uppercase;letter-spacing:.6
 .it a{color:var(--ink);font-weight:bold;text-decoration:none;font-size:17px}
 .it a:hover{text-decoration:underline;text-decoration-color:var(--o)}
 .meta{font:13px system-ui,sans-serif;color:var(--soft);margin-top:3px}
+.meta a.also{color:inherit;text-decoration:underline;text-decoration-color:#c9b88f;text-underline-offset:2px}
 footer{font:13px system-ui,sans-serif;color:var(--soft);padding:36px 0 60px;line-height:1.6}
 footer a{color:var(--ink)}
 footer a.sdc{color:var(--o);font-weight:600}
@@ -91,12 +92,12 @@ const dayName=d=>{const t=new Date(d+'T12:00:00Z'),now=new Date(),y=new Date(now
   return t.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});};
 function draw(){
   const q=document.getElementById('q').value.trim().toLowerCase();
-  const l=DATA.filter(i=>i.n>=min&&(!onlyX||i.x)&&(!q||(i.t+' '+i.s+' '+i.g+' '+i.a.join(' ')).toLowerCase().includes(q)));
+  const l=DATA.filter(i=>i.n>=min&&(!onlyX||i.x)&&(!q||(i.t+' '+i.s+' '+i.g+' '+i.a.map(x=>x[0]).join(' ')).toLowerCase().includes(q)));
   document.getElementById('count').textContent=l.length+' stories, last 3 weeks';
   const days={};l.forEach(i=>(days[i.d]=days[i.d]||[]).push(i));
   const out=Object.keys(days).sort().reverse().map(d=>`<h2>${dayName(d)}</h2>`+days[d].sort((a,b)=>b.n-a.n).map(i=>
     `<div class="it">${i.o?'<div class="sc hi" title="ScrewDownCrown&#39;s own post">S</div>':`<div class="sc ${i.n>=7?'hi':''}" title="Newsworthiness score out of 10">${i.n}</div>`}<div><a href="${esc(tag(i.u))}" target="_blank" rel="noopener">${esc(i.t)}</a>
-    <div class="meta">${esc(i.s)}${i.x?' · translated headline':''}${i.a.length?' · also: '+esc(i.a.join(', '))+(i.m?' and '+i.m+' more':''):''}</div></div></div>`).join('')).join('');
+    <div class="meta">${esc(i.s)}${i.x?' · translated headline':''}${i.a.length?' · also: '+i.a.map(x=>`<a class="also" href="${esc(tag(x[1]))}" target="_blank" rel="noopener">${esc(x[0])}</a>`).join(', '):''}</div></div></div>`).join('')).join('');
   document.getElementById('list').innerHTML=out||'<div class="empty">Nothing matches. Try “Everything”.</div>';
 }
 document.querySelectorAll('.bar button').forEach(b=>b.onclick=()=>{min=+b.dataset.m;onlyX=!!b.dataset.x;
