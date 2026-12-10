@@ -96,7 +96,7 @@ function draw(){
   const days={};l.forEach(i=>(days[i.d]=days[i.d]||[]).push(i));
   const out=Object.keys(days).sort().reverse().map(d=>`<h2>${dayName(d)}</h2>`+days[d].sort((a,b)=>b.n-a.n).map(i=>
     `<div class="it">${i.o?'<div class="sc hi" title="ScrewDownCrown&#39;s own post">S</div>':`<div class="sc ${i.n>=7?'hi':''}" title="Newsworthiness score out of 10">${i.n}</div>`}<div><a href="${esc(tag(i.u))}" target="_blank" rel="noopener">${esc(i.t)}</a>
-    <div class="meta">${esc(i.s)}${i.x?' · translated headline':''}${i.a.length?' · also: '+esc(i.a.join(', ')):''}</div></div></div>`).join('')).join('');
+    <div class="meta">${esc(i.s)}${i.x?' · translated headline':''}${i.a.length?' · also: '+esc(i.a.join(', '))+(i.m?' and '+i.m+' more':''):''}</div></div></div>`).join('')).join('');
   document.getElementById('list').innerHTML=out||'<div class="empty">Nothing matches. Try “Everything”.</div>';
 }
 document.querySelectorAll('.bar button').forEach(b=>b.onclick=()=>{min=+b.dataset.m;onlyX=!!b.dataset.x;

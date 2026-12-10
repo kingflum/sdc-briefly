@@ -823,7 +823,7 @@ def _story_rows(con, since=None, until=None, min_score=0):
         q += " AND published<?"; args.append(until)
     q += " AND (score>=? OR %s) ORDER BY published DESC" % own; args.append(min_score)
     rows = con.execute(q, args).fetchall()
-    # Coverage of The Escapement watch fair also always shows, and always ranks as Best
+    # Coverage of The Escapement watch fair also always shows, at 8 or its own score if higher
     eq = "SELECT * FROM items WHERE (title LIKE '%escapement%' OR excerpt LIKE '%escapement%')" + \
         "".join([" AND published>=?" if since else "", " AND published<?" if until else ""])
     seen = {r["id"] for r in rows}
@@ -833,9 +833,10 @@ def _story_rows(con, since=None, until=None, min_score=0):
     for r in con.execute("SELECT dup_of, source FROM items WHERE dup_of IS NOT NULL"):
         also.setdefault(int(r["dup_of"]), set()).add(r["source"])
     return [{"t": r["title_en"] or r["title"], "u": r["url"], "s": r["source"], "d": r["published"][:10],
-             "n": 10 if is_own(r["url"]) or is_event(r) else round(r["score"] or 0), "o": 1 if is_own(r["url"]) else 0,
+             "n": 10 if is_own(r["url"]) else max(8, round(r["score"] or 0)) if is_event(r) else round(r["score"] or 0), "o": 1 if is_own(r["url"]) else 0,
              "g": r["tag"] or "", "x": 1 if r["title_en"] else 0,
-             "a": sorted(also.get(r["id"], set()) - {r["source"]})[:4]} for r in rows]
+             "a": sorted(also.get(r["id"], set()) - {r["source"]})[:4],
+             "m": max(0, len(also.get(r["id"], set()) - {r["source"]}) - 4)} for r in rows]
 
 
 TAG = "utm_source=screwdowncrown.com&utm_medium=referral&utm_campaign=sdc-briefly"
@@ -875,7 +876,7 @@ def tagged(u):
 
 def _item_html(i):
     meta = _esc(i["s"]) + (" · translated headline" if i["x"] else "") + \
-        (" · also: " + _esc(", ".join(i["a"])) if i["a"] else "")
+        (" · also: " + _esc(", ".join(i["a"])) + (" and %d more" % i["m"] if i.get("m") else "") if i["a"] else "")
     badge = ('<div class="sc hi" title="ScrewDownCrown\'s own post">S</div>' if i.get("o") else
              '<div class="sc %s" title="Newsworthiness score out of 10">%d</div>' % ("hi" if i["n"] >= 7 else "", i["n"]))
     return ('<div class="it">%s<div>'
