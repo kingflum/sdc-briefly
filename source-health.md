@@ -1,6 +1,6 @@
 # Source health
 
-Updated 10 Dec 2026 21:38 UTC. Counts are stories found in the last 30 days.
+Updated 10 Dec 2026 21:42 UTC. Counts are stories found in the last 30 days.
 
 Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
@@ -109,13 +109,13 @@ Stories that came in through the search phrases, grouped by website. High counts
 | nytimes.com | The New York Times | 10 | 4 | 4.4 | Is There No End to the Allure of Independent Watchmaking? |
 | note.com | note | 30 | 3 | 3.0 | Taiwan Criminal Investigation Bureau Cracks Down on Counterfeit Luxury Watch Sales Ring; I |
 | marketscreener.com | MarketScreener | 6 | 3 | 5.3 | Richemont stresses importance of natural gem stones, doesn't comment on De Beers links |
+| timesofindia.indiatimes.com | The Times of India | 3 | 3 | 7.7 | A Swiss watchmaker’s one-of-a-kind steel wristwatch was valued at $500,000 to $1 million a |
 | afr.com | Australian Financial Review | 5 | 2 | 4.8 | The Rolex that captured the mood of the watch world |
 | polizei.news | polizei | 4 | 2 | 4.8 | Watches and jewellery seized: police seek the rightful owners |
 | vogue.com | Vogue | 4 | 2 | 5.2 | Why Luxury Watch Brands Are Still Struggling Online |
 | wiwo.de | WirtschaftsWoche | 4 | 2 | 5.2 | Watch dossier: How a car mechanic brought watches and cars together |
 | en.ilsole24ore.com | en.ilsole24ore | 2 | 2 | 8.0 | Watches: the agreement with Switzerland is set to boost sales in China |
 | ajupress.com | Aju Press | 2 | 2 | 7.5 | Rolex leads Swiss watch market while China demand slips |
-| timesofindia.indiatimes.com | The Times of India | 2 | 2 | 7.0 | A gold watch made in Switzerland in 1950 once belonged to a Mexican general; 76 years late |
 | dimsumdaily.hk | Dimsum Daily | 2 | 2 | 8.0 | 13 arrested and 17 luxury watches recovered in HK$12m Hung Hom robbery probe |
 | lefigaro.fr | Le Figaro | 7 | 1 | 4.3 | The horological legacy of Alain Silberstein |
 | estrepublicain.fr | L'Est Républicain | 4 | 1 | 5.8 | Accueil Economie Économie The axe has fallen, 91 jobs cut at watchmaker Zenith: "It's one  |
