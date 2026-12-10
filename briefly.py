@@ -823,11 +823,17 @@ def _story_rows(con, since=None, until=None, min_score=0):
         q += " AND published<?"; args.append(until)
     q += " AND (score>=? OR %s) ORDER BY published DESC" % own; args.append(min_score)
     rows = con.execute(q, args).fetchall()
+    # Coverage of The Escapement watch fair also always shows, and always ranks as Best
+    eq = "SELECT * FROM items WHERE (title LIKE '%escapement%' OR excerpt LIKE '%escapement%')" + \
+        "".join([" AND published>=?" if since else "", " AND published<?" if until else ""])
+    seen = {r["id"] for r in rows}
+    rows += [r for r in con.execute(eq, [x for x in (since, until) if x]) if r["id"] not in seen and is_event(r)]
+    rows.sort(key=lambda r: r["published"], reverse=True)
     also = {}
     for r in con.execute("SELECT dup_of, source FROM items WHERE dup_of IS NOT NULL"):
         also.setdefault(int(r["dup_of"]), set()).add(r["source"])
     return [{"t": r["title_en"] or r["title"], "u": r["url"], "s": r["source"], "d": r["published"][:10],
-             "n": 10 if is_own(r["url"]) else round(r["score"] or 0), "o": 1 if is_own(r["url"]) else 0,
+             "n": 10 if is_own(r["url"]) or is_event(r) else round(r["score"] or 0), "o": 1 if is_own(r["url"]) else 0,
              "g": r["tag"] or "", "x": 1 if r["title_en"] else 0,
              "a": sorted(also.get(r["id"], set()) - {r["source"]})[:4]} for r in rows]
 
@@ -845,6 +851,14 @@ TRACKING = re.compile(r"^(utm_\w+|fbclid|gclid|gbraid|wbraid|dclid|msclkid|yclid
 
 def is_own(u):
     return urllib.parse.urlsplit(u or "").netloc.lower().endswith("screwdowncrown.com")
+
+
+def is_event(r):
+    """True for stories about The Escapement watch fair (not the watch part of the same name)."""
+    text = " ".join([r["title"] or "", r["title_en"] or "", r["excerpt"] or ""])
+    return bool(re.search(r"\bThe Escapement\b", text) and re.search(
+        r"Las Vegas|watch (fair|show|event)|\bevent\b|\bfair\b|collector-led|WatchAnish|Anish Bhatt|"
+        r"Neeshu|Faheem|theescapement", text, re.I))
 
 
 def tagged(u):
