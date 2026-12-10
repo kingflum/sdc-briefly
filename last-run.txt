@@ -1,4 +1,4 @@
-2026-12-10 21:42  5 new items from 95 of 96 sources. 0 new newsletter posts (list sent 2026-12-10T04:00). AI ranked 5 items and merged 0 duplicates.
+2026-12-10 21:48  0 new items from 95 of 96 sources. 0 new newsletter posts (list sent 2026-12-10T04:00). AI ranked 0 items and merged 0 duplicates.
 FAILED   Escapement Magazine  (https://www.escapementmagazine.com)
 ok    0  24 heures  (via news search)
 ok    0  A Timely Perspective
@@ -49,6 +49,7 @@ ok    0  ScrewDownCrown
 ok    0  Search: Audemars Piguet
 ok    0  Search: Bucherer
 ok    0  Search: Patek Philippe
+ok    0  Search: Richemont watches
 ok    0  Search: Rolex
 ok    0  Search: Schweizer Uhren
 ok    0  Search: Swatch Group
@@ -57,8 +58,10 @@ ok    0  Search: Uhrenindustrie
 ok    0  Search: Watches of Switzerland
 ok    0  Search: counterfeit watches
 ok    0  Search: horloger suisse
+ok    0  Search: horlogerie
 ok    0  Search: independent watchmaker
 ok    0  Search: montres suisses
+ok    0  Search: watch auction record
 ok    0  Search: watch brand court
 ok    0  Search: watch theft
 ok    0  Search: watch trademark
@@ -92,6 +95,3 @@ ok    0  Worn & Wound
 ok    0  WristReview
 ok    0  aBlogtoWatch
 ok    0  aBlogtoWatch (YouTube)
-ok    1  Search: watch auction record
-ok    2  Search: Richemont watches
-ok    2  Search: horlogerie
