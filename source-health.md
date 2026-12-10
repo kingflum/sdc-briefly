@@ -1,6 +1,6 @@
 # Source health
 
-Updated 10 Dec 2026 21:10 UTC. Counts are stories found in the last 30 days.
+Updated 10 Dec 2026 21:28 UTC. Counts are stories found in the last 30 days.
 
 Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
@@ -57,7 +57,6 @@ Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is m
 | The Fourth Wheel | watch | 5 | 0 | 2026-12-10 | ok |
 | Performance Watch Review | watch | 5 | 0 | 2026-12-09 | sent in via newsletters.json |
 | aBlogtoWatch (YouTube) | watch | 5 | 1 | 2026-12-09 | ok |
-| Bilanz | general | 6 | 2 | 2026-12-10 | ok |
 | Bilan | general | 6 | 3 | 2026-12-10 | ok |
 | WWD | general | 6 | 4 | 2026-12-10 | ok |
 | Unpolished | watch | 7 | 0 | 2026-12-07 | ok |
@@ -67,6 +66,7 @@ Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is m
 | Arcinfo | general | 8 | 5 | 2026-12-10 | ok |
 | WorldTempus | watch | 9 | 1 | 2026-12-09 | ok |
 | ScrewDownCrown | watch | 9 | 2 | 2026-12-09 | ok |
+| Bilanz | general | 9 | 2 | 2026-12-10 | ok |
 | 24 heures | general | 9 | 5 | 2026-12-10 | ok |
 | Scottish Watches | watch | 11 | 0 | 2026-12-10 | ok |
 | A Timely Perspective | watch | 11 | 1 | 2026-12-08 | ok |
