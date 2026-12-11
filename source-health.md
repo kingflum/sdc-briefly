@@ -1,6 +1,6 @@
 # Source health
 
-Updated 11 Dec 2026 01:18 UTC. Counts are stories found in the last 30 days.
+Updated 11 Dec 2026 09:17 UTC. Counts are stories found in the last 30 days.
 
 Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
@@ -50,13 +50,13 @@ Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is m
 | Hairspring Finds | watch | 4 | 0 | 2026-12-03 | ok |
 | Professional Watches | watch | 4 | 0 | 2026-12-09 | ok |
 | Luxury Daily | general | 4 | 0 | 2026-12-02 | ok |
-| Fratello (YouTube) | watch | 4 | 0 | 2026-12-10 | ok |
 | RTS Info | general | 4 | 1 | 2026-11-28 | ok |
 | Jing Daily | general | 4 | 2 | 2026-12-03 | ok |
-| The Time Bum | watch | 5 | 0 | 2026-12-08 | ok |
 | The Fourth Wheel | watch | 5 | 0 | 2026-12-10 | ok |
 | Performance Watch Review | watch | 5 | 0 | 2026-12-09 | sent in via newsletters.json |
+| Fratello (YouTube) | watch | 5 | 0 | 2026-12-11 | ok |
 | aBlogtoWatch (YouTube) | watch | 5 | 1 | 2026-12-09 | ok |
+| The Time Bum | watch | 6 | 0 | 2026-12-11 | ok |
 | Bilan | general | 6 | 3 | 2026-12-10 | ok |
 | WWD | general | 6 | 4 | 2026-12-10 | ok |
 | Unpolished | watch | 7 | 0 | 2026-12-07 | ok |
@@ -64,13 +64,13 @@ Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is m
 | Wallpaper | general | 8 | 0 | 2026-12-10 | ok |
 | Business of Fashion | general | 8 | 2 | 2026-12-10 | ok |
 | Arcinfo | general | 8 | 5 | 2026-12-10 | ok |
-| WorldTempus | watch | 9 | 1 | 2026-12-09 | ok |
 | ScrewDownCrown | watch | 9 | 2 | 2026-12-09 | ok |
 | Bilanz | general | 9 | 2 | 2026-12-10 | ok |
 | 24 heures | general | 9 | 5 | 2026-12-10 | ok |
-| Scottish Watches | watch | 11 | 0 | 2026-12-10 | ok |
+| WorldTempus | watch | 10 | 1 | 2026-12-09 | ok |
 | A Timely Perspective | watch | 11 | 1 | 2026-12-08 | ok |
 | Coronet | watch | 11 | 6 | 2026-12-10 | ok |
+| Scottish Watches | watch | 12 | 0 | 2026-12-11 | ok |
 | Neue Zürcher Zeitung (Economy) | general | 16 | 0 | 2026-12-06 | ok |
 | FH (Swiss watch federation) | watch | 17 | 0 | 2026-12-07 | ok |
 | WristReview | watch | 18 | 2 | 2026-12-11 | ok |
@@ -84,20 +84,20 @@ Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is m
 | Robb Report | watch | 32 | 7 | 2026-12-09 | ok |
 | WatchPro USA | watch | 32 | 17 | 2026-12-09 | ok |
 | Europa Star | watch | 37 | 4 | 2026-12-10 | ok |
-| Watches by SJX | watch | 45 | 4 | 2026-12-11 | ok |
-| Revolution | watch | 46 | 1 | 2026-12-10 | ok |
+| Revolution | watch | 44 | 1 | 2026-12-10 | ok |
+| Watches by SJX | watch | 44 | 4 | 2026-12-11 | ok |
 | Worn & Wound | watch | 54 | 0 | 2026-12-10 | ok |
-| WatchTime | watch | 58 | 3 | 2026-12-10 | ok |
+| WatchTime | watch | 59 | 3 | 2026-12-11 | ok |
 | Watch Collecting Lifestyle | watch | 59 | 9 | 2026-12-10 | ok |
 | Two Broke Watch Snobs | watch | 68 | 0 | 2026-12-10 | ok |
 | Hodinkee | watch | 70 | 6 | 2026-12-10 | ok |
-| aBlogtoWatch | watch | 72 | 3 | 2026-12-10 | ok |
-| Time+Tide | watch | 74 | 5 | 2026-12-10 | ok |
-| Oracle Time | watch | 78 | 3 | 2026-12-10 | ok |
+| aBlogtoWatch | watch | 72 | 3 | 2026-12-11 | ok |
+| Time+Tide | watch | 76 | 5 | 2026-12-11 | ok |
+| Oracle Time | watch | 77 | 3 | 2026-12-10 | ok |
 | WatchPro | watch | 78 | 31 | 2026-12-10 | ok |
 | DC Vintage Watches | watch | 88 | 0 | 2026-11-29 | ok |
-| Monochrome | watch | 107 | 6 | 2026-12-10 | ok |
-| Fratello | watch | 110 | 1 | 2026-12-10 | ok |
+| Monochrome | watch | 108 | 6 | 2026-12-11 | ok |
+| Fratello | watch | 111 | 1 | 2026-12-11 | ok |
 
 ## Outlets the news searches found that are not on the list
 
@@ -113,6 +113,7 @@ Stories that came in through the search phrases, grouped by website. High counts
 | afr.com | Australian Financial Review | 5 | 2 | 4.8 | The Rolex that captured the mood of the watch world |
 | polizei.news | polizei | 4 | 2 | 4.8 | Watches and jewellery seized: police seek the rightful owners |
 | vogue.com | Vogue | 4 | 2 | 5.2 | Why Luxury Watch Brands Are Still Struggling Online |
+| blickpunktjuwelier.de | blickpunktjuwelier.de | 4 | 2 | 5.8 | 9.1 percent up: Swiss watch industry keeps gaining pace |
 | wiwo.de | WirtschaftsWoche | 4 | 2 | 5.2 | Watch dossier: How a car mechanic brought watches and cars together |
 | en.ilsole24ore.com | en.ilsole24ore | 2 | 2 | 8.0 | Watches: the agreement with Switzerland is set to boost sales in China |
 | ajupress.com | Aju Press | 2 | 2 | 7.5 | Rolex leads Swiss watch market while China demand slips |
@@ -122,7 +123,6 @@ Stories that came in through the search phrases, grouped by website. High counts
 | watchtime.net | Watchtime.net | 4 | 1 | 3.5 | After Hublot, now solo: Takashi Murakami brings his own watches – with a skull |
 | e.vnexpress.net | VnExpress International | 3 | 1 | 4.0 | Chinese traveler tracked down after mistakenly taking $15,400 Rolex watch at Tan Son Nhat  |
 | forbes.com | Forbes | 3 | 1 | 4.0 | December New York Watch Auctions Set To Break Records |
-| blickpunktjuwelier.de | blickpunktjuwelier.de | 3 | 1 | 5.3 | 9.1 percent up: Swiss watch industry keeps gaining pace |
 | livemint.com | Mint | 3 | 1 | 4.3 | Hermès to LV: India's uneven luxury ride |
 | businesstimes.com.sg | The Business Times | 2 | 1 | 3.5 | Watchmaking royalty descends on Singapore as three watch fairs converge |
 | businesstoday.in | Business Today | 2 | 1 | 4.5 | India's luxury watch market is booming. Global brands want a bigger share |
@@ -140,8 +140,8 @@ Stories that came in through the search phrases, grouped by website. High counts
 | people.com | People | 2 | 1 | 4.5 | Rare Patek Philippe Dual Time Watch Sells for a Record $5.18 Million at Auction |
 | ainvest.com | ainvest | 2 | 1 | 4.0 | Watches of Switzerland's Next Leg Is British, and the Market Is Watching America |
 | kalkinemedia.com | Kalkine Media | 2 | 1 | 5.0 | Watches of Switzerland (LSE:WOSG) Builds On Its Raised Guidance In Half-Year Results |
-| shawlocal.com | Shaw Local | 1 | 1 | 6.0 | O’Hare authorities seize more than $6.2M in counterfeit watches, illegal steroids |
-| law360.com | Law360 | 1 | 1 | 8.0 | Federation of the Swiss Watch Industry FH v. The Individuals, Business Entities, and Uninc |
 | sportcal.com | Sportcal | 1 | 1 | 6.0 | PGA Tour renews with Rolex to push sponsorship revenue past $1bn |
 | fox10phoenix.com | FOX 10 Phoenix | 1 | 1 | 6.0 | Goodyear K9 sniffs out $96K in ‘Rolex’-stamped fentanyl bricks hidden inside secret car co |
 | blick.ch | Blick | 1 | 1 | 7.0 | Christian Selmoni, the dandy who refused to run Vacheron Constantin |
+| businessinsider.com | Insider | 1 | 1 | 7.0 | Market veteran Steve Hanke says his best investment is a Patek Philippe watch he bought at |
+| cnbctv18.com | CNBCTV18 | 1 | 1 | 7.0 | World’s most expensive watches: 7 of top 10 sold since 2024 |
