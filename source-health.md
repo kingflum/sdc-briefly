@@ -1,6 +1,6 @@
 # Source health
 
-Updated 10 Dec 2026 22:02 UTC. Counts are stories found in the last 30 days.
+Updated 11 Dec 2026 01:18 UTC. Counts are stories found in the last 30 days.
 
 Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
@@ -60,9 +60,9 @@ Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is m
 | Bilan | general | 6 | 3 | 2026-12-10 | ok |
 | WWD | general | 6 | 4 | 2026-12-10 | ok |
 | Unpolished | watch | 7 | 0 | 2026-12-07 | ok |
+| JCK | general | 7 | 4 | 2026-12-07 | ok |
 | Wallpaper | general | 8 | 0 | 2026-12-10 | ok |
 | Business of Fashion | general | 8 | 2 | 2026-12-10 | ok |
-| JCK | general | 8 | 4 | 2026-12-07 | ok |
 | Arcinfo | general | 8 | 5 | 2026-12-10 | ok |
 | WorldTempus | watch | 9 | 1 | 2026-12-09 | ok |
 | ScrewDownCrown | watch | 9 | 2 | 2026-12-09 | ok |
@@ -72,31 +72,31 @@ Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is m
 | A Timely Perspective | watch | 11 | 1 | 2026-12-08 | ok |
 | Coronet | watch | 11 | 6 | 2026-12-10 | ok |
 | Neue Zürcher Zeitung (Economy) | general | 16 | 0 | 2026-12-06 | ok |
-| WristReview | watch | 16 | 2 | 2026-12-10 | ok |
 | FH (Swiss watch federation) | watch | 17 | 0 | 2026-12-07 | ok |
+| WristReview | watch | 18 | 2 | 2026-12-11 | ok |
 | Le Temps | general | 18 | 7 | 2026-12-10 | ok |
 | Swisswatches Magazine | watch | 19 | 6 | 2026-12-10 | ok |
 | GQ watches | general | 21 | 1 | 2026-12-10 | ok |
 | Watchonista | watch | 25 | 0 | 2026-11-13 | ok |
 | Time and Watches | watch | 28 | 1 | 2026-12-10 | ok |
 | National Jeweler | general | 30 | 4 | 2026-12-10 | ok |
-| Deployant | watch | 32 | 5 | 2026-12-10 | ok |
+| Deployant | watch | 31 | 5 | 2026-12-10 | ok |
 | Robb Report | watch | 32 | 7 | 2026-12-09 | ok |
 | WatchPro USA | watch | 32 | 17 | 2026-12-09 | ok |
 | Europa Star | watch | 37 | 4 | 2026-12-10 | ok |
-| Watches by SJX | watch | 45 | 4 | 2026-12-10 | ok |
+| Watches by SJX | watch | 45 | 4 | 2026-12-11 | ok |
 | Revolution | watch | 46 | 1 | 2026-12-10 | ok |
 | Worn & Wound | watch | 54 | 0 | 2026-12-10 | ok |
 | WatchTime | watch | 58 | 3 | 2026-12-10 | ok |
-| Watch Collecting Lifestyle | watch | 60 | 9 | 2026-12-10 | ok |
+| Watch Collecting Lifestyle | watch | 59 | 9 | 2026-12-10 | ok |
 | Two Broke Watch Snobs | watch | 68 | 0 | 2026-12-10 | ok |
-| Hodinkee | watch | 71 | 6 | 2026-12-10 | ok |
+| Hodinkee | watch | 70 | 6 | 2026-12-10 | ok |
 | aBlogtoWatch | watch | 72 | 3 | 2026-12-10 | ok |
 | Time+Tide | watch | 74 | 5 | 2026-12-10 | ok |
 | Oracle Time | watch | 78 | 3 | 2026-12-10 | ok |
 | WatchPro | watch | 78 | 31 | 2026-12-10 | ok |
 | DC Vintage Watches | watch | 88 | 0 | 2026-11-29 | ok |
-| Monochrome | watch | 108 | 6 | 2026-12-10 | ok |
+| Monochrome | watch | 107 | 6 | 2026-12-10 | ok |
 | Fratello | watch | 110 | 1 | 2026-12-10 | ok |
 
 ## Outlets the news searches found that are not on the list
@@ -139,8 +139,8 @@ Stories that came in through the search phrases, grouped by website. High counts
 | macommune.info | macommune.info | 2 | 1 | 3.5 | Doubs: the Doubs watchmaking basin rewarded for its collaborative innovation project |
 | people.com | People | 2 | 1 | 4.5 | Rare Patek Philippe Dual Time Watch Sells for a Record $5.18 Million at Auction |
 | ainvest.com | ainvest | 2 | 1 | 4.0 | Watches of Switzerland's Next Leg Is British, and the Market Is Watching America |
+| kalkinemedia.com | Kalkine Media | 2 | 1 | 5.0 | Watches of Switzerland (LSE:WOSG) Builds On Its Raised Guidance In Half-Year Results |
 | shawlocal.com | Shaw Local | 1 | 1 | 6.0 | O’Hare authorities seize more than $6.2M in counterfeit watches, illegal steroids |
-| bnonews.com | BNO News | 1 | 1 | 7.0 | Mexican goalkeeper charged in Texas with trafficking fake luxury watches |
 | law360.com | Law360 | 1 | 1 | 8.0 | Federation of the Swiss Watch Industry FH v. The Individuals, Business Entities, and Uninc |
 | sportcal.com | Sportcal | 1 | 1 | 6.0 | PGA Tour renews with Rolex to push sponsorship revenue past $1bn |
 | fox10phoenix.com | FOX 10 Phoenix | 1 | 1 | 6.0 | Goodyear K9 sniffs out $96K in ‘Rolex’-stamped fentanyl bricks hidden inside secret car co |
