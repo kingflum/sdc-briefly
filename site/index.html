@@ -69,7 +69,7 @@ footer a.sdc{color:var(--o);font-weight:600}
 <body>
 <header><div class="wrap">
   <div class="top">
-    <h1><img src="/brand/sdc-briefly.svg" alt="SDC Briefly" width="195" height="44"><small>Curated watch industry news, collected every day and refreshed every 8 hours · last updated 13 Dec 2026, 08:35 UTC<span id="next"></span></small></h1>
+    <h1><img src="/brand/sdc-briefly.svg" alt="SDC Briefly" width="195" height="44"><small>Curated watch industry news, collected every day and refreshed every 8 hours · last updated 13 Dec 2026, 09:41 UTC<span id="next"></span></small></h1>
     <div class="ctas"><a class="sub" href="https://www.screwdowncrown.com/subscribe" target="_blank" rel="noopener">Subscribe to SDC</a>
     <a class="sub2" data-until="2027-03-01" href="https://www.screwdowncrown.com/p/collector-census-2027" target="_blank" rel="noopener">Read about the collector census</a></div>
   </div>
@@ -316,7 +316,7 @@ draw();
 </script>
 <script>
 /* Countdown to the next scheduled update: 00:00, 08:00 and 16:00 UTC */
-(function(){const el=document.getElementById('next');if(!el)return;const UPD=Date.parse("2026-12-13T08:35:40Z"),H=36e5;
+(function(){const el=document.getElementById('next');if(!el)return;const UPD=Date.parse("2026-12-13T09:41:57Z"),H=36e5;
  function tick(){const now=Date.now(),day=Math.floor(now/(24*H))*24*H;let prev=day+Math.floor((now-day)/(8*H))*8*H,next=prev+8*H;
   if(UPD<prev-30*60e3){el.textContent=' · next update: running now, refresh the page shortly';return;}
   const s=Math.floor((next-now)/1e3),h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;

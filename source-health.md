@@ -1,6 +1,6 @@
 # Source health
 
-Updated 13 Dec 2026 08:35 UTC. Counts are stories found in the last 30 days.
+Updated 13 Dec 2026 09:41 UTC. Counts are stories found in the last 30 days.
 
 Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
@@ -8,6 +8,7 @@ Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is m
 
 | Source | Kind | Stories (30 days) | Scored 6+ | Newest story | Last run |
 |---|---|---|---|---|---|
+| Watchonista | watch | 0 | 0 | 2026-11-13 | ok |
 | The Fashion Law | general | 0 | 0 | 2026-11-06 | ok |
 | IPKat | general | 0 | 0 | never | ok |
 | World Trademark Review | general | 0 | 0 | never | ok |
@@ -69,20 +70,19 @@ Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is m
 | 24 heures | general | 10 | 5 | 2026-12-10 | ok |
 | Scottish Watches | watch | 11 | 0 | 2026-12-11 | ok |
 | Coronet | watch | 12 | 7 | 2026-12-12 | ok |
+| FH (Swiss watch federation) | watch | 14 | 0 | 2026-12-07 | ok |
 | Neue Zürcher Zeitung (Economy) | general | 16 | 0 | 2026-12-06 | ok |
-| FH (Swiss watch federation) | watch | 17 | 0 | 2026-12-07 | ok |
 | Swisswatches Magazine | watch | 17 | 5 | 2026-12-10 | ok |
 | WristReview | watch | 18 | 2 | 2026-12-11 | ok |
 | Le Temps | general | 18 | 7 | 2026-12-10 | ok |
 | GQ watches | general | 19 | 1 | 2026-12-11 | ok |
-| Watchonista | watch | 25 | 0 | 2026-11-13 | ok |
 | National Jeweler | general | 30 | 4 | 2026-12-10 | ok |
 | Time and Watches | watch | 31 | 1 | 2026-12-13 | ok |
 | Deployant | watch | 31 | 4 | 2026-12-12 | ok |
 | Robb Report | watch | 32 | 7 | 2026-12-12 | ok |
 | WatchPro USA | watch | 33 | 16 | 2026-12-11 | ok |
 | Watches by SJX | watch | 40 | 3 | 2026-12-11 | ok |
-| Revolution | watch | 42 | 2 | 2026-12-12 | ok |
+| Revolution | watch | 41 | 2 | 2026-12-12 | ok |
 | Europa Star | watch | 45 | 4 | 2026-12-13 | ok |
 | Worn & Wound | watch | 52 | 0 | 2026-12-12 | ok |
 | Watch Collecting Lifestyle | watch | 59 | 10 | 2026-12-12 | ok |
