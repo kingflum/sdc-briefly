@@ -1,6 +1,6 @@
 # Source health
 
-Updated 13 Dec 2026 06:12 UTC. Counts are stories found in the last 30 days.
+Updated 13 Dec 2026 08:35 UTC. Counts are stories found in the last 30 days.
 
 Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
@@ -8,7 +8,6 @@ Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is m
 
 | Source | Kind | Stories (30 days) | Scored 6+ | Newest story | Last run |
 |---|---|---|---|---|---|
-| Escapement Magazine | watch | 0 | 0 | 2026-11-12 | FAILED |
 | The Fashion Law | general | 0 | 0 | 2026-11-06 | ok |
 | IPKat | general | 0 | 0 | never | ok |
 | World Trademark Review | general | 0 | 0 | never | ok |
@@ -21,7 +20,6 @@ Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is m
 | New York Times (Business) | general | 0 | 0 | never | ok |
 | New York Times (Style) | general | 0 | 0 | never | ok |
 | New Yorker | general | 0 | 0 | never | ok |
-| Dialed Society (YouTube) | watch | 0 | 0 | never | ok |
 | Hairspring Journal | watch | 1 | 0 | 2026-11-24 | ok |
 | Agefi | general | 1 | 0 | 2026-11-18 | ok |
 | Horopedia | watch | 1 | 0 | 2026-11-30 | ok |
@@ -48,19 +46,19 @@ Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is m
 | This Watch, That Watch (YouTube) | watch | 3 | 0 | 2026-12-12 | ok |
 | Justin Hast (YouTube) | watch | 3 | 0 | 2026-12-08 | ok |
 | Chisholm Hunter (YouTube) | watch | 3 | 0 | 2026-12-10 | ok |
+| WWD | general | 3 | 1 | 2026-12-10 | ok |
 | Teddy Baldassarre (YouTube) | watch | 4 | 0 | 2026-12-12 | ok |
 | Jing Daily | general | 4 | 2 | 2026-12-03 | ok |
-| WWD | general | 4 | 2 | 2026-12-10 | ok |
 | Luxury Daily | general | 5 | 0 | 2026-12-11 | ok |
 | Performance Watch Review | watch | 5 | 0 | 2026-12-09 | sent in via newsletters.json |
 | Fratello (YouTube) | watch | 5 | 0 | 2026-12-11 | ok |
 | RTS Info | general | 5 | 1 | 2026-12-12 | ok |
+| Wallpaper | general | 6 | 0 | 2026-12-10 | ok |
 | The Time Bum | watch | 6 | 0 | 2026-12-11 | ok |
 | The Fourth Wheel | watch | 6 | 0 | 2026-12-12 | ok |
-| aBlogtoWatch (YouTube) | watch | 6 | 1 | 2026-12-11 | ok |
 | JCK | general | 6 | 4 | 2026-12-07 | ok |
 | Unpolished | watch | 7 | 0 | 2026-12-07 | ok |
-| Wallpaper | general | 7 | 0 | 2026-12-10 | ok |
+| aBlogtoWatch (YouTube) | watch | 7 | 1 | 2026-12-13 | ok |
 | Bilan | general | 7 | 3 | 2026-12-10 | ok |
 | Business of Fashion | general | 8 | 2 | 2026-12-10 | ok |
 | Arcinfo | general | 8 | 5 | 2026-12-10 | ok |
@@ -78,13 +76,13 @@ Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is m
 | Le Temps | general | 18 | 7 | 2026-12-10 | ok |
 | GQ watches | general | 19 | 1 | 2026-12-11 | ok |
 | Watchonista | watch | 25 | 0 | 2026-11-13 | ok |
-| Time and Watches | watch | 30 | 1 | 2026-12-12 | ok |
 | National Jeweler | general | 30 | 4 | 2026-12-10 | ok |
+| Time and Watches | watch | 31 | 1 | 2026-12-13 | ok |
 | Deployant | watch | 31 | 4 | 2026-12-12 | ok |
 | Robb Report | watch | 32 | 7 | 2026-12-12 | ok |
 | WatchPro USA | watch | 33 | 16 | 2026-12-11 | ok |
 | Watches by SJX | watch | 40 | 3 | 2026-12-11 | ok |
-| Revolution | watch | 43 | 2 | 2026-12-12 | ok |
+| Revolution | watch | 42 | 2 | 2026-12-12 | ok |
 | Europa Star | watch | 45 | 4 | 2026-12-13 | ok |
 | Worn & Wound | watch | 52 | 0 | 2026-12-12 | ok |
 | Watch Collecting Lifestyle | watch | 59 | 10 | 2026-12-12 | ok |
@@ -92,11 +90,11 @@ Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is m
 | Two Broke Watch Snobs | watch | 66 | 0 | 2026-12-12 | ok |
 | Hodinkee | watch | 67 | 6 | 2026-12-11 | ok |
 | Time+Tide | watch | 73 | 5 | 2026-12-12 | ok |
-| aBlogtoWatch | watch | 75 | 3 | 2026-12-12 | FAILED |
+| aBlogtoWatch | watch | 75 | 3 | 2026-12-13 | ok |
 | Oracle Time | watch | 76 | 3 | 2026-12-12 | ok |
 | WatchPro | watch | 80 | 31 | 2026-12-11 | ok |
 | DC Vintage Watches | watch | 88 | 0 | 2026-11-29 | ok |
-| Monochrome | watch | 104 | 5 | 2026-12-12 | ok |
+| Monochrome | watch | 102 | 5 | 2026-12-12 | ok |
 | Fratello | watch | 107 | 1 | 2026-12-13 | ok |
 
 ## Outlets the news searches found that are not on the list

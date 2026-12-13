@@ -1,6 +1,4 @@
-2026-12-13 06:12  2 new items from 94 of 96 sources. 0 new newsletter posts (list sent 2026-12-10T04:00). AI ranked 2 items and merged 3 duplicates.
-FAILED   Escapement Magazine  (https://www.escapementmagazine.com)
-FAILED   aBlogtoWatch  (https://www.ablogtowatch.com/feed/)
+2026-12-13 08:35  3 new items from 94 of 94 sources. 0 new newsletter posts (list sent 2026-12-10T04:00). AI ranked 3 items and merged 0 duplicates.
 ok    0  24 heures  (via news search)
 ok    0  A Timely Perspective
 ok    0  Agefi  (via news search)
@@ -12,7 +10,7 @@ ok    0  Chisholm Hunter (YouTube)
 ok    0  Coronet
 ok    0  DC Vintage Watches  (new pages in its sitemap)
 ok    0  Deployant
-ok    0  Dialed Society (YouTube)
+ok    0  Europa Star  (read from its page)
 ok    0  FH (Swiss watch federation)  (read from its page)
 ok    0  Fratello
 ok    0  Fratello (YouTube)
@@ -54,6 +52,7 @@ ok    0  Search: Rolex
 ok    0  Search: Schweizer Uhren
 ok    0  Search: Swatch Group
 ok    0  Search: Swiss watch exports
+ok    0  Search: Uhrenindustrie
 ok    0  Search: Watches of Switzerland
 ok    0  Search: counterfeit watches
 ok    0  Search: horloger suisse
@@ -73,7 +72,6 @@ ok    0  The Fashion Law  (read from its page)
 ok    0  The Fourth Wheel
 ok    0  The Time Bum
 ok    0  This Watch, That Watch (YouTube)
-ok    0  Time and Watches
 ok    0  Time+Tide
 ok    0  Two Broke Watch Snobs
 ok    0  Unpolished
@@ -92,6 +90,6 @@ ok    0  World Trademark Review
 ok    0  WorldTempus
 ok    0  Worn & Wound
 ok    0  WristReview
-ok    0  aBlogtoWatch (YouTube)
-ok    1  Europa Star  (read from its page)
-ok    1  Search: Uhrenindustrie
+ok    1  Time and Watches
+ok    1  aBlogtoWatch
+ok    1  aBlogtoWatch (YouTube)
