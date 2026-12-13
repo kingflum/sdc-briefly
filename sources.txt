@@ -28,7 +28,7 @@ WatchTime | https://www.watchtime.com/feed/ | watch
 A Timely Perspective | https://atimelyperspective.com/feed/ | watch
 Quill & Pad | https://quillandpad.com/feed/ | watch
 Swisswatches Magazine | https://swisswatches-magazine.com/feed/ | watch
-Escapement Magazine | https://www.escapementmagazine.com | watch
+# retired 2026-12-13: fails every run and no stories in 30 days | Escapement Magazine | https://www.escapementmagazine.com | watch
 
 # --- Watch trade, collectors, newsletters ---
 Europa Star | https://www.europastar.com | watch
@@ -132,7 +132,7 @@ National Jeweler | https://nationaljeweler.com | general
 # retired 2026-12-06: fails every run and no stories in 30 days | The 1916 Company | https://www.the1916company.com/blog/all-articles/ | watch
 # YouTube channels: each address is the channel's own feed of new videos (Shorts are skipped)
 Movement (YouTube) | https://www.youtube.com/feeds/videos.xml?channel_id=UCll6fLc5O2mG_Uowjt84hCg | watch
-Dialed Society (YouTube) | https://www.youtube.com/feeds/videos.xml?channel_id=UCCtWmbFG3QV_gyEUQyn61-A | watch
+# retired 2026-12-13: newest video older than 120 days | Dialed Society (YouTube) | https://www.youtube.com/feeds/videos.xml?channel_id=UCCtWmbFG3QV_gyEUQyn61-A | watch
 This Watch, That Watch (YouTube) | https://www.youtube.com/feeds/videos.xml?channel_id=UCq3O2WzAtAEAXP8BU1lifxA | watch
 aBlogtoWatch (YouTube) | https://www.youtube.com/feeds/videos.xml?channel_id=UCfaFafye0-ftr3roPVRU-Fg | watch
 Fratello (YouTube) | https://www.youtube.com/feeds/videos.xml?channel_id=UCw95ddMBmNGGOFA5m1j96GA | watch
