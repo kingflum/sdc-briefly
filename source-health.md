@@ -1,6 +1,6 @@
 # Source health
 
-Updated 12 Dec 2026 17:01 UTC. Counts are stories found in the last 30 days.
+Updated 13 Dec 2026 01:28 UTC. Counts are stories found in the last 30 days.
 
 Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
@@ -8,6 +8,7 @@ Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is m
 
 | Source | Kind | Stories (30 days) | Scored 6+ | Newest story | Last run |
 |---|---|---|---|---|---|
+| Escapement Magazine | watch | 0 | 0 | 2026-11-12 | FAILED |
 | The Fashion Law | general | 0 | 0 | 2026-11-06 | ok |
 | IPKat | general | 0 | 0 | never | ok |
 | World Trademark Review | general | 0 | 0 | never | ok |
@@ -21,7 +22,6 @@ Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is m
 | New York Times (Style) | general | 0 | 0 | never | ok |
 | New Yorker | general | 0 | 0 | never | ok |
 | Dialed Society (YouTube) | watch | 0 | 0 | never | ok |
-| Escapement Magazine | watch | 1 | 0 | 2026-11-12 | FAILED |
 | Hairspring Journal | watch | 1 | 0 | 2026-11-24 | ok |
 | Agefi | general | 1 | 0 | 2026-11-18 | ok |
 | Horopedia | watch | 1 | 0 | 2026-11-30 | ok |
@@ -42,12 +42,12 @@ Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is m
 | Movement (YouTube) | watch | 2 | 1 | 2026-12-11 | ok |
 | Quill & Pad | watch | 3 | 0 | 2026-12-04 | ok |
 | Hairspring Finds | watch | 3 | 0 | 2026-12-03 | ok |
+| Professional Watches | watch | 3 | 0 | 2026-12-09 | ok |
 | Swissinfo (English) | general | 3 | 0 | 2026-11-29 | ok |
 | Pointless Complication | watch | 3 | 0 | 2026-12-08 | sent in via newsletters.json |
 | This Watch, That Watch (YouTube) | watch | 3 | 0 | 2026-12-12 | ok |
 | Justin Hast (YouTube) | watch | 3 | 0 | 2026-12-08 | ok |
 | Chisholm Hunter (YouTube) | watch | 3 | 0 | 2026-12-10 | ok |
-| Professional Watches | watch | 4 | 0 | 2026-12-09 | ok |
 | Teddy Baldassarre (YouTube) | watch | 4 | 0 | 2026-12-12 | ok |
 | Jing Daily | general | 4 | 2 | 2026-12-03 | ok |
 | Luxury Daily | general | 5 | 0 | 2026-12-11 | ok |
@@ -76,28 +76,28 @@ Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is m
 | Swisswatches Magazine | watch | 17 | 5 | 2026-12-10 | ok |
 | WristReview | watch | 18 | 2 | 2026-12-11 | ok |
 | Le Temps | general | 18 | 7 | 2026-12-10 | ok |
-| GQ watches | general | 21 | 1 | 2026-12-11 | ok |
+| GQ watches | general | 20 | 1 | 2026-12-11 | ok |
 | Watchonista | watch | 25 | 0 | 2026-11-13 | ok |
 | Time and Watches | watch | 30 | 1 | 2026-12-12 | ok |
 | National Jeweler | general | 30 | 4 | 2026-12-10 | ok |
-| Deployant | watch | 32 | 5 | 2026-12-12 | ok |
-| Robb Report | watch | 33 | 7 | 2026-12-12 | ok |
+| Deployant | watch | 31 | 4 | 2026-12-12 | ok |
+| Robb Report | watch | 32 | 7 | 2026-12-12 | ok |
 | WatchPro USA | watch | 33 | 16 | 2026-12-11 | ok |
-| Europa Star | watch | 38 | 4 | 2026-12-12 | ok |
 | Watches by SJX | watch | 40 | 3 | 2026-12-11 | ok |
-| Revolution | watch | 45 | 2 | 2026-12-12 | ok |
-| Worn & Wound | watch | 52 | 0 | 2026-12-11 | ok |
-| Watch Collecting Lifestyle | watch | 59 | 10 | 2026-12-11 | ok |
+| Revolution | watch | 44 | 2 | 2026-12-12 | ok |
+| Europa Star | watch | 44 | 4 | 2026-12-12 | ok |
+| Worn & Wound | watch | 52 | 0 | 2026-12-12 | ok |
+| Watch Collecting Lifestyle | watch | 59 | 10 | 2026-12-12 | ok |
 | WatchTime | watch | 61 | 3 | 2026-12-11 | ok |
 | Two Broke Watch Snobs | watch | 66 | 0 | 2026-12-12 | ok |
-| Hodinkee | watch | 70 | 6 | 2026-12-11 | ok |
-| aBlogtoWatch | watch | 74 | 3 | 2026-12-12 | ok |
-| Time+Tide | watch | 76 | 5 | 2026-12-12 | ok |
-| Oracle Time | watch | 77 | 3 | 2026-12-12 | ok |
-| WatchPro | watch | 79 | 31 | 2026-12-11 | ok |
+| Hodinkee | watch | 67 | 6 | 2026-12-11 | ok |
+| Time+Tide | watch | 74 | 5 | 2026-12-12 | ok |
+| aBlogtoWatch | watch | 75 | 3 | 2026-12-12 | ok |
+| Oracle Time | watch | 76 | 3 | 2026-12-12 | ok |
+| WatchPro | watch | 80 | 31 | 2026-12-11 | ok |
 | DC Vintage Watches | watch | 88 | 0 | 2026-11-29 | ok |
-| Monochrome | watch | 105 | 5 | 2026-12-12 | ok |
-| Fratello | watch | 109 | 1 | 2026-12-12 | ok |
+| Monochrome | watch | 104 | 5 | 2026-12-12 | ok |
+| Fratello | watch | 107 | 1 | 2026-12-12 | ok |
 
 ## Outlets the news searches found that are not on the list
 
@@ -106,8 +106,8 @@ Stories that came in through the search phrases, grouped by website. High counts
 | Website | Outlet name | Stories (30 days) | Scored 6+ | Average score | Example headline |
 |---|---|---|---|---|---|
 | artdaily.com | Artdaily | 6 | 6 | 8.5 | Christie's delivers its highest watch auction total ever achieving more than US$ 58 millio |
-| marketscreener.com | MarketScreener | 8 | 5 | 5.6 | Richemont stresses importance of natural gem stones, doesn't comment on De Beers links |
 | nytimes.com | The New York Times | 10 | 4 | 4.4 | Is There No End to the Allure of Independent Watchmaking? |
+| marketscreener.com | MarketScreener | 7 | 4 | 5.3 | Swiss Watch Exports Continue to Rise as Luxury Picture Remains Uneven |
 | note.com | note | 30 | 3 | 3.0 | Taiwan Criminal Investigation Bureau Cracks Down on Counterfeit Luxury Watch Sales Ring; I |
 | timesofindia.indiatimes.com | The Times of India | 3 | 3 | 7.7 | A Swiss watchmaker’s one-of-a-kind steel wristwatch was valued at $500,000 to $1 million a |
 | afr.com | Australian Financial Review | 5 | 2 | 4.8 | The Rolex that captured the mood of the watch world |
@@ -136,7 +136,6 @@ Stories that came in through the search phrases, grouped by website. High counts
 | people.com | People | 2 | 1 | 4.5 | Rare Patek Philippe Dual Time Watch Sells for a Record $5.18 Million at Auction |
 | ainvest.com | ainvest | 2 | 1 | 4.0 | Watches of Switzerland's Next Leg Is British, and the Market Is Watching America |
 | kalkinemedia.com | Kalkine Media | 2 | 1 | 5.0 | Watches of Switzerland (LSE:WOSG) Builds On Its Raised Guidance In Half-Year Results |
-| fox10phoenix.com | FOX 10 Phoenix | 1 | 1 | 6.0 | Goodyear K9 sniffs out $96K in ‘Rolex’-stamped fentanyl bricks hidden inside secret car co |
 | blick.ch | Blick | 1 | 1 | 7.0 | Christian Selmoni, the dandy who refused to run Vacheron Constantin |
 | businessinsider.com | Insider | 1 | 1 | 7.0 | Market veteran Steve Hanke says his best investment is a Patek Philippe watch he bought at |
 | cnbctv18.com | CNBCTV18 | 1 | 1 | 7.0 | World’s most expensive watches: 7 of top 10 sold since 2024 |
@@ -145,3 +144,4 @@ Stories that came in through the search phrases, grouped by website. High counts
 | theaustralian.com.au | The Australian | 1 | 1 | 6.0 | The independent watch scene is booming – what does it mean for the industry? |
 | capital.de | Capital | 1 | 1 | 7.0 | GTA 6 and Rolex: Fictional watches, real desire |
 | bfmtv.com | BFMTV | 1 | 1 | 7.0 | All the group's sites |
+| ilmattino.it | Il Mattino | 1 | 1 | 6.0 | Elderly Couple Falls Victim to Jewelry Heist Scam |
