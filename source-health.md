@@ -1,8 +1,8 @@
 # Source health
 
-Updated 13 Dec 2026 09:41 UTC. Counts are stories found in the last 30 days.
+Updated 13 Dec 2026 12:29 UTC. Counts are stories found in the last 30 days.
 
-Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
+Newsletter list (newsletters.json) last sent: 2026-12-13T12:25 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
 ## Sources on the list
 
@@ -14,7 +14,6 @@ Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is m
 | World Trademark Review | general | 0 | 0 | never | ok |
 | (un)Complicated | watch | 0 | 0 | never | sent in via newsletters.json |
 | Kilian Eisenegger | watch | 0 | 0 | never | sent in via newsletters.json |
-| Remontoir | watch | 0 | 0 | never | sent in via newsletters.json |
 | Scaramanga's Den | watch | 0 | 0 | never | sent in via newsletters.json |
 | Wired | general | 0 | 0 | never | ok |
 | Futurism | general | 0 | 0 | never | ok |
@@ -24,8 +23,8 @@ Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is m
 | Hairspring Journal | watch | 1 | 0 | 2026-11-24 | ok |
 | Agefi | general | 1 | 0 | 2026-11-18 | ok |
 | Horopedia | watch | 1 | 0 | 2026-11-30 | ok |
+| Remontoir | watch | 1 | 0 | 2026-12-11 | sent in via newsletters.json |
 | The Sunday Reserve | watch | 1 | 0 | 2026-11-29 | sent in via newsletters.json |
-| Watch Lover | watch | 1 | 0 | 2026-12-01 | sent in via newsletters.json |
 | Hodinkee (YouTube) | watch | 1 | 0 | 2026-12-08 | ok |
 | Watchfinder & Co. (YouTube) | watch | 1 | 0 | 2026-12-04 | ok |
 | Miss Tweed | general | 1 | 1 | 2026-11-16 | ok |
@@ -34,7 +33,6 @@ Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is m
 | Luxury Tribune | general | 1 | 1 | 2026-12-10 | ok |
 | Swissinfo (French) | general | 2 | 0 | 2026-11-14 | ok |
 | Sfwatchlover | watch | 2 | 0 | 2026-12-07 | sent in via newsletters.json |
-| SWIMPRUF | watch | 2 | 0 | 2026-12-04 | sent in via newsletters.json |
 | Split Seconds (Jack Forster) | watch | 2 | 1 | 2026-12-04 | sent in via newsletters.json |
 | The Grumpy Watch Collector | watch | 2 | 1 | 2026-12-09 | sent in via newsletters.json |
 | Wall Street Journal | general | 2 | 1 | 2026-12-01 | ok |
@@ -43,34 +41,36 @@ Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is m
 | Hairspring Finds | watch | 3 | 0 | 2026-12-03 | ok |
 | Professional Watches | watch | 3 | 0 | 2026-12-09 | ok |
 | Swissinfo (English) | general | 3 | 0 | 2026-11-29 | ok |
-| Pointless Complication | watch | 3 | 0 | 2026-12-08 | sent in via newsletters.json |
+| SWIMPRUF | watch | 3 | 0 | 2026-12-12 | sent in via newsletters.json |
+| Watch Lover | watch | 3 | 0 | 2026-12-11 | sent in via newsletters.json |
 | This Watch, That Watch (YouTube) | watch | 3 | 0 | 2026-12-12 | ok |
 | Justin Hast (YouTube) | watch | 3 | 0 | 2026-12-08 | ok |
 | Chisholm Hunter (YouTube) | watch | 3 | 0 | 2026-12-10 | ok |
 | WWD | general | 3 | 1 | 2026-12-10 | ok |
 | Teddy Baldassarre (YouTube) | watch | 4 | 0 | 2026-12-12 | ok |
+| Pointless Complication | watch | 4 | 1 | 2026-12-12 | sent in via newsletters.json |
 | Jing Daily | general | 4 | 2 | 2026-12-03 | ok |
 | Luxury Daily | general | 5 | 0 | 2026-12-11 | ok |
-| Performance Watch Review | watch | 5 | 0 | 2026-12-09 | sent in via newsletters.json |
 | Fratello (YouTube) | watch | 5 | 0 | 2026-12-11 | ok |
 | RTS Info | general | 5 | 1 | 2026-12-12 | ok |
+| Unpolished | watch | 6 | 0 | 2026-12-07 | ok |
 | Wallpaper | general | 6 | 0 | 2026-12-10 | ok |
 | The Time Bum | watch | 6 | 0 | 2026-12-11 | ok |
 | The Fourth Wheel | watch | 6 | 0 | 2026-12-12 | ok |
+| Performance Watch Review | watch | 6 | 0 | 2026-12-11 | sent in via newsletters.json |
 | JCK | general | 6 | 4 | 2026-12-07 | ok |
-| Unpolished | watch | 7 | 0 | 2026-12-07 | ok |
 | aBlogtoWatch (YouTube) | watch | 7 | 1 | 2026-12-13 | ok |
 | Bilan | general | 7 | 3 | 2026-12-10 | ok |
 | Business of Fashion | general | 8 | 2 | 2026-12-10 | ok |
 | Arcinfo | general | 8 | 5 | 2026-12-10 | ok |
-| WorldTempus | watch | 9 | 1 | 2026-12-09 | ok |
 | Bilanz | general | 9 | 2 | 2026-12-10 | ok |
 | A Timely Perspective | watch | 10 | 1 | 2026-12-08 | ok |
+| WorldTempus | watch | 10 | 1 | 2026-12-09 | ok |
 | ScrewDownCrown | watch | 10 | 2 | 2026-12-12 | ok |
 | 24 heures | general | 10 | 5 | 2026-12-10 | ok |
 | Scottish Watches | watch | 11 | 0 | 2026-12-11 | ok |
 | Coronet | watch | 12 | 7 | 2026-12-12 | ok |
-| FH (Swiss watch federation) | watch | 14 | 0 | 2026-12-07 | ok |
+| FH (Swiss watch federation) | watch | 14 | 0 | 2026-12-07 | FAILED |
 | Neue Zürcher Zeitung (Economy) | general | 16 | 0 | 2026-12-06 | ok |
 | Swisswatches Magazine | watch | 17 | 5 | 2026-12-10 | ok |
 | WristReview | watch | 18 | 2 | 2026-12-11 | ok |
@@ -81,21 +81,21 @@ Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is m
 | Deployant | watch | 31 | 4 | 2026-12-12 | ok |
 | Robb Report | watch | 32 | 7 | 2026-12-12 | ok |
 | WatchPro USA | watch | 33 | 16 | 2026-12-11 | ok |
+| Revolution | watch | 40 | 2 | 2026-12-12 | ok |
 | Watches by SJX | watch | 40 | 3 | 2026-12-11 | ok |
-| Revolution | watch | 41 | 2 | 2026-12-12 | ok |
-| Europa Star | watch | 45 | 4 | 2026-12-13 | ok |
+| Europa Star | watch | 49 | 4 | 2026-12-13 | ok |
 | Worn & Wound | watch | 52 | 0 | 2026-12-12 | ok |
 | Watch Collecting Lifestyle | watch | 59 | 10 | 2026-12-12 | ok |
 | WatchTime | watch | 61 | 3 | 2026-12-11 | ok |
-| Two Broke Watch Snobs | watch | 66 | 0 | 2026-12-12 | ok |
+| Two Broke Watch Snobs | watch | 67 | 0 | 2026-12-13 | ok |
 | Hodinkee | watch | 67 | 6 | 2026-12-11 | ok |
-| Time+Tide | watch | 73 | 5 | 2026-12-12 | ok |
+| Time+Tide | watch | 74 | 5 | 2026-12-13 | ok |
 | aBlogtoWatch | watch | 75 | 3 | 2026-12-13 | ok |
 | Oracle Time | watch | 76 | 3 | 2026-12-12 | ok |
 | WatchPro | watch | 80 | 31 | 2026-12-11 | ok |
 | DC Vintage Watches | watch | 88 | 0 | 2026-11-29 | ok |
-| Monochrome | watch | 102 | 5 | 2026-12-12 | ok |
-| Fratello | watch | 107 | 1 | 2026-12-13 | ok |
+| Monochrome | watch | 102 | 5 | 2026-12-13 | ok |
+| Fratello | watch | 106 | 1 | 2026-12-13 | ok |
 
 ## Outlets the news searches found that are not on the list
 
