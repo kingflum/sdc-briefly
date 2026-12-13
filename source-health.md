@@ -1,6 +1,6 @@
 # Source health
 
-Updated 13 Dec 2026 06:10 UTC. Counts are stories found in the last 30 days.
+Updated 13 Dec 2026 06:12 UTC. Counts are stories found in the last 30 days.
 
 Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
@@ -38,7 +38,7 @@ Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is m
 | SWIMPRUF | watch | 2 | 0 | 2026-12-04 | sent in via newsletters.json |
 | Split Seconds (Jack Forster) | watch | 2 | 1 | 2026-12-04 | sent in via newsletters.json |
 | The Grumpy Watch Collector | watch | 2 | 1 | 2026-12-09 | sent in via newsletters.json |
-| Wall Street Journal | general | 2 | 1 | 2026-12-01 | FAILED |
+| Wall Street Journal | general | 2 | 1 | 2026-12-01 | ok |
 | Movement (YouTube) | watch | 2 | 1 | 2026-12-11 | ok |
 | Quill & Pad | watch | 3 | 0 | 2026-12-04 | ok |
 | Hairspring Finds | watch | 3 | 0 | 2026-12-03 | ok |
@@ -85,14 +85,14 @@ Newsletter list (newsletters.json) last sent: 2026-12-10T04:00 UTC. If this is m
 | WatchPro USA | watch | 33 | 16 | 2026-12-11 | ok |
 | Watches by SJX | watch | 40 | 3 | 2026-12-11 | ok |
 | Revolution | watch | 43 | 2 | 2026-12-12 | ok |
-| Europa Star | watch | 44 | 4 | 2026-12-12 | ok |
+| Europa Star | watch | 45 | 4 | 2026-12-13 | ok |
 | Worn & Wound | watch | 52 | 0 | 2026-12-12 | ok |
 | Watch Collecting Lifestyle | watch | 59 | 10 | 2026-12-12 | ok |
 | WatchTime | watch | 61 | 3 | 2026-12-11 | ok |
 | Two Broke Watch Snobs | watch | 66 | 0 | 2026-12-12 | ok |
 | Hodinkee | watch | 67 | 6 | 2026-12-11 | ok |
 | Time+Tide | watch | 73 | 5 | 2026-12-12 | ok |
-| aBlogtoWatch | watch | 75 | 3 | 2026-12-12 | ok |
+| aBlogtoWatch | watch | 75 | 3 | 2026-12-12 | FAILED |
 | Oracle Time | watch | 76 | 3 | 2026-12-12 | ok |
 | WatchPro | watch | 80 | 31 | 2026-12-11 | ok |
 | DC Vintage Watches | watch | 88 | 0 | 2026-11-29 | ok |
