@@ -1,6 +1,6 @@
 # Source health
 
-Updated 13 Dec 2026 17:01 UTC. Counts are stories found in the last 30 days.
+Updated 14 Dec 2026 01:21 UTC. Counts are stories found in the last 30 days.
 
 Newsletter list (newsletters.json) last sent: 2026-12-13T12:25 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
@@ -35,7 +35,7 @@ Newsletter list (newsletters.json) last sent: 2026-12-13T12:25 UTC. If this is m
 | Sfwatchlover | watch | 2 | 0 | 2026-12-07 | sent in via newsletters.json |
 | Split Seconds (Jack Forster) | watch | 2 | 1 | 2026-12-04 | sent in via newsletters.json |
 | The Grumpy Watch Collector | watch | 2 | 1 | 2026-12-09 | sent in via newsletters.json |
-| Wall Street Journal | general | 2 | 1 | 2026-12-01 | FAILED |
+| Wall Street Journal | general | 2 | 1 | 2026-12-01 | ok |
 | Movement (YouTube) | watch | 2 | 1 | 2026-12-11 | ok |
 | Quill & Pad | watch | 3 | 0 | 2026-12-04 | ok |
 | Hairspring Finds | watch | 3 | 0 | 2026-12-03 | ok |
@@ -73,28 +73,28 @@ Newsletter list (newsletters.json) last sent: 2026-12-13T12:25 UTC. If this is m
 | FH (Swiss watch federation) | watch | 14 | 0 | 2026-12-07 | ok |
 | Neue Zürcher Zeitung (Economy) | general | 16 | 0 | 2026-12-06 | ok |
 | Swisswatches Magazine | watch | 17 | 5 | 2026-12-10 | ok |
-| Le Temps | general | 17 | 7 | 2026-12-10 | ok |
 | WristReview | watch | 18 | 2 | 2026-12-11 | ok |
+| Le Temps | general | 18 | 7 | 2026-12-13 | ok |
 | GQ watches | general | 19 | 1 | 2026-12-11 | ok |
 | National Jeweler | general | 30 | 4 | 2026-12-10 | ok |
 | Time and Watches | watch | 31 | 1 | 2026-12-13 | ok |
 | Deployant | watch | 31 | 4 | 2026-12-13 | ok |
-| Robb Report | watch | 32 | 7 | 2026-12-12 | ok |
+| Robb Report | watch | 31 | 7 | 2026-12-12 | ok |
 | WatchPro USA | watch | 33 | 16 | 2026-12-11 | ok |
-| Revolution | watch | 40 | 2 | 2026-12-12 | ok |
-| Watches by SJX | watch | 40 | 3 | 2026-12-11 | ok |
-| Worn & Wound | watch | 51 | 0 | 2026-12-12 | ok |
-| Europa Star | watch | 52 | 4 | 2026-12-13 | ok |
-| Watch Collecting Lifestyle | watch | 57 | 10 | 2026-12-12 | ok |
+| Revolution | watch | 39 | 2 | 2026-12-12 | ok |
+| Watches by SJX | watch | 40 | 3 | 2026-12-14 | ok |
+| Worn & Wound | watch | 50 | 0 | 2026-12-12 | ok |
+| Europa Star | watch | 56 | 4 | 2026-12-13 | ok |
+| Watch Collecting Lifestyle | watch | 56 | 10 | 2026-12-12 | ok |
 | WatchTime | watch | 61 | 3 | 2026-12-11 | ok |
-| Hodinkee | watch | 63 | 6 | 2026-12-11 | ok |
-| Two Broke Watch Snobs | watch | 66 | 0 | 2026-12-13 | ok |
-| Time+Tide | watch | 74 | 5 | 2026-12-13 | ok |
-| aBlogtoWatch | watch | 75 | 3 | 2026-12-13 | ok |
+| Hodinkee | watch | 61 | 5 | 2026-12-11 | ok |
+| Two Broke Watch Snobs | watch | 65 | 0 | 2026-12-13 | ok |
+| Time+Tide | watch | 73 | 5 | 2026-12-13 | ok |
+| aBlogtoWatch | watch | 74 | 3 | 2026-12-13 | ok |
 | Oracle Time | watch | 76 | 3 | 2026-12-13 | ok |
-| WatchPro | watch | 80 | 31 | 2026-12-11 | ok |
+| WatchPro | watch | 81 | 31 | 2026-12-11 | ok |
 | DC Vintage Watches | watch | 88 | 0 | 2026-11-29 | ok |
-| Monochrome | watch | 100 | 5 | 2026-12-13 | ok |
+| Monochrome | watch | 99 | 5 | 2026-12-13 | ok |
 | Fratello | watch | 105 | 1 | 2026-12-13 | ok |
 
 ## Outlets the news searches found that are not on the list
@@ -107,7 +107,7 @@ Stories that came in through the search phrases, grouped by website. High counts
 | nytimes.com | The New York Times | 10 | 4 | 4.4 | Is There No End to the Allure of Independent Watchmaking? |
 | note.com | note | 29 | 3 | 3.0 | Taiwan Criminal Investigation Bureau Cracks Down on Counterfeit Luxury Watch Sales Ring; I |
 | timesofindia.indiatimes.com | The Times of India | 3 | 3 | 7.7 | A Swiss watchmaker’s one-of-a-kind steel wristwatch was valued at $500,000 to $1 million a |
-| afr.com | Australian Financial Review | 5 | 2 | 4.8 | The Rolex that captured the mood of the watch world |
+| afr.com | Australian Financial Review | 6 | 2 | 4.5 | The Rolex that captured the mood of the watch world |
 | marketscreener.com | MarketScreener | 5 | 2 | 4.8 | Swiss Watch Exports Continue to Rise as Luxury Picture Remains Uneven |
 | estrepublicain.fr | L'Est Républicain | 5 | 2 | 6.0 | Accueil Economie Économie The axe has fallen, 91 jobs cut at watchmaker Zenith: "It's one  |
 | vogue.com | Vogue | 4 | 2 | 5.2 | Why Luxury Watch Brands Are Still Struggling Online |
