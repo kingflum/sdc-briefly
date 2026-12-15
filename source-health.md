@@ -1,6 +1,6 @@
 # Source health
 
-Updated 15 Dec 2026 09:55 UTC. Counts are stories found in the last 30 days.
+Updated 15 Dec 2026 17:19 UTC. Counts are stories found in the last 30 days.
 
 Newsletter list (newsletters.json) last sent: 2026-12-13T12:25 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
@@ -34,7 +34,6 @@ Newsletter list (newsletters.json) last sent: 2026-12-13T12:25 UTC. If this is m
 | Sfwatchlover | watch | 2 | 0 | 2026-12-07 | sent in via newsletters.json |
 | Split Seconds (Jack Forster) | watch | 2 | 1 | 2026-12-04 | sent in via newsletters.json |
 | The Grumpy Watch Collector | watch | 2 | 1 | 2026-12-09 | sent in via newsletters.json |
-| Luxury Tribune | general | 2 | 1 | 2026-12-14 | ok |
 | Movement (YouTube) | watch | 2 | 1 | 2026-12-11 | ok |
 | Quill & Pad | watch | 3 | 0 | 2026-12-04 | ok |
 | Hairspring Finds | watch | 3 | 0 | 2026-12-03 | FAILED |
@@ -45,18 +44,19 @@ Newsletter list (newsletters.json) last sent: 2026-12-13T12:25 UTC. If this is m
 | This Watch, That Watch (YouTube) | watch | 3 | 0 | 2026-12-12 | ok |
 | WWD | general | 3 | 1 | 2026-12-10 | ok |
 | Wall Street Journal | general | 3 | 1 | 2026-12-14 | ok |
+| Luxury Tribune | general | 3 | 1 | 2026-12-15 | ok |
 | Justin Hast (YouTube) | watch | 4 | 0 | 2026-12-14 | ok |
 | Chisholm Hunter (YouTube) | watch | 4 | 0 | 2026-12-13 | ok |
-| Teddy Baldassarre (YouTube) | watch | 4 | 0 | 2026-12-12 | ok |
 | Pointless Complication | watch | 4 | 1 | 2026-12-12 | sent in via newsletters.json |
 | Jing Daily | general | 4 | 2 | 2026-12-03 | ok |
-| Luxury Daily | general | 5 | 0 | 2026-12-11 | ok |
 | Fratello (YouTube) | watch | 5 | 0 | 2026-12-11 | ok |
-| RTS Info | general | 5 | 1 | 2026-12-12 | ok |
+| Teddy Baldassarre (YouTube) | watch | 5 | 0 | 2026-12-15 | ok |
 | Wallpaper | general | 6 | 0 | 2026-12-10 | ok |
 | The Time Bum | watch | 6 | 0 | 2026-12-11 | ok |
 | The Fourth Wheel | watch | 6 | 0 | 2026-12-12 | ok |
 | Performance Watch Review | watch | 6 | 0 | 2026-12-11 | sent in via newsletters.json |
+| Luxury Daily | general | 6 | 1 | 2026-12-15 | ok |
+| RTS Info | general | 6 | 1 | 2026-12-15 | ok |
 | Unpolished | watch | 7 | 0 | 2026-12-14 | ok |
 | aBlogtoWatch (YouTube) | watch | 7 | 1 | 2026-12-13 | ok |
 | Bilan | general | 7 | 3 | 2026-12-10 | ok |
@@ -69,32 +69,32 @@ Newsletter list (newsletters.json) last sent: 2026-12-13T12:25 UTC. If this is m
 | A Timely Perspective | watch | 11 | 1 | 2026-12-14 | ok |
 | ScrewDownCrown | watch | 11 | 2 | 2026-12-14 | ok |
 | Scottish Watches | watch | 12 | 0 | 2026-12-15 | ok |
-| Coronet | watch | 12 | 7 | 2026-12-12 | ok |
+| Coronet | watch | 13 | 7 | 2026-12-15 | ok |
 | FH (Swiss watch federation) | watch | 14 | 0 | 2026-12-07 | ok |
 | Neue Zürcher Zeitung (Economy) | general | 16 | 0 | 2026-12-06 | ok |
 | WristReview | watch | 18 | 2 | 2026-12-11 | ok |
-| Swisswatches Magazine | watch | 18 | 5 | 2026-12-14 | ok |
 | GQ watches | general | 19 | 1 | 2026-12-11 | ok |
+| Swisswatches Magazine | watch | 19 | 5 | 2026-12-15 | ok |
 | Le Temps | general | 21 | 7 | 2026-12-14 | ok |
-| Deployant | watch | 30 | 4 | 2026-12-14 | ok |
 | National Jeweler | general | 30 | 4 | 2026-12-10 | ok |
-| Robb Report | watch | 30 | 7 | 2026-12-14 | ok |
+| Deployant | watch | 31 | 4 | 2026-12-15 | ok |
 | Watch Collecting Lifestyle | watch | 31 | 6 | 2026-12-14 | ok |
-| Time and Watches | watch | 32 | 1 | 2026-12-14 | ok |
-| WatchPro USA | watch | 36 | 17 | 2026-12-14 | ok |
-| Revolution | watch | 38 | 2 | 2026-12-14 | ok |
+| Robb Report | watch | 31 | 7 | 2026-12-15 | ok |
+| Time and Watches | watch | 32 | 1 | 2026-12-15 | ok |
+| WatchPro USA | watch | 35 | 17 | 2026-12-14 | ok |
+| Revolution | watch | 40 | 2 | 2026-12-15 | ok |
 | Watches by SJX | watch | 41 | 3 | 2026-12-15 | ok |
-| Worn & Wound | watch | 50 | 0 | 2026-12-14 | ok |
-| WatchTime | watch | 63 | 3 | 2026-12-14 | ok |
-| Hodinkee | watch | 63 | 5 | 2026-12-14 | ok |
-| Two Broke Watch Snobs | watch | 64 | 0 | 2026-12-14 | ok |
-| Europa Star | watch | 68 | 5 | 2026-12-15 | ok |
-| aBlogtoWatch | watch | 73 | 3 | 2026-12-15 | ok |
+| Worn & Wound | watch | 51 | 0 | 2026-12-15 | ok |
+| Two Broke Watch Snobs | watch | 63 | 0 | 2026-12-15 | ok |
+| WatchTime | watch | 65 | 3 | 2026-12-15 | ok |
+| Hodinkee | watch | 65 | 5 | 2026-12-15 | ok |
 | Time+Tide | watch | 73 | 5 | 2026-12-15 | ok |
-| Oracle Time | watch | 77 | 3 | 2026-12-14 | ok |
-| WatchPro | watch | 84 | 33 | 2026-12-14 | FAILED |
+| Europa Star | watch | 74 | 5 | 2026-12-15 | ok |
+| aBlogtoWatch | watch | 75 | 3 | 2026-12-15 | ok |
+| Oracle Time | watch | 79 | 3 | 2026-12-15 | ok |
+| WatchPro | watch | 84 | 33 | 2026-12-15 | ok |
 | DC Vintage Watches | watch | 88 | 0 | 2026-11-29 | ok |
-| Monochrome | watch | 101 | 5 | 2026-12-15 | ok |
+| Monochrome | watch | 103 | 6 | 2026-12-15 | ok |
 | Fratello | watch | 107 | 1 | 2026-12-15 | ok |
 
 ## Outlets the news searches found that are not on the list
@@ -132,9 +132,9 @@ Stories that came in through the search phrases, grouped by website. High counts
 | rtn.ch | RTN | 2 | 1 | 6.0 | A study to better understand the watch ecosystem |
 | macommune.info | macommune.info | 2 | 1 | 3.5 | Doubs: the Doubs watchmaking basin rewarded for its collaborative innovation project |
 | people.com | People | 2 | 1 | 4.5 | Rare Patek Philippe Dual Time Watch Sells for a Record $5.18 Million at Auction |
+| berliner-zeitung.de | Berliner Zeitung | 2 | 1 | 6.5 | €250,000 for a fake Rolex: watchmaker allegedly told him it was "100 percent genuine" |
 | ainvest.com | ainvest | 2 | 1 | 4.0 | Watches of Switzerland's Next Leg Is British, and the Market Is Watching America |
 | nbclosangeles.com | NBC Los Angeles | 2 | 1 | 5.0 | 5 men arrested in armed robbery of $60K Rolex watch |
-| businessinsider.com | Insider | 1 | 1 | 7.0 | Market veteran Steve Hanke says his best investment is a Patek Philippe watch he bought at |
 | cnbctv18.com | CNBCTV18 | 1 | 1 | 7.0 | World’s most expensive watches: 7 of top 10 sold since 2024 |
 | insideretail.com.au | Inside Retail | 1 | 1 | 8.0 | Why did Richemont’s shares fall after a near-flawless half? |
 | theaustralian.com.au | The Australian | 1 | 1 | 6.0 | The independent watch scene is booming – what does it mean for the industry? |
