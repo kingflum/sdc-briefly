@@ -1,6 +1,6 @@
 # Source health
 
-Updated 15 Dec 2026 17:19 UTC. Counts are stories found in the last 30 days.
+Updated 16 Dec 2026 01:02 UTC. Counts are stories found in the last 30 days.
 
 Newsletter list (newsletters.json) last sent: 2026-12-13T12:25 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
@@ -53,11 +53,11 @@ Newsletter list (newsletters.json) last sent: 2026-12-13T12:25 UTC. If this is m
 | Teddy Baldassarre (YouTube) | watch | 5 | 0 | 2026-12-15 | ok |
 | Wallpaper | general | 6 | 0 | 2026-12-10 | ok |
 | The Time Bum | watch | 6 | 0 | 2026-12-11 | ok |
-| The Fourth Wheel | watch | 6 | 0 | 2026-12-12 | ok |
 | Performance Watch Review | watch | 6 | 0 | 2026-12-11 | sent in via newsletters.json |
 | Luxury Daily | general | 6 | 1 | 2026-12-15 | ok |
 | RTS Info | general | 6 | 1 | 2026-12-15 | ok |
 | Unpolished | watch | 7 | 0 | 2026-12-14 | ok |
+| The Fourth Wheel | watch | 7 | 0 | 2026-12-15 | ok |
 | aBlogtoWatch (YouTube) | watch | 7 | 1 | 2026-12-13 | ok |
 | Bilan | general | 7 | 3 | 2026-12-10 | ok |
 | Business of Fashion | general | 8 | 2 | 2026-12-10 | ok |
@@ -69,8 +69,8 @@ Newsletter list (newsletters.json) last sent: 2026-12-13T12:25 UTC. If this is m
 | A Timely Perspective | watch | 11 | 1 | 2026-12-14 | ok |
 | ScrewDownCrown | watch | 11 | 2 | 2026-12-14 | ok |
 | Scottish Watches | watch | 12 | 0 | 2026-12-15 | ok |
-| Coronet | watch | 13 | 7 | 2026-12-15 | ok |
 | FH (Swiss watch federation) | watch | 14 | 0 | 2026-12-07 | ok |
+| Coronet | watch | 14 | 8 | 2026-12-15 | ok |
 | Neue Zürcher Zeitung (Economy) | general | 16 | 0 | 2026-12-06 | ok |
 | WristReview | watch | 18 | 2 | 2026-12-11 | ok |
 | GQ watches | general | 19 | 1 | 2026-12-11 | ok |
@@ -78,24 +78,24 @@ Newsletter list (newsletters.json) last sent: 2026-12-13T12:25 UTC. If this is m
 | Le Temps | general | 21 | 7 | 2026-12-14 | ok |
 | National Jeweler | general | 30 | 4 | 2026-12-10 | ok |
 | Deployant | watch | 31 | 4 | 2026-12-15 | ok |
-| Watch Collecting Lifestyle | watch | 31 | 6 | 2026-12-14 | ok |
 | Robb Report | watch | 31 | 7 | 2026-12-15 | ok |
 | Time and Watches | watch | 32 | 1 | 2026-12-15 | ok |
+| Watch Collecting Lifestyle | watch | 32 | 6 | 2026-12-15 | ok |
 | WatchPro USA | watch | 35 | 17 | 2026-12-14 | ok |
 | Revolution | watch | 40 | 2 | 2026-12-15 | ok |
-| Watches by SJX | watch | 41 | 3 | 2026-12-15 | ok |
-| Worn & Wound | watch | 51 | 0 | 2026-12-15 | ok |
-| Two Broke Watch Snobs | watch | 63 | 0 | 2026-12-15 | ok |
+| Watches by SJX | watch | 41 | 2 | 2026-12-15 | ok |
+| Worn & Wound | watch | 52 | 0 | 2026-12-15 | ok |
+| Two Broke Watch Snobs | watch | 64 | 0 | 2026-12-15 | ok |
 | WatchTime | watch | 65 | 3 | 2026-12-15 | ok |
-| Hodinkee | watch | 65 | 5 | 2026-12-15 | ok |
+| Hodinkee | watch | 66 | 5 | 2026-12-15 | ok |
 | Time+Tide | watch | 73 | 5 | 2026-12-15 | ok |
-| Europa Star | watch | 74 | 5 | 2026-12-15 | ok |
-| aBlogtoWatch | watch | 75 | 3 | 2026-12-15 | ok |
+| aBlogtoWatch | watch | 74 | 2 | 2026-12-15 | ok |
 | Oracle Time | watch | 79 | 3 | 2026-12-15 | ok |
-| WatchPro | watch | 84 | 33 | 2026-12-15 | ok |
+| Europa Star | watch | 80 | 6 | 2026-12-16 | ok |
+| WatchPro | watch | 85 | 34 | 2026-12-15 | ok |
 | DC Vintage Watches | watch | 88 | 0 | 2026-11-29 | ok |
 | Monochrome | watch | 103 | 6 | 2026-12-15 | ok |
-| Fratello | watch | 107 | 1 | 2026-12-15 | ok |
+| Fratello | watch | 106 | 1 | 2026-12-15 | ok |
 
 ## Outlets the news searches found that are not on the list
 
@@ -134,6 +134,7 @@ Stories that came in through the search phrases, grouped by website. High counts
 | people.com | People | 2 | 1 | 4.5 | Rare Patek Philippe Dual Time Watch Sells for a Record $5.18 Million at Auction |
 | berliner-zeitung.de | Berliner Zeitung | 2 | 1 | 6.5 | €250,000 for a fake Rolex: watchmaker allegedly told him it was "100 percent genuine" |
 | ainvest.com | ainvest | 2 | 1 | 4.0 | Watches of Switzerland's Next Leg Is British, and the Market Is Watching America |
+| kalkinemedia.com | Kalkine Media | 2 | 1 | 5.0 | Beyond the FTSE 100: Watches of Switzerland (LSE:WOSG) Record Revenue and Strong US Growth |
 | nbclosangeles.com | NBC Los Angeles | 2 | 1 | 5.0 | 5 men arrested in armed robbery of $60K Rolex watch |
 | cnbctv18.com | CNBCTV18 | 1 | 1 | 7.0 | World’s most expensive watches: 7 of top 10 sold since 2024 |
 | insideretail.com.au | Inside Retail | 1 | 1 | 8.0 | Why did Richemont’s shares fall after a near-flawless half? |
@@ -142,4 +143,3 @@ Stories that came in through the search phrases, grouped by website. High counts
 | bfmtv.com | BFMTV | 1 | 1 | 7.0 | All the group's sites |
 | ilmattino.it | Il Mattino | 1 | 1 | 6.0 | Elderly Couple Falls Victim to Jewelry Heist Scam |
 | indiatoday.in | India Today | 1 | 1 | 7.0 | Rs 94-lakh Patek Philippe watch seized at IGI. How flyer from Dubai was busted in Green Ch |
-| vinetur.com | Vinetur | 1 | 1 | 6.0 | Christie’s opens Hong Kong Luxury Week Autumn 2026 with seven live auctions in Central |
