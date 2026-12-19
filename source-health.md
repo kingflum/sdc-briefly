@@ -1,6 +1,6 @@
 # Source health
 
-Updated 18 Dec 2026 16:33 UTC. Counts are stories found in the last 30 days.
+Updated 19 Dec 2026 00:43 UTC. Counts are stories found in the last 30 days.
 
 Newsletter list (newsletters.json) last sent: 2026-12-17T01:34 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
@@ -25,38 +25,38 @@ Newsletter list (newsletters.json) last sent: 2026-12-17T01:34 UTC. If this is m
 | Hairspring Journal | watch | 1 | 0 | 2026-11-24 | FAILED |
 | Horopedia | watch | 1 | 0 | 2026-11-30 | ok |
 | Remontoir | watch | 1 | 0 | 2026-12-11 | sent in via newsletters.json |
-| Hodinkee (YouTube) | watch | 1 | 0 | 2026-12-08 | ok |
 | Free Sprung | watch | 1 | 1 | 2026-11-22 | sent in via newsletters.json |
 | Hairspring Finds | watch | 2 | 0 | 2026-12-03 | FAILED |
 | FH (Swiss watch federation) | watch | 2 | 0 | 2026-12-07 | ok |
 | The Sunday Reserve | watch | 2 | 0 | 2026-12-13 | sent in via newsletters.json |
 | Wall Street Journal | general | 2 | 0 | 2026-12-14 | ok |
+| Hodinkee (YouTube) | watch | 2 | 0 | 2026-12-18 | ok |
 | Watchfinder & Co. (YouTube) | watch | 2 | 0 | 2026-12-18 | ok |
 | WWD | general | 2 | 1 | 2026-12-10 | ok |
 | The Grumpy Watch Collector | watch | 2 | 1 | 2026-12-09 | sent in via newsletters.json |
 | The Watchmaker's Daughter | watch | 2 | 1 | 2026-12-13 | sent in via newsletters.json |
 | Movement (YouTube) | watch | 2 | 1 | 2026-12-11 | ok |
-| Professional Watches | watch | 3 | 0 | 2026-12-09 | ok |
 | Swissinfo (English) | general | 3 | 0 | 2026-11-29 | ok |
 | Sfwatchlover | watch | 3 | 0 | 2026-12-16 | sent in via newsletters.json |
 | SWIMPRUF | watch | 3 | 0 | 2026-12-12 | sent in via newsletters.json |
 | Jing Daily | general | 3 | 1 | 2026-12-03 | ok |
 | Split Seconds (Jack Forster) | watch | 3 | 1 | 2026-12-13 | sent in via newsletters.json |
 | Luxury Tribune | general | 3 | 1 | 2026-12-15 | ok |
+| Agefi | general | 3 | 3 | 2026-12-17 | ok |
 | Quill & Pad | watch | 4 | 0 | 2026-12-18 | ok |
 | Watch Lover | watch | 4 | 0 | 2026-12-14 | sent in via newsletters.json |
 | This Watch, That Watch (YouTube) | watch | 4 | 0 | 2026-12-16 | ok |
-| Justin Hast (YouTube) | watch | 4 | 0 | 2026-12-14 | ok |
 | Pointless Complication | watch | 4 | 1 | 2026-12-12 | sent in via newsletters.json |
-| Agefi | general | 4 | 3 | 2026-12-17 | ok |
+| Professional Watches | watch | 5 | 0 | 2026-12-18 | ok |
+| RTS Info | general | 5 | 0 | 2026-12-16 | ok |
+| Justin Hast (YouTube) | watch | 5 | 0 | 2026-12-18 | ok |
 | Chisholm Hunter (YouTube) | watch | 5 | 0 | 2026-12-17 | ok |
 | Teddy Baldassarre (YouTube) | watch | 5 | 0 | 2026-12-15 | ok |
+| Unpolished | watch | 6 | 0 | 2026-12-14 | ok |
 | Business of Fashion | general | 6 | 1 | 2026-12-10 | ok |
 | Luxury Daily | general | 6 | 1 | 2026-12-18 | ok |
-| RTS Info | general | 6 | 1 | 2026-12-16 | ok |
 | Bilan | general | 6 | 2 | 2026-12-16 | ok |
 | Arcinfo | general | 6 | 4 | 2026-12-17 | ok |
-| Unpolished | watch | 7 | 0 | 2026-12-14 | ok |
 | Wallpaper | general | 7 | 0 | 2026-12-16 | ok |
 | The Time Bum | watch | 7 | 0 | 2026-12-17 | ok |
 | Fratello (YouTube) | watch | 7 | 0 | 2026-12-17 | ok |
@@ -70,30 +70,30 @@ Newsletter list (newsletters.json) last sent: 2026-12-17T01:34 UTC. If this is m
 | Scottish Watches | watch | 12 | 0 | 2026-12-17 | ok |
 | A Timely Perspective | watch | 13 | 1 | 2026-12-18 | ok |
 | Bilanz | general | 14 | 3 | 2026-12-18 | ok |
-| Coronet | watch | 14 | 7 | 2026-12-17 | ok |
+| Coronet | watch | 15 | 8 | 2026-12-18 | ok |
 | Neue Zürcher Zeitung (Economy) | general | 16 | 0 | 2026-12-06 | ok |
 | GQ watches | general | 16 | 1 | 2026-12-16 | ok |
 | Swisswatches Magazine | watch | 17 | 4 | 2026-12-17 | ok |
-| WristReview | watch | 21 | 2 | 2026-12-17 | FAILED |
-| Le Temps | general | 23 | 8 | 2026-12-17 | ok |
-| Robb Report | watch | 26 | 6 | 2026-12-17 | ok |
+| WristReview | watch | 21 | 2 | 2026-12-17 | ok |
+| Le Temps | general | 22 | 8 | 2026-12-17 | ok |
+| Robb Report | watch | 25 | 5 | 2026-12-17 | ok |
 | Time and Watches | watch | 31 | 1 | 2026-12-18 | ok |
 | National Jeweler | general | 31 | 5 | 2026-12-17 | ok |
-| Watch Collecting Lifestyle | watch | 31 | 6 | 2026-12-17 | ok |
+| Watch Collecting Lifestyle | watch | 31 | 6 | 2026-12-18 | ok |
 | Deployant | watch | 32 | 4 | 2026-12-18 | ok |
 | WatchPro USA | watch | 32 | 15 | 2026-12-16 | ok |
 | Watches by SJX | watch | 38 | 1 | 2026-12-18 | ok |
 | Revolution | watch | 42 | 2 | 2026-12-18 | ok |
-| Worn & Wound | watch | 54 | 0 | 2026-12-18 | ok |
-| Two Broke Watch Snobs | watch | 60 | 0 | 2026-12-18 | ok |
+| Worn & Wound | watch | 53 | 0 | 2026-12-18 | ok |
+| Two Broke Watch Snobs | watch | 59 | 0 | 2026-12-18 | ok |
 | WatchTime | watch | 64 | 3 | 2026-12-18 | ok |
-| Hodinkee | watch | 67 | 5 | 2026-12-18 | ok |
-| Time+Tide | watch | 72 | 5 | 2026-12-18 | ok |
+| Hodinkee | watch | 66 | 5 | 2026-12-18 | ok |
+| Time+Tide | watch | 71 | 5 | 2026-12-18 | ok |
 | Oracle Time | watch | 77 | 3 | 2026-12-18 | ok |
 | aBlogtoWatch | watch | 78 | 2 | 2026-12-18 | ok |
-| WatchPro | watch | 87 | 33 | 2026-12-18 | ok |
 | DC Vintage Watches | watch | 88 | 0 | 2026-11-29 | ok |
-| Europa Star | watch | 95 | 4 | 2026-12-18 | ok |
+| WatchPro | watch | 88 | 34 | 2026-12-18 | ok |
+| Europa Star | watch | 94 | 4 | 2026-12-18 | ok |
 | Monochrome | watch | 102 | 4 | 2026-12-18 | ok |
 | Fratello | watch | 107 | 1 | 2026-12-18 | ok |
 
@@ -109,15 +109,17 @@ Stories that came in through the search phrases, grouped by website. High counts
 | marketscreener.com | MarketScreener | 8 | 3 | 4.2 | Swiss Watch Exports Continue to Rise as Luxury Picture Remains Uneven |
 | nytimes.com | The New York Times | 7 | 3 | 4.3 | A New Auction House Puts the Emphasis on the Watchmaker |
 | note.com | note | 27 | 2 | 3.0 | Taiwan Criminal Investigation Bureau Cracks Down on Counterfeit Luxury Watch Sales Ring; I |
-| afr.com | Australian Financial Review | 7 | 2 | 4.6 | The Rolex that captured the mood of the watch world |
 | estrepublicain.fr | L'Est Républicain | 5 | 2 | 6.0 | Accueil Economie Économie The axe has fallen, 91 jobs cut at watchmaker Zenith: "It's one  |
 | vogue.com | Vogue | 4 | 2 | 5.2 | Why Luxury Watch Brands Are Still Struggling Online |
 | wiwo.de | WirtschaftsWoche | 4 | 2 | 5.2 | Watch dossier: How a car mechanic brought watches and cars together |
 | polizei.news | polizei | 3 | 2 | 6.0 | Watches and jewellery seized: police seek the rightful owners |
+| zonebourse.com | Zonebourse | 3 | 2 | 6.3 | The president of the Swiss watch federation "unhappy" with US tariffs |
 | ad-hoc-news.de | Ad Hoc News | 3 | 2 | 6.3 | Richemont stock: Group exits De Beers bidding consortium talks |
 | ajupress.com | Aju Press | 2 | 2 | 7.5 | Rolex leads Swiss watch market while China demand slips |
 | dimsumdaily.hk | Dimsum Daily | 2 | 2 | 8.0 | 13 arrested and 17 luxury watches recovered in HK$12m Hung Hom robbery probe |
-| lefigaro.fr | Le Figaro | 6 | 1 | 4.5 | The horological legacy of Alain Silberstein |
+| tradersunion.com | tradersunion | 2 | 2 | 7.0 | Watches of Switzerland’s half-year sales rise 15% as U.S. leads growth |
+| lefigaro.fr | Le Figaro | 7 | 1 | 4.0 | The horological legacy of Alain Silberstein |
+| afr.com | Australian Financial Review | 6 | 1 | 4.0 | Watches from the ’80s and ’90s are back – and fetching high prices |
 | watchtime.net | Watchtime.net | 5 | 1 | 3.0 | After Hublot, now solo: Takashi Murakami brings his own watches – with a skull |
 | theglobeandmail.com | The Globe and Mail | 5 | 1 | 3.2 | J.P. Morgan upgrades The Swatch Group AG (UHRN) to a Hold |
 | freepressjournal.in | Free Press Journal | 4 | 1 | 3.0 | Italian Fitness Influencer Assaulted, Robbed Of Luxury Watches Worth $1 Million By 5 Maske |
@@ -130,16 +132,14 @@ Stories that came in through the search phrases, grouped by website. High counts
 | observer.com | Observer | 3 | 1 | 5.7 | $711 Million in Watch Sales Anchored Phillips’ $1.3 Billion Year |
 | briefly.co.za | Briefly | 2 | 1 | 3.5 | Inside DJ Black Coffee's Gala: Rolex Watch Fetches R1 Million, Birkin Bag Sells for R430k |
 | watson.ch | watson | 2 | 1 | 6.0 | Switzerland exported many watches in November |
-| zonebourse.com | Zonebourse | 2 | 1 | 6.0 | The president of the Swiss watch federation "unhappy" with US tariffs |
 | thestar.com.my | The Star | 2 | 1 | 5.0 | Grand Prix d'Horlogerie de Genève overhauls its categories |
 | rtn.ch | RTN | 2 | 1 | 6.0 | A study to better understand the watch ecosystem |
 | macommune.info | macommune.info | 2 | 1 | 3.5 | Doubs: the Doubs watchmaking basin rewarded for its collaborative innovation project |
 | people.com | People | 2 | 1 | 4.5 | Rare Patek Philippe Dual Time Watch Sells for a Record $5.18 Million at Auction |
 | ainvest.com | ainvest | 2 | 1 | 4.0 | Watches of Switzerland's Next Leg Is British, and the Market Is Watching America |
 | nbclosangeles.com | NBC Los Angeles | 2 | 1 | 5.0 | 5 men arrested in armed robbery of $60K Rolex watch |
-| bfmtv.com | BFMTV | 1 | 1 | 7.0 | All the group's sites |
-| en.ilsole24ore.com | en.ilsole24ore | 1 | 1 | 8.0 | Auctions: a record month for watches – $203 million in sales in Geneva |
 | tdg.ch | Tribune de Genève | 1 | 1 | 6.0 | Marcu Genève: a watchmaker launches his own watch brand |
 | stock-world.de | Stock-World | 1 | 1 | 6.0 | LVMH shares: Jefferies isn't satisfied with the watch gains |
 | reviewjournal.com | Las Vegas Review-Journal | 1 | 1 | 7.0 | Felony case against Floyd Mayweather dismissed. Prosecutors said watch was returned. |
 | lokalklick.eu | LokalKlick.eu | 1 | 1 | 6.0 | Dubious doorstep sale: senior probably buys inferior watches |
+| lejdd.fr | Le Journal du Dimanche | 1 | 1 | 6.0 | Watchmaking: the great return of French watches facing a Switzerland losing speed |
