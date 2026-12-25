@@ -1,6 +1,6 @@
 # Source health
 
-Updated 25 Dec 2026 15:32 UTC. Counts are stories found in the last 30 days.
+Updated 25 Dec 2026 21:10 UTC. Counts are stories found in the last 30 days.
 
 Newsletter list (newsletters.json) last sent: 2026-12-24T01:34 UTC. If this is more than 3 days old, Substack posts have stopped arriving.
 
@@ -27,7 +27,7 @@ Newsletter list (newsletters.json) last sent: 2026-12-24T01:34 UTC. If this is m
 | The Grumpy Watch Collector | watch | 1 | 0 | 2026-12-09 | sent in via newsletters.json |
 | Futurism | general | 1 | 0 | 2026-12-19 | ok |
 | Hairspring Finds | watch | 2 | 0 | 2026-12-24 | FAILED |
-| FH (Swiss watch federation) | watch | 2 | 0 | 2026-12-07 | FAILED |
+| FH (Swiss watch federation) | watch | 2 | 0 | 2026-12-07 | ok |
 | Split Seconds (Jack Forster) | watch | 2 | 0 | 2026-12-13 | sent in via newsletters.json |
 | Remontoir | watch | 2 | 0 | 2026-12-19 | sent in via newsletters.json |
 | Sfwatchlover | watch | 2 | 0 | 2026-12-16 | sent in via newsletters.json |
@@ -63,38 +63,38 @@ Newsletter list (newsletters.json) last sent: 2026-12-24T01:34 UTC. If this is m
 | JCK | general | 9 | 4 | 2026-12-21 | ok |
 | WorldTempus | watch | 10 | 0 | 2026-12-17 | ok |
 | Fratello (YouTube) | watch | 10 | 0 | 2026-12-25 | ok |
+| ScrewDownCrown | watch | 10 | 2 | 2026-12-25 | ok |
 | 24 heures | general | 10 | 5 | 2026-12-23 | ok |
-| ScrewDownCrown | watch | 11 | 2 | 2026-12-25 | ok |
 | Scottish Watches | watch | 12 | 0 | 2026-12-24 | ok |
 | aBlogtoWatch (YouTube) | watch | 12 | 1 | 2026-12-24 | ok |
 | Performance Watch Review | watch | 13 | 2 | 2026-12-23 | sent in via newsletters.json |
 | A Timely Perspective | watch | 14 | 1 | 2026-12-24 | ok |
 | Bilanz | general | 14 | 3 | 2026-12-18 | ok |
+| Coronet | watch | 14 | 7 | 2026-12-24 | ok |
 | GQ watches | general | 15 | 1 | 2026-12-23 | ok |
-| Coronet | watch | 15 | 8 | 2026-12-24 | ok |
 | Neue Zürcher Zeitung (Economy) | general | 16 | 0 | 2026-12-06 | ok |
 | Swisswatches Magazine | watch | 17 | 0 | 2026-12-23 | ok |
 | WristReview | watch | 19 | 2 | 2026-12-24 | ok |
-| Robb Report | watch | 21 | 3 | 2026-12-22 | ok |
+| Robb Report | watch | 20 | 3 | 2026-12-22 | ok |
 | Le Temps | general | 26 | 11 | 2026-12-25 | ok |
-| Watch Collecting Lifestyle | watch | 29 | 4 | 2026-12-24 | ok |
 | Time and Watches | watch | 30 | 2 | 2026-12-24 | ok |
+| Watch Collecting Lifestyle | watch | 30 | 4 | 2026-12-25 | ok |
 | Deployant | watch | 32 | 4 | 2026-12-25 | ok |
 | National Jeweler | general | 32 | 5 | 2026-12-22 | ok |
 | Watches by SJX | watch | 33 | 1 | 2026-12-24 | ok |
 | Revolution | watch | 38 | 3 | 2026-12-23 | ok |
 | WatchPro USA | watch | 44 | 17 | 2026-12-23 | ok |
-| Worn & Wound | watch | 49 | 0 | 2026-12-24 | ok |
-| Two Broke Watch Snobs | watch | 56 | 0 | 2026-12-25 | ok |
+| Worn & Wound | watch | 48 | 0 | 2026-12-25 | ok |
+| Two Broke Watch Snobs | watch | 57 | 0 | 2026-12-25 | ok |
 | WatchTime | watch | 57 | 2 | 2026-12-24 | ok |
 | Oracle Time | watch | 62 | 2 | 2026-12-25 | ok |
-| Time+Tide | watch | 63 | 4 | 2026-12-24 | ok |
-| Hodinkee | watch | 65 | 4 | 2026-12-25 | ok |
-| aBlogtoWatch | watch | 70 | 0 | 2026-12-25 | ok |
-| WatchPro | watch | 82 | 28 | 2026-12-23 | ok |
+| Time+Tide | watch | 62 | 4 | 2026-12-24 | ok |
+| Hodinkee | watch | 65 | 3 | 2026-12-25 | ok |
+| aBlogtoWatch | watch | 69 | 0 | 2026-12-25 | ok |
+| WatchPro | watch | 82 | 29 | 2026-12-23 | ok |
 | DC Vintage Watches | watch | 88 | 0 | 2026-11-29 | ok |
 | Europa Star | watch | 92 | 5 | 2026-12-25 | ok |
-| Monochrome | watch | 94 | 4 | 2026-12-25 | ok |
+| Monochrome | watch | 93 | 4 | 2026-12-25 | ok |
 | Fratello | watch | 100 | 1 | 2026-12-25 | ok |
 
 ## Outlets the news searches found that are not on the list
@@ -116,7 +116,7 @@ Stories that came in through the search phrases, grouped by website. High counts
 | seekingalpha.com | Seeking Alpha | 2 | 2 | 6.5 | Richemont: Diamonds Are Shinier Than Leather |
 | tagesanzeiger.ch | Tages-Anzeiger | 2 | 2 | 7.0 | Swiss foreign trade: exports fall 1.6% in November |
 | note.com | note | 17 | 1 | 3.0 | Taiwan Criminal Investigation Bureau Cracks Down on Counterfeit Luxury Watch Sales Ring; I |
-| prestigeonline.com | Prestige Online | 10 | 1 | 2.8 | Vacheron Constantin Returns to Indonesia, Reconnecting with a New Generation of Watch Coll |
+| prestigeonline.com | Prestige Online | 9 | 1 | 2.9 | Vacheron Constantin Returns to Indonesia, Reconnecting with a New Generation of Watch Coll |
 | lefigaro.fr | Le Figaro | 6 | 1 | 4.2 | The horological legacy of Alain Silberstein |
 | afr.com | Australian Financial Review | 6 | 1 | 4.0 | Watches from the ’80s and ’90s are back – and fetching high prices |
 | freepressjournal.in | Free Press Journal | 5 | 1 | 2.4 | Italian Fitness Influencer Assaulted, Robbed Of Luxury Watches Worth $1 Million By 5 Maske |
